@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-10-27T08:31:25.620090+00:00",
+    "generated_at": "2026-11-16T17:36:23.995345+00:00",
     "version": "3",
-    "total_calls": 0
+    "total_calls": 1
   },
   "journals": [
     {
@@ -1503,6 +1503,20 @@
       "notes": "Publicación: Elsevier Scopus / CPCI. Organiza: APSCE."
     },
     {
+      "id": "0ae65859-1498-458e-b619-34532cf4282e",
+      "name": "International Conference on Digital Education and Information Technology",
+      "acronym": "DEIT",
+      "url": "https://www.ic-deit.org/",
+      "rss_url": null,
+      "areas": [
+        "digital education",
+        "educational innovation",
+        "learning technologies"
+      ],
+      "periodicity": "annual",
+      "notes": "Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede segun callforscience y expomap: Kunming (ediciones previas en Nanjing y Changsha). Indexacion no verificada en web oficial."
+    },
+    {
       "id": "ed02b3a1-2cab-47bc-a665-2f541bf6efc2",
       "name": "International Conference on Education Technology and Computers",
       "acronym": "ICETC",
@@ -1545,6 +1559,20 @@
       "notes": "Publicación: actas indexadas en Elsevier Scopus y Thomson Reuters CPCI."
     },
     {
+      "id": "fb21e89d-4f5d-4ecf-8241-bcc97cedbf50",
+      "name": "International Conference on Informatics Education and Computer Technology Applications",
+      "acronym": "IECA",
+      "url": "https://www.ic-ieca.org/",
+      "rss_url": null,
+      "areas": [
+        "informatics education",
+        "educational data mining",
+        "STEM education"
+      ],
+      "periodicity": "annual",
+      "notes": "Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Shanghai (callforscience) vs Kunming (myhuiban); ediciones previas en Kuala Lumpur. Edicion 2026: actas ACM ICPS, enviadas a EI y Scopus. Verificar en web oficial."
+    },
+    {
       "id": "59f6b7c8-677f-441d-a342-16ec1a2ac5bc",
       "name": "International Conference on Informatics in Schools: Situation, Evolution and Perspectives",
       "acronym": "ISSEP",
@@ -1557,6 +1585,20 @@
       ],
       "periodicity": "annual",
       "notes": "20ª edición: 26-29 sep 2027, Namur (Bélgica). Organiza: CSITEd ASBL y Universidad de Namur. Proceedings históricamente en Springer LNCS."
+    },
+    {
+      "id": "e56071be-752b-4382-a4ef-0348803c04a5",
+      "name": "International Conference on Information Technology and Education Technology",
+      "acronym": "ITET",
+      "url": "https://itet.net/",
+      "rss_url": null,
+      "areas": [
+        "information technology in education",
+        "e-learning",
+        "educational innovation"
+      ],
+      "periodicity": "annual",
+      "notes": "Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Kyoto (callforscience) vs Okayama (myhuiban). Verificar en web oficial."
     },
     {
       "id": "7b2d2a2c-17d2-4b07-935e-5a61ee75bb0c",
@@ -1677,5 +1719,26 @@
       "is_active": true
     }
   ],
-  "calls": []
+  "calls": [
+    {
+      "id": "e35b24de-1348-4485-856c-2d06c1a752d2",
+      "type": "cfp",
+      "title": "CSEDU 2027 — International Conference on Computer Supported Education",
+      "deadline": "2026-11-17",
+      "url": "https://csedu.scitevents.org/",
+      "status": "active",
+      "source_url": "https://www.callforscience.org/es/conferencias",
+      "notes": "Evento: 2027-04-16, Roma. Regular paper. Cierra el 17/11/2026. Fuente: callforscience.org; fechas coinciden en myhuiban (CORE B).",
+      "source": {
+        "type": "conference",
+        "id": "f3a3aff8-e46f-49da-ba4d-ef091321ac7e",
+        "name": "International Conference on Computer Supported Education",
+        "areas": [
+          "computer supported education",
+          "educational technology",
+          "AI in education"
+        ]
+      }
+    }
+  ]
 }
