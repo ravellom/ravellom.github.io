@@ -6867,6 +6867,757 @@
     "source": "openalex"
   },
   {
+    "id": "https://openalex.org/W7215341000",
+    "slug": "retroalimentacion-automatizada-mediante-chatgpt-para-el-aprendizaje-de-microsoft-excel-en-estudiantes-de-bachillerato",
+    "title": "Retroalimentación automatizada mediante ChatGPT para el aprendizaje de Microsoft Excel en estudiantes de bachillerato",
+    "normalized_title": "retroalimentacion automatizada mediante chatgpt para el aprendizaje de microsoft excel en estudiantes de bachillerato",
+    "year": 2026,
+    "publication_date": "2026-06-11",
+    "type": "article",
+    "subtype": null,
+    "authors": [
+      "Olivia Narcisa Barcia-Pincay",
+      "Raidell Avello-Martínez",
+      "Raul Lopez-Fernandez"
+    ],
+    "author_count": 3,
+    "venue": "Revista Científica Multidisciplinaria HEXACIENCIAS",
+    "publisher": "Sociedad Ecuatoriana de Investigación Científica",
+    "doi": null,
+    "issn": [
+      "3028-8657"
+    ],
+    "isbn": null,
+    "language": "es",
+    "volume": "6",
+    "issue": "11",
+    "first_page": null,
+    "last_page": null,
+    "page_range": null,
+    "citations": 0,
+    "is_open_access": true,
+    "oa_status": "diamond",
+    "oa_pdf_url": "https://soeici.org/index.php/hexaciencias/article/download/1144/1901",
+    "oa_landing_page_url": "https://soeici.org/index.php/hexaciencias/article/view/1144",
+    "source_url": "https://soeici.org/index.php/hexaciencias/article/view/1144",
+    "abstract_inverted_index": {
+      "12": [
+        99
+      ],
+      "20": [
+        78
+      ],
+      "28": [
+        52
+      ],
+      "The": [
+        0,
+        102,
+        123
+      ],
+      "aim": [
+        1
+      ],
+      "of": [
+        2,
+        51,
+        77,
+        91,
+        98,
+        130,
+        138,
+        159,
+        193,
+        230
+      ],
+      "this": [
+        3
+      ],
+      "study": [
+        4,
+        37
+      ],
+      "was": [
+        5,
+        38,
+        172,
+        200
+      ],
+      "to": [
+        6,
+        214,
+        226
+      ],
+      "analyze": [
+        7
+      ],
+      "observed": [
+        8,
+        203
+      ],
+      "changes": [
+        9
+      ],
+      "in": [
+        10,
+        13,
+        17,
+        61,
+        93,
+        127,
+        150,
+        152,
+        205,
+        210
+      ],
+      "technical": [
+        11,
+        131,
+        175
+      ],
+      "performance": [
+        12,
+        80,
+        176
+      ],
+      "Microsoft": [
+        14,
+        239
+      ],
+      "Excel": [
+        15,
+        72,
+        94,
+        110,
+        154,
+        207
+      ],
+      "and": [
+        16,
+        20,
+        82,
+        85,
+        107,
+        120,
+        142,
+        162,
+        177,
+        209
+      ],
+      "perceived": [
+        18,
+        157,
+        163,
+        178
+      ],
+      "motivation": [
+        19
+      ],
+      "autonomy": [
+        21
+      ],
+      "among": [
+        22
+      ],
+      "high": [
+        23,
+        54,
+        241
+      ],
+      "school": [
+        24,
+        55
+      ],
+      "students": [
+        25,
+        56
+      ],
+      "after": [
+        26
+      ],
+      "an": [
+        27,
+        58,
+        196
+      ],
+      "intervention": [
+        28,
+        103
+      ],
+      "based": [
+        29
+      ],
+      "on": [
+        30
+      ],
+      "automated": [
+        31,
+        197,
+        234
+      ],
+      "feedback": [
+        32,
+        198
+      ],
+      "through": [
+        33
+      ],
+      "ChatGPT.": [
+        34
+      ],
+      "A": [
+        35
+      ],
+      "quantitative": [
+        36
+      ],
+      "conducted": [
+        39
+      ],
+      "using": [
+        40
+      ],
+      "a": [
+        41,
+        47,
+        116,
+        168
+      ],
+      "one-group": [
+        42
+      ],
+      "pre-experimental": [
+        43,
+        228
+      ],
+      "pretest-posttest": [
+        44
+      ],
+      "design": [
+        45
+      ],
+      "with": [
+        46,
+        155,
+        202,
+        223
+      ],
+      "non-probabilistic": [
+        48
+      ],
+      "purposive": [
+        49
+      ],
+      "sample": [
+        50
+      ],
+      "first-year": [
+        53
+      ],
+      "from": [
+        57
+      ],
+      "educational": [
+        59
+      ],
+      "institution": [
+        60
+      ],
+      "Jipijapa,": [
+        62
+      ],
+      "Ecuador.": [
+        63
+      ],
+      "Two": [
+        64
+      ],
+      "instruments": [
+        65
+      ],
+      "were": [
+        66
+      ],
+      "used": [
+        67
+      ],
+      "for": [
+        68,
+        88,
+        118
+      ],
+      "data": [
+        69
+      ],
+      "collection:": [
+        70
+      ],
+      "the": [
+        71,
+        83,
+        89,
+        136,
+        139,
+        143,
+        160,
+        190,
+        227,
+        231
+      ],
+      "Performance": [
+        73
+      ],
+      "Test": [
+        74
+      ],
+      "(EPT),": [
+        75
+      ],
+      "composed": [
+        76
+      ],
+      "practical": [
+        79,
+        109
+      ],
+      "items,": [
+        81
+      ],
+      "Motivation": [
+        84
+      ],
+      "Autonomy": [
+        86
+      ],
+      "Scale": [
+        87
+      ],
+      "Use": [
+        90
+      ],
+      "AI": [
+        92
+      ],
+      "Learning": [
+        95
+      ],
+      "(EMA-IAE),": [
+        96
+      ],
+      "consisting": [
+        97
+      ],
+      "Likert-type": [
+        100
+      ],
+      "items.": [
+        101
+      ],
+      "lasted": [
+        104
+      ],
+      "five": [
+        105
+      ],
+      "weeks": [
+        106
+      ],
+      "involved": [
+        108
+      ],
+      "activities": [
+        111
+      ],
+      "supported": [
+        112
+      ],
+      "by": [
+        113
+      ],
+      "ChatGPT": [
+        114,
+        194
+      ],
+      "as": [
+        115,
+        146,
+        148,
+        195
+      ],
+      "tool": [
+        117,
+        199
+      ],
+      "immediate": [
+        119
+      ],
+      "explanatory": [
+        121
+      ],
+      "feedback.": [
+        122
+      ],
+      "results": [
+        124
+      ],
+      "showed": [
+        125
+      ],
+      "improvements": [
+        126,
+        204
+      ],
+      "key": [
+        128
+      ],
+      "indicators": [
+        129
+      ],
+      "performance,": [
+        132
+      ],
+      "particularly": [
+        133
+      ],
+      "row": [
+        134
+      ],
+      "insertion,": [
+        135
+      ],
+      "use": [
+        137
+      ],
+      "AVERAGE()": [
+        140
+      ],
+      "function,": [
+        141,
+        145
+      ],
+      "IF()": [
+        144
+      ],
+      "well": [
+        147
+      ],
+      "increases": [
+        149
+      ],
+      "interest": [
+        151
+      ],
+      "learning": [
+        153,
+        208
+      ],
+      "AI,": [
+        156
+      ],
+      "usefulness": [
+        158
+      ],
+      "tool,": [
+        161
+      ],
+      "self-paced": [
+        164
+      ],
+      "learning.": [
+        165,
+        244
+      ],
+      "In": [
+        166
+      ],
+      "addition,": [
+        167
+      ],
+      "moderate-to-high": [
+        169
+      ],
+      "positive": [
+        170
+      ],
+      "correlation": [
+        171
+      ],
+      "found": [
+        173
+      ],
+      "between": [
+        174
+      ],
+      "motivation/autonomy": [
+        179
+      ],
+      "(ρ": [
+        180
+      ],
+      "=": [
+        181
+      ],
+      "0.62;": [
+        182
+      ],
+      "p": [
+        183
+      ],
+      "<": [
+        184
+      ],
+      ".01).": [
+        185
+      ],
+      "It": [
+        186
+      ],
+      "is": [
+        187
+      ],
+      "concluded": [
+        188
+      ],
+      "that": [
+        189
+      ],
+      "supervised": [
+        191
+      ],
+      "integration": [
+        192
+      ],
+      "associated": [
+        201
+      ],
+      "procedural": [
+        206,
+        243
+      ],
+      "motivational": [
+        211
+      ],
+      "variables": [
+        212
+      ],
+      "related": [
+        213
+      ],
+      "autonomous": [
+        215
+      ],
+      "learning,": [
+        216
+      ],
+      "although": [
+        217
+      ],
+      "these": [
+        218
+      ],
+      "findings": [
+        219
+      ],
+      "should": [
+        220
+      ],
+      "be": [
+        221
+      ],
+      "interpreted": [
+        222
+      ],
+      "caution": [
+        224
+      ],
+      "due": [
+        225
+      ],
+      "nature": [
+        229
+      ],
+      "study.": [
+        232
+      ],
+      "Keywords:": [
+        233
+      ],
+      "feedback;": [
+        235
+      ],
+      "artificial": [
+        236
+      ],
+      "intelligence;": [
+        237
+      ],
+      "ChatGPT;": [
+        238
+      ],
+      "Excel;": [
+        240
+      ],
+      "school;": [
+        242
+      ]
+    },
+    "topics": [
+      {
+        "display_name": "Artificial Intelligence in Education",
+        "score": 0.9810000061988831,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      },
+      {
+        "display_name": "Intelligent Tutoring Systems and Adaptive Learning",
+        "score": 0.012799999676644802,
+        "subfield": "Artificial Intelligence",
+        "field": "Computer Science",
+        "domain": "Physical Sciences"
+      },
+      {
+        "display_name": "Educational Technology and Pedagogy",
+        "score": 0.0010999999940395355,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "automated feedback",
+      "ChatGPT",
+      "Microsoft Excel",
+      "high school students",
+      "student motivation",
+      "learner autonomy",
+      "AI-assisted learning",
+      "spreadsheet skills",
+      "procedural learning",
+      "perceived usefulness",
+      "self-paced learning"
+    ],
+    "concepts": [
+      {
+        "display_name": "Microsoft excel",
+        "score": 0.9032999873161316,
+        "level": 2
+      },
+      {
+        "display_name": "Test (biology)",
+        "score": 0.522599995136261,
+        "level": 2
+      },
+      {
+        "display_name": "Computer science",
+        "score": 0.4864000082015991,
+        "level": 0
+      },
+      {
+        "display_name": "Autonomy",
+        "score": 0.4472000002861023,
+        "level": 2
+      },
+      {
+        "display_name": "Sample (material)",
+        "score": 0.4235999882221222,
+        "level": 2
+      },
+      {
+        "display_name": "Scale (ratio)",
+        "score": 0.40619999170303345,
+        "level": 2
+      },
+      {
+        "display_name": "Psychology",
+        "score": 0.3905999958515167,
+        "level": 0
+      },
+      {
+        "display_name": "Likert scale",
+        "score": 0.3752000033855438,
+        "level": 2
+      },
+      {
+        "display_name": "Mathematics education",
+        "score": 0.3698999881744385,
+        "level": 1
+      },
+      {
+        "display_name": "Microsoft Office",
+        "score": 0.36559998989105225,
+        "level": 2
+      }
+    ],
+    "authorships": [
+      {
+        "author": "Olivia Narcisa Barcia-Pincay",
+        "author_id": "https://openalex.org/A5153974459",
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "author_position": "first",
+        "raw_affiliation_strings": [
+          "Unidad Educativa Particular Redemptio. Ecuador"
+        ]
+      },
+      {
+        "author": "Raidell Avello-Martínez",
+        "author_id": "https://openalex.org/A5154155861",
+        "institutions": [
+          "Universidade da Coruña"
+        ],
+        "countries": [
+          "ES"
+        ],
+        "is_corresponding": false,
+        "author_position": "middle",
+        "raw_affiliation_strings": [
+          "Universidade da Coruña. España"
+        ]
+      },
+      {
+        "author": "Raul Lopez-Fernandez",
+        "author_id": "https://openalex.org/A5100578913",
+        "institutions": [
+          "Universidad Bolivariana del Ecuador"
+        ],
+        "countries": [
+          "EC"
+        ],
+        "is_corresponding": false,
+        "author_position": "last",
+        "raw_affiliation_strings": [
+          "Universidad Bolivariana de Ecuador. Ecuador"
+        ]
+      }
+    ],
+    "openalex": {
+      "id": "https://openalex.org/W7215341000",
+      "cited_by_count": 0,
+      "referenced_works_count": 10,
+      "primary_source": {
+        "id": "https://openalex.org/S7407065637",
+        "display_name": "Revista Científica Multidisciplinaria HEXACIENCIAS",
+        "type": "journal",
+        "issn_l": "3028-8657",
+        "issn": [
+          "3028-8657"
+        ],
+        "is_in_doaj": false
+      }
+    },
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "openalex",
+    "curation_note": "Trabajos tuyos asignados por OpenAlex a perfiles duplicados (A5109565085, A5154155861, A5153711375)."
+  },
+  {
     "id": "https://doi.org/10.64092/OIRJ9616",
     "slug": "revision-de-literatura-y-analisis-de-datos-cientificos-con-inteligencia-artificial-un-enfoque-innovador",
     "title": "Revisión de literatura y análisis de datos científicos con inteligencia artificial: Un enfoque innovador",
@@ -8413,7 +9164,7 @@
     "source": "openalex"
   },
   {
-    "id": "https://doi.org/10.69639/arandu.v13i2.2202",
+    "id": "https://openalex.org/W7162415406",
     "slug": "uso-pedagogico-de-lumio-y-aprendizaje-de-fracciones-en-septimo-grado-estudio-cuasi-experimental-en-educacion-basica",
     "title": "Uso pedagógico de Lumio y aprendizaje de fracciones en séptimo grado: estudio cuasi experimental en educación básica",
     "normalized_title": "uso pedagogico de lumio y aprendizaje de fracciones en septimo grado estudio cuasi experimental en educacion basica",
@@ -8425,15 +9176,15 @@
       "Lorena Elizabeth Guallpa Auqui",
       "Holger Jacinto Jaramillo Jaramillo",
       "Raidell Avello Martínez",
-      "Raúl López Fernandez"
+      "Raúl López Fernández"
     ],
     "author_count": 4,
     "venue": "Arandu UTIC",
-    "publisher": "Universidad Tecnológica Intercontinental",
+    "publisher": "National Technological University",
     "doi": "10.69639/arandu.v13i2.2202",
     "issn": [
-      "2409-2401",
-      "2311-7559"
+      "2311-7559",
+      "2409-2401"
     ],
     "isbn": null,
     "language": "es",
@@ -8441,65 +9192,475 @@
     "issue": "2",
     "first_page": "540",
     "last_page": "566",
-    "page_range": "540-566",
+    "page_range": null,
     "citations": 0,
     "is_open_access": true,
-    "oa_status": "gold",
-    "oa_pdf_url": "https://www.uticvirtual.edu.py/revista.ojs/index.php/revistas/article/download/2202/3585/9746",
-    "oa_landing_page_url": "https://www.uticvirtual.edu.py/revista.ojs/index.php/revistas/article/view/2202",
-    "source_url": "https://www.uticvirtual.edu.py/revista.ojs/index.php/revistas/article/view/2202",
-    "abstract": "El objetivo de este estudio fue analizar el efecto del uso de la plataforma Lumio en el aprendizaje de las fracciones en 27 estudiantes de séptimo año de Educación General Básica de la Unidad Educativa “Libertador Simón Bolívar”. Se empleó un enfoque mixto con diseño cuasi experimental de pretest-postest y una fase cualitativa complementaria basada en observación sistemática, entrevista docente y cuestionario de percepción estudiantil. La intervención pedagógica tuvo una duración de cuatro semanas. Los resultados mostraron mejoras en el rendimiento académico, con incremento de los puntajes entre la evaluación inicial y final, así como mayor motivación, participación y comprensión conceptual. La prueba de rangos con signo de Wilcoxon evidenció diferencias estadísticamente significativas entre pretest y postest (Z = -4.87, p < .001). Se concluye que Lumio, integrado dentro de una estrategia didáctica activa, favorece el aprendizaje de las fracciones y mejora la participación estudiantil en el aula de Matemática.",
-    "abstract_inverted_index": null,
+    "oa_status": "diamond",
+    "oa_pdf_url": "https://revista.utic.edu.py/revista.ojs/index.php/revistas/article/download/2202/3585",
+    "oa_landing_page_url": "https://doi.org/10.69639/arandu.v13i2.2202",
+    "source_url": "https://doi.org/10.69639/arandu.v13i2.2202",
+    "abstract_inverted_index": {
+      "27": [
+        22
+      ],
+      "El": [
+        0
+      ],
+      "objetivo": [
+        1
+      ],
+      "de": [
+        2,
+        11,
+        18,
+        24,
+        27,
+        31,
+        47,
+        62,
+        71,
+        84,
+        103,
+        107,
+        129,
+        137,
+        148
+      ],
+      "este": [
+        3
+      ],
+      "estudio": [
+        4
+      ],
+      "fue": [
+        5
+      ],
+      "analizar": [
+        6
+      ],
+      "el": [
+        7,
+        16,
+        79,
+        135,
+        146
+      ],
+      "efecto": [
+        8
+      ],
+      "del": [
+        9
+      ],
+      "uso": [
+        10
+      ],
+      "la": [
+        12,
+        32,
+        88,
+        142
+      ],
+      "plataforma": [
+        13
+      ],
+      "Lumio": [
+        14
+      ],
+      "en": [
+        15,
+        21,
+        55,
+        78,
+        145
+      ],
+      "aprendizaje": [
+        17,
+        136
+      ],
+      "las": [
+        19,
+        138
+      ],
+      "fracciones": [
+        20,
+        139
+      ],
+      "estudiantes": [
+        23
+      ],
+      "séptimo": [
+        25
+      ],
+      "año": [
+        26
+      ],
+      "Educación": [
+        28
+      ],
+      "General": [
+        29
+      ],
+      "Básica": [
+        30
+      ],
+      "Unidad": [
+        33
+      ],
+      "Educativa": [
+        34
+      ],
+      "“Libertador": [
+        35
+      ],
+      "Simón": [
+        36
+      ],
+      "Bolívar”.": [
+        37
+      ],
+      "Se": [
+        38,
+        123
+      ],
+      "empleó": [
+        39
+      ],
+      "un": [
+        40
+      ],
+      "enfoque": [
+        41
+      ],
+      "mixto": [
+        42
+      ],
+      "con": [
+        43,
+        82,
+        105
+      ],
+      "diseño": [
+        44
+      ],
+      "cuasi": [
+        45
+      ],
+      "experimental": [
+        46
+      ],
+      "pretest–postest": [
+        48
+      ],
+      "y": [
+        49,
+        60,
+        91,
+        98,
+        115,
+        140
+      ],
+      "una": [
+        50,
+        69,
+        130
+      ],
+      "fase": [
+        51
+      ],
+      "cualitativa": [
+        52
+      ],
+      "complementaria": [
+        53
+      ],
+      "basada": [
+        54
+      ],
+      "observación": [
+        56
+      ],
+      "sistemática,": [
+        57
+      ],
+      "entrevista": [
+        58
+      ],
+      "docente": [
+        59
+      ],
+      "cuestionario": [
+        61
+      ],
+      "percepción": [
+        63
+      ],
+      "estudiantil.": [
+        64
+      ],
+      "La": [
+        65,
+        101
+      ],
+      "intervención": [
+        66
+      ],
+      "pedagógica": [
+        67
+      ],
+      "tuvo": [
+        68
+      ],
+      "duración": [
+        70
+      ],
+      "cuatro": [
+        72
+      ],
+      "semanas.": [
+        73
+      ],
+      "Los": [
+        74
+      ],
+      "resultados": [
+        75
+      ],
+      "mostraron": [
+        76
+      ],
+      "mejoras": [
+        77
+      ],
+      "rendimiento": [
+        80
+      ],
+      "académico,": [
+        81
+      ],
+      "incremento": [
+        83
+      ],
+      "los": [
+        85
+      ],
+      "puntajes": [
+        86
+      ],
+      "entre": [
+        87,
+        113
+      ],
+      "evaluación": [
+        89
+      ],
+      "inicial": [
+        90
+      ],
+      "final,": [
+        92
+      ],
+      "así": [
+        93
+      ],
+      "como": [
+        94
+      ],
+      "mayor": [
+        95
+      ],
+      "motivación,": [
+        96
+      ],
+      "participación": [
+        97,
+        143
+      ],
+      "comprensión": [
+        99
+      ],
+      "conceptual.": [
+        100
+      ],
+      "prueba": [
+        102
+      ],
+      "rangos": [
+        104
+      ],
+      "signo": [
+        106
+      ],
+      "Wilcoxon": [
+        108
+      ],
+      "evidenció": [
+        109
+      ],
+      "diferencias": [
+        110
+      ],
+      "estadísticamente": [
+        111
+      ],
+      "significativas": [
+        112
+      ],
+      "pretest": [
+        114
+      ],
+      "postest": [
+        116
+      ],
+      "(Z": [
+        117
+      ],
+      "=": [
+        118
+      ],
+      "-4.87,": [
+        119
+      ],
+      "p": [
+        120
+      ],
+      "<": [
+        121
+      ],
+      ".001).": [
+        122
+      ],
+      "concluye": [
+        124
+      ],
+      "que": [
+        125
+      ],
+      "Lumio,": [
+        126
+      ],
+      "integrado": [
+        127
+      ],
+      "dentro": [
+        128
+      ],
+      "estrategia": [
+        131
+      ],
+      "didáctica": [
+        132
+      ],
+      "activa,": [
+        133
+      ],
+      "favorece": [
+        134
+      ],
+      "mejora": [
+        141
+      ],
+      "estudiantil": [
+        144
+      ],
+      "aula": [
+        147
+      ],
+      "Matemática.": [
+        149
+      ]
+    },
     "topics": [
       {
-        "display_name": "Educational Technology in Learning",
-        "score": null,
+        "display_name": "Mathematics Education and Teaching Techniques",
+        "score": 0.7753999829292297,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      },
+      {
+        "display_name": "Educational Technology and E-Learning",
+        "score": 0.1023000031709671,
         "subfield": "Information Systems",
         "field": "Computer Science",
         "domain": "Physical Sciences"
       },
       {
-        "display_name": "Mathematics Education",
-        "score": null,
+        "display_name": "Education and Technology Integration",
+        "score": 0.05000000074505806,
         "subfield": "Education",
         "field": "Social Sciences",
         "domain": "Social Sciences"
       }
     ],
     "keywords": [
-      "aprendizaje de fracciones",
-      "tecnología educativa",
-      "lumio",
-      "aprendizaje significativo",
-      "educación matemática"
+      "educational technology",
+      "fractions",
+      "mathematics learning",
+      "seventh grade",
+      "student motivation",
+      "student participation",
+      "active learning methodologies",
+      "conceptual understanding",
+      "academic performance"
     ],
     "concepts": [
       {
-        "display_name": "Educational technology",
-        "score": null,
+        "display_name": "Psychology",
+        "score": 0.6500999927520752,
+        "level": 0
+      },
+      {
+        "display_name": "Humanities",
+        "score": 0.5993000268936157,
         "level": 1
+      },
+      {
+        "display_name": "Wilcoxon signed-rank test",
+        "score": 0.3005000054836273,
+        "level": 3
       },
       {
         "display_name": "Mathematics education",
-        "score": null,
+        "score": 0.23319999873638153,
         "level": 1
       },
       {
-        "display_name": "Fractions",
-        "score": null,
+        "display_name": "Test (biology)",
+        "score": 0.2280000001192093,
         "level": 2
+      },
+      {
+        "display_name": "Validation test",
+        "score": 0.21870000660419464,
+        "level": 4
+      },
+      {
+        "display_name": "Data collection",
+        "score": 0.20110000669956207,
+        "level": 2
+      },
+      {
+        "display_name": "Pedagogy",
+        "score": 0.19699999690055847,
+        "level": 1
+      },
+      {
+        "display_name": "Philosophy",
+        "score": 0.17100000381469727,
+        "level": 0
+      },
+      {
+        "display_name": "Research methodology",
+        "score": 0.15219999849796295,
+        "level": 3
       }
     ],
     "authorships": [
       {
         "author": "Lorena Elizabeth Guallpa Auqui",
-        "author_id": null,
-        "institutions": [
-          "Investigador Independiente"
-        ],
-        "countries": [
-          "EC"
-        ],
+        "author_id": "https://openalex.org/A5137005808",
+        "institutions": [],
+        "countries": [],
         "is_corresponding": false,
         "author_position": "first",
         "raw_affiliation_strings": [
@@ -8508,13 +9669,9 @@
       },
       {
         "author": "Holger Jacinto Jaramillo Jaramillo",
-        "author_id": null,
-        "institutions": [
-          "Investigador Independiente"
-        ],
-        "countries": [
-          "EC"
-        ],
+        "author_id": "https://openalex.org/A5137035828",
+        "institutions": [],
+        "countries": [],
         "is_corresponding": false,
         "author_position": "middle",
         "raw_affiliation_strings": [
@@ -8523,13 +9680,9 @@
       },
       {
         "author": "Raidell Avello Martínez",
-        "author_id": "https://openalex.org/A5074957042",
-        "institutions": [
-          "Investigador Independiente"
-        ],
-        "countries": [
-          "EC"
-        ],
+        "author_id": "https://openalex.org/A5109565085",
+        "institutions": [],
+        "countries": [],
         "is_corresponding": false,
         "author_position": "middle",
         "raw_affiliation_strings": [
@@ -8537,14 +9690,10 @@
         ]
       },
       {
-        "author": "Raúl López Fernandez",
-        "author_id": null,
-        "institutions": [
-          "Investigador Independiente"
-        ],
-        "countries": [
-          "EC"
-        ],
+        "author": "Raúl López Fernández",
+        "author_id": "https://openalex.org/A5016763844",
+        "institutions": [],
+        "countries": [],
         "is_corresponding": false,
         "author_position": "last",
         "raw_affiliation_strings": [
@@ -8552,42 +9701,31 @@
         ]
       }
     ],
-    "openalex": null,
-    "crossref": {
-      "doi": "10.69639/arandu.v13i2.2202",
-      "type": "journal-article",
-      "publisher": "Universidad Tecnológica Intercontinental",
-      "language": "es",
-      "url": "https://doi.org/10.69639/arandu.v13i2.2202",
-      "page": "540-566",
-      "volume": "13",
-      "issue": "2",
-      "container_title": "Arandu UTIC",
-      "issn": [
-        "2409-2401",
-        "2311-7559"
-      ],
-      "isbn": null,
-      "subject": [
-        "Ciencias de la Educación"
-      ],
-      "abstract": null,
-      "year": 2026
+    "openalex": {
+      "id": "https://openalex.org/W7162415406",
+      "cited_by_count": 0,
+      "referenced_works_count": 53,
+      "primary_source": {
+        "id": "https://openalex.org/S4404663407",
+        "display_name": "Arandu-UTIC.",
+        "type": "journal",
+        "issn_l": "2311-7559",
+        "issn": [
+          "2311-7559",
+          "2409-2401"
+        ],
+        "is_in_doaj": false
+      }
     },
+    "crossref": null,
     "classification": {
       "level": "",
       "quartile": "",
-      "scope": "Otras bases",
-      "indexed_in": [
-        "Latindex",
-        "Dialnet",
-        "LatinREV",
-        "ROAD"
-      ],
-      "indexing_checked_at": "2026-05-27"
+      "scope": "",
+      "indexed_in": []
     },
-    "source": "manual",
-    "curation_note": "Conservado manualmente 2026-11-28: ya no aparece en el perfil de autor de OpenAlex"
+    "source": "openalex",
+    "curation_note": "Trabajos tuyos asignados por OpenAlex a perfiles duplicados (A5109565085, A5154155861, A5153711375)."
   },
   {
     "id": "https://openalex.org/W4409608990",
@@ -12477,6 +13615,727 @@
       "indexed_in": []
     },
     "source": "openalex"
+  },
+  {
+    "id": "https://openalex.org/W7215324469",
+    "slug": "habilidades-de-aprender-a-aprender-en-estudiantes-de-cuarto-ano-de-medicina",
+    "title": "Habilidades de aprender a aprender en estudiantes de cuarto año de medicina",
+    "normalized_title": "habilidades de aprender a aprender en estudiantes de cuarto ano de medicina",
+    "year": 2025,
+    "publication_date": "2025-02-28",
+    "type": "article",
+    "subtype": null,
+    "authors": [
+      "Amanda Avello Rodríguez",
+      "José Alberto Suárez Amaya",
+      "Yolanda Cabrera Macías",
+      "Raidell Avello Martínez",
+      "Mabel Anay Rodríguez Monteagudo"
+    ],
+    "author_count": 5,
+    "venue": "Educación Médica Superior",
+    "publisher": "Editorial Ciencias Médicas",
+    "doi": null,
+    "issn": [
+      "0864-2141",
+      "1561-2902"
+    ],
+    "isbn": null,
+    "language": "es",
+    "volume": "39",
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "page_range": null,
+    "citations": 2,
+    "is_open_access": true,
+    "oa_status": "hybrid",
+    "oa_pdf_url": "https://ems.sld.cu/index.php/ems/article/download/4331/1609",
+    "oa_landing_page_url": "https://ems.sld.cu/index.php/ems/article/view/4331",
+    "source_url": "https://ems.sld.cu/index.php/ems/article/view/4331",
+    "abstract_inverted_index": {
+      "10": [
+        81
+      ],
+      "21": [
+        132
+      ],
+      "22": [
+        134
+      ],
+      "68": [
+        69
+      ],
+      "Introduction:": [
+        0
+      ],
+      "Medical": [
+        1
+      ],
+      "students,": [
+        2
+      ],
+      "from": [
+        3
+      ],
+      "their": [
+        4,
+        188,
+        205
+      ],
+      "basic": [
+        5
+      ],
+      "training,": [
+        6,
+        189
+      ],
+      "should": [
+        7
+      ],
+      "be": [
+        8,
+        21
+      ],
+      "prepared": [
+        9
+      ],
+      "for": [
+        10
+      ],
+      "the": [
+        11,
+        17,
+        23,
+        85,
+        114,
+        143,
+        200
+      ],
+      "autonomous": [
+        12
+      ],
+      "inquiry": [
+        13
+      ],
+      "of": [
+        14,
+        39,
+        68,
+        88,
+        151,
+        165,
+        170
+      ],
+      "knowledge.": [
+        15
+      ],
+      "Among": [
+        16
+      ],
+      "fundamental": [
+        18
+      ],
+      "skills": [
+        19,
+        25,
+        34,
+        105,
+        179,
+        202
+      ],
+      "to": [
+        20,
+        32,
+        84,
+        90,
+        103,
+        112,
+        142,
+        203
+      ],
+      "acquired,": [
+        22
+      ],
+      "learning-to-learn": [
+        24,
+        156
+      ],
+      "stand": [
+        26
+      ],
+      "out.": [
+        27
+      ],
+      "Objective:": [
+        28
+      ],
+      "To": [
+        29
+      ],
+      "characterize": [
+        30
+      ],
+      "learning": [
+        31,
+        89,
+        102,
+        166,
+        206
+      ],
+      "learn": [
+        33,
+        91,
+        104
+      ],
+      "in": [
+        35,
+        160,
+        180,
+        187,
+        191
+      ],
+      "fourth-academic-year": [
+        36,
+        181
+      ],
+      "medical": [
+        37,
+        182
+      ],
+      "students": [
+        38,
+        70,
+        127,
+        183
+      ],
+      "Universidad": [
+        40
+      ],
+      "de": [
+        41,
+        44
+      ],
+      "Ciencias": [
+        42
+      ],
+      "Médicas": [
+        43
+      ],
+      "Cienfuegos.": [
+        45
+      ],
+      "Methods:": [
+        46
+      ],
+      "A": [
+        47,
+        66,
+        98
+      ],
+      "descriptive": [
+        48
+      ],
+      "cross-sectional": [
+        49
+      ],
+      "research,": [
+        50
+      ],
+      "with": [
+        51
+      ],
+      "a": [
+        52,
+        107
+      ],
+      "mixed": [
+        53
+      ],
+      "quantitative": [
+        54
+      ],
+      "and": [
+        55,
+        63,
+        96,
+        106,
+        123,
+        133,
+        136,
+        173
+      ],
+      "qualitative": [
+        56
+      ],
+      "design,": [
+        57
+      ],
+      "was": [
+        58,
+        71,
+        119,
+        146
+      ],
+      "carried": [
+        59
+      ],
+      "out": [
+        60
+      ],
+      "between": [
+        61
+      ],
+      "March": [
+        62
+      ],
+      "April": [
+        64
+      ],
+      "2024.": [
+        65
+      ],
+      "sample": [
+        67
+      ],
+      "selected": [
+        72
+      ],
+      "by": [
+        73
+      ],
+      "simple": [
+        74
+      ],
+      "random": [
+        75
+      ],
+      "sampling.": [
+        76
+      ],
+      "The": [
+        77,
+        116,
+        126
+      ],
+      "studied": [
+        78
+      ],
+      "variables": [
+        79
+      ],
+      "were": [
+        80,
+        110,
+        128
+      ],
+      "indicators": [
+        82
+      ],
+      "corresponding": [
+        83
+      ],
+      "four": [
+        86
+      ],
+      "dimensions": [
+        87
+      ],
+      "skills:": [
+        92
+      ],
+      "cognitive,": [
+        93
+      ],
+      "metacognitive,": [
+        94
+      ],
+      "affective-motivational": [
+        95
+      ],
+      "communicative.": [
+        97
+      ],
+      "student": [
+        99
+      ],
+      "questionnaire": [
+        100
+      ],
+      "on": [
+        101
+      ],
+      "focus": [
+        108
+      ],
+      "group": [
+        109
+      ],
+      "used": [
+        111
+      ],
+      "obtain": [
+        113
+      ],
+      "information.": [
+        115
+      ],
+      "statistical": [
+        117
+      ],
+      "information": [
+        118
+      ],
+      "processed": [
+        120
+      ],
+      "using": [
+        121
+      ],
+      "Excel": [
+        122
+      ],
+      "Python.": [
+        124
+      ],
+      "Results:": [
+        125
+      ],
+      "predominantly": [
+        129
+      ],
+      "female,": [
+        130
+      ],
+      "aged": [
+        131
+      ],
+      "years,": [
+        135
+      ],
+      "had": [
+        137,
+        153
+      ],
+      "good": [
+        138
+      ],
+      "academic": [
+        139
+      ],
+      "performance.": [
+        140
+      ],
+      "According": [
+        141
+      ],
+      "questionnaire,": [
+        144
+      ],
+      "it": [
+        145
+      ],
+      "found": [
+        147
+      ],
+      "that": [
+        148,
+        197
+      ],
+      "51.5": [
+        149
+      ],
+      "%": [
+        150
+      ],
+      "them": [
+        152
+      ],
+      "moderately": [
+        154
+      ],
+      "developed": [
+        155
+      ],
+      "skills.": [
+        157
+      ],
+      "Insufficiencies": [
+        158
+      ],
+      "persisted": [
+        159
+      ],
+      "planning,": [
+        161
+      ],
+      "problem": [
+        162
+      ],
+      "solving,": [
+        163
+      ],
+      "self-evaluation": [
+        164
+      ],
+      "processes,": [
+        167
+      ],
+      "self-regulation,": [
+        168
+      ],
+      "perception": [
+        169
+      ],
+      "emotional": [
+        171
+      ],
+      "control": [
+        172
+      ],
+      "motivation": [
+        174
+      ],
+      "when": [
+        175
+      ],
+      "studying.": [
+        176
+      ],
+      "Conclusions:": [
+        177
+      ],
+      "Learning-to-learn": [
+        178
+      ],
+      "showed": [
+        184
+      ],
+      "some": [
+        185
+      ],
+      "insufficiencies": [
+        186
+      ],
+      "although,": [
+        190
+      ],
+      "general": [
+        192
+      ],
+      "terms,": [
+        193
+      ],
+      "young": [
+        194
+      ],
+      "people": [
+        195
+      ],
+      "consider": [
+        196
+      ],
+      "they": [
+        198
+      ],
+      "possess": [
+        199
+      ],
+      "necessary": [
+        201
+      ],
+      "manage": [
+        204
+      ],
+      "autonomously.": [
+        207
+      ]
+    },
+    "topics": [
+      {
+        "display_name": "Innovations in Medical Education",
+        "score": 0.7562999725341797,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      },
+      {
+        "display_name": "Innovative Teaching and Learning Methods",
+        "score": 0.19840000569820404,
+        "subfield": "Developmental and Educational Psychology",
+        "field": "Psychology",
+        "domain": "Social Sciences"
+      },
+      {
+        "display_name": "Educational Leadership and Innovation",
+        "score": 0.011800000444054604,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "medical students",
+      "fourth-year medical students",
+      "metacognition",
+      "student self-regulation",
+      "self-assessment",
+      "problem solving",
+      "student motivation",
+      "emotional control",
+      "self-directed learning",
+      "medical education"
+    ],
+    "concepts": [
+      {
+        "display_name": "Psychology",
+        "score": 0.6010000109672546,
+        "level": 0
+      },
+      {
+        "display_name": "Perception",
+        "score": 0.5228999853134155,
+        "level": 2
+      },
+      {
+        "display_name": "Medical education",
+        "score": 0.4636000096797943,
+        "level": 1
+      },
+      {
+        "display_name": "Sample (material)",
+        "score": 0.4262999892234802,
+        "level": 2
+      },
+      {
+        "display_name": "Statistical analysis",
+        "score": 0.3483000099658966,
+        "level": 2
+      },
+      {
+        "display_name": "Mathematics education",
+        "score": 0.34610000252723694,
+        "level": 1
+      },
+      {
+        "display_name": "Medical school",
+        "score": 0.33730000257492065,
+        "level": 2
+      },
+      {
+        "display_name": "Descriptive statistics",
+        "score": 0.335999995470047,
+        "level": 2
+      },
+      {
+        "display_name": "Focus group",
+        "score": 0.3303999900817871,
+        "level": 2
+      },
+      {
+        "display_name": "Control (management)",
+        "score": 0.30889999866485596,
+        "level": 2
+      }
+    ],
+    "authorships": [
+      {
+        "author": "Amanda Avello Rodríguez",
+        "author_id": "https://openalex.org/A5039715030",
+        "institutions": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ],
+        "countries": [
+          "CU"
+        ],
+        "is_corresponding": false,
+        "author_position": "first",
+        "raw_affiliation_strings": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ]
+      },
+      {
+        "author": "José Alberto Suárez Amaya",
+        "author_id": "https://openalex.org/A5154194950",
+        "institutions": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ],
+        "countries": [
+          "CU"
+        ],
+        "is_corresponding": false,
+        "author_position": "middle",
+        "raw_affiliation_strings": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ]
+      },
+      {
+        "author": "Yolanda Cabrera Macías",
+        "author_id": "https://openalex.org/A5010586635",
+        "institutions": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ],
+        "countries": [
+          "CU"
+        ],
+        "is_corresponding": false,
+        "author_position": "middle",
+        "raw_affiliation_strings": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ]
+      },
+      {
+        "author": "Raidell Avello Rodríguez",
+        "author_id": "https://openalex.org/A5153711375",
+        "institutions": [
+          "Universidad Bolivariana del Ecuador"
+        ],
+        "countries": [
+          "EC"
+        ],
+        "is_corresponding": false,
+        "author_position": "middle",
+        "raw_affiliation_strings": [
+          "Universidad Bolivariana del Ecuador"
+        ]
+      },
+      {
+        "author": "Mabel Anay Rodríguez Monteagudo",
+        "author_id": "https://openalex.org/A5103907877",
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "author_position": "last",
+        "raw_affiliation_strings": [
+          "Universidad de Ciencias"
+        ]
+      }
+    ],
+    "openalex": {
+      "id": "https://openalex.org/W7215324469",
+      "cited_by_count": 2,
+      "referenced_works_count": 12,
+      "primary_source": {
+        "id": "https://openalex.org/S4306508794",
+        "display_name": "Educación Médica Superior",
+        "type": "journal",
+        "issn_l": "0864-2141",
+        "issn": [
+          "0864-2141",
+          "1561-2902"
+        ],
+        "is_in_doaj": false
+      }
+    },
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "openalex",
+    "curation_note": "Trabajos tuyos asignados por OpenAlex a perfiles duplicados (A5109565085, A5154155861, A5153711375)."
   },
   {
     "id": "https://openalex.org/W4412902609",
@@ -23523,6 +25382,1199 @@
     "source": "openalex"
   },
   {
+    "id": "https://openalex.org/W7217541932",
+    "slug": "analisis-de-cluster-para-la-clasificacion-de-pacientes-atendidos-en-consulta-de-infertilidad",
+    "title": "Análisis de clúster para la clasificación de pacientes atendidos en consulta de infertilidad",
+    "normalized_title": "analisis de cluster para la clasificacion de pacientes atendidos en consulta de infertilidad",
+    "year": 2024,
+    "publication_date": "2024-03-13",
+    "type": "article",
+    "subtype": null,
+    "authors": [
+      "Mabel A. Rodríguez-Monteagudo",
+      "Raidell Avello-Martínez",
+      "Amanda Avello Rodríguez"
+    ],
+    "author_count": 3,
+    "venue": "Revista Cubana de Informática Médica",
+    "publisher": "Editorial Ciencias Médicas",
+    "doi": null,
+    "issn": [
+      "1684-1859"
+    ],
+    "isbn": null,
+    "language": "es",
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "page_range": null,
+    "citations": 1,
+    "is_open_access": true,
+    "oa_status": "diamond",
+    "oa_pdf_url": "https://revinformatica.sld.cu/index.php/rcim/article/download/692/pdf",
+    "oa_landing_page_url": "https://revinformatica.sld.cu/index.php/rcim/article/view/692",
+    "source_url": "https://revinformatica.sld.cu/index.php/rcim/article/view/692",
+    "abstract_inverted_index": {
+      "2": [
+        95
+      ],
+      "128": [
+        91,
+        324
+      ],
+      "2019": [
+        83,
+        317
+      ],
+      "Introducción:": [
+        0
+      ],
+      "el": [
+        1,
+        4,
+        45,
+        81,
+        98,
+        104,
+        220
+      ],
+      "espermograma": [
+        2,
+        111
+      ],
+      "es": [
+        3
+      ],
+      "examen": [
+        5
+      ],
+      "clínico": [
+        6
+      ],
+      "que": [
+        7,
+        155,
+        202
+      ],
+      "brinda": [
+        8
+      ],
+      "la": [
+        9,
+        14,
+        34,
+        39,
+        68,
+        73,
+        160,
+        166,
+        181,
+        194
+      ],
+      "visión": [
+        10
+      ],
+      "más": [
+        11,
+        125,
+        157
+      ],
+      "amplia": [
+        12
+      ],
+      "de": [
+        13,
+        24,
+        33,
+        36,
+        42,
+        47,
+        49,
+        61,
+        67,
+        70,
+        78,
+        137,
+        162,
+        180,
+        183,
+        185,
+        196,
+        223,
+        228
+      ],
+      "capacidad": [
+        15
+      ],
+      "reproductiva": [
+        16
+      ],
+      "del": [
+        17,
+        52,
+        76,
+        110,
+        130,
+        199
+      ],
+      "hombre": [
+        18
+      ],
+      "e": [
+        19
+      ],
+      "incluye": [
+        20
+      ],
+      "un": [
+        21,
+        58,
+        134
+      ],
+      "gran": [
+        22
+      ],
+      "número": [
+        23
+      ],
+      "parámetros": [
+        25,
+        129,
+        198
+      ],
+      "a": [
+        26,
+        29,
+        38,
+        56,
+        65,
+        72,
+        133,
+        177,
+        206,
+        255,
+        282,
+        443
+      ],
+      "interpretar.Objetivo:": [
+        27
+      ],
+      "caracterizar": [
+        28,
+        204
+      ],
+      "los": [
+        30,
+        62,
+        108,
+        128,
+        138,
+        144,
+        163,
+        178,
+        197
+      ],
+      "pacientes": [
+        31,
+        66,
+        179
+      ],
+      "masculinos": [
+        32
+      ],
+      "Consulta": [
+        35,
+        69
+      ],
+      "Atención": [
+        37,
+        71
+      ],
+      "Pareja": [
+        40,
+        74
+      ],
+      "Infértil": [
+        41,
+        75
+      ],
+      "Cienfuegos": [
+        43,
+        186,
+        280,
+        309,
+        413
+      ],
+      "mediante": [
+        44
+      ],
+      "análisis": [
+        46,
+        227
+      ],
+      "clúster": [
+        48
+      ],
+      "las": [
+        50,
+        118,
+        149,
+        154
+      ],
+      "variables": [
+        51
+      ],
+      "espermograma.Métodos:": [
+        53
+      ],
+      "se": [
+        54,
+        174
+      ],
+      "llevó": [
+        55
+      ],
+      "cabo": [
+        57
+      ],
+      "estudio": [
+        59
+      ],
+      "transversal": [
+        60
+      ],
+      "espermogramas": [
+        63
+      ],
+      "realizados": [
+        64
+      ],
+      "municipio": [
+        77
+      ],
+      "Cienfuegos,": [
+        79
+      ],
+      "en": [
+        80,
+        103,
+        116,
+        127,
+        187,
+        193
+      ],
+      "período": [
+        82
+      ],
+      "–": [
+        84
+      ],
+      "2020.": [
+        85,
+        319
+      ],
+      "La": [
+        86
+      ],
+      "muestra": [
+        87
+      ],
+      "estuvo": [
+        88
+      ],
+      "compuesta": [
+        89
+      ],
+      "por": [
+        90
+      ],
+      "pacientes.": [
+        92,
+        139
+      ],
+      "Se": [
+        93
+      ],
+      "crearon": [
+        94
+      ],
+      "clústeres": [
+        96,
+        146,
+        189,
+        210
+      ],
+      "utilizando": [
+        97
+      ],
+      "algoritmo": [
+        99
+      ],
+      "k-medias": [
+        100,
+        232
+      ],
+      "jerárquico,": [
+        101
+      ],
+      "ejecutado": [
+        102
+      ],
+      "lenguaje": [
+        105
+      ],
+      "estadístico": [
+        106
+      ],
+      "R.Resultados:": [
+        107
+      ],
+      "valores": [
+        109,
+        124
+      ],
+      "arrojaron": [
+        112
+      ],
+      "rangos": [
+        113
+      ],
+      "muy": [
+        114
+      ],
+      "amplios": [
+        115
+      ],
+      "todas": [
+        117,
+        148
+      ],
+      "variables.": [
+        119,
+        353
+      ],
+      "El": [
+        120
+      ],
+      "primer": [
+        121
+      ],
+      "grupo,": [
+        122
+      ],
+      "con": [
+        123,
+        190
+      ],
+      "favorables": [
+        126
+      ],
+      "espermograma,": [
+        131,
+        200
+      ],
+      "incluyó": [
+        132
+      ],
+      "82,8": [
+        135
+      ],
+      "%": [
+        136
+      ],
+      "Existieron": [
+        140
+      ],
+      "diferencias": [
+        141,
+        191
+      ],
+      "significativas": [
+        142,
+        192
+      ],
+      "entre": [
+        143
+      ],
+      "dos": [
+        145,
+        188
+      ],
+      "para": [
+        147,
+        159,
+        214,
+        219
+      ],
+      "variables,": [
+        150,
+        381
+      ],
+      "excepto": [
+        151
+      ],
+      "leucocitos,": [
+        152
+      ],
+      "y": [
+        153,
+        172
+      ],
+      "resultaron": [
+        156
+      ],
+      "definitorias": [
+        158
+      ],
+      "formación": [
+        161
+      ],
+      "mismos": [
+        164
+      ],
+      "fueron": [
+        165
+      ],
+      "vitalidad,": [
+        167
+      ],
+      "movilidad": [
+        168,
+        170
+      ],
+      "rápida,": [
+        169
+      ],
+      "total": [
+        171,
+        397
+      ],
+      "concentración.Conclusiones:": [
+        173
+      ],
+      "consiguió": [
+        175
+      ],
+      "agrupar": [
+        176
+      ],
+      "consulta": [
+        182
+      ],
+      "infertilidad": [
+        184
+      ],
+      "mayoría": [
+        195
+      ],
+      "lo": [
+        201
+      ],
+      "posibilitó": [
+        203
+      ],
+      "globalmente": [
+        205
+      ],
+      "esta": [
+        207
+      ],
+      "población.": [
+        208
+      ],
+      "Estos": [
+        209
+      ],
+      "pudieran": [
+        211
+      ],
+      "servir": [
+        212
+      ],
+      "posteriormente": [
+        213
+      ],
+      "crear": [
+        215
+      ],
+      "una": [
+        216
+      ],
+      "herramienta": [
+        217
+      ],
+      "complementaria": [
+        218
+      ],
+      "diagnóstico": [
+        221
+      ],
+      "individual": [
+        222,
+        448
+      ],
+      "estos": [
+        224
+      ],
+      "pacientes.Palabras": [
+        225
+      ],
+      "clave:": [
+        226
+      ],
+      "clúster;": [
+        229
+      ],
+      "infertilidad;": [
+        230
+      ],
+      "espermograma;": [
+        231
+      ],
+      "jerárquico;": [
+        233
+      ],
+      "aprendizaje": [
+        234
+      ],
+      "no": [
+        235
+      ],
+      "supervisado.": [
+        236
+      ],
+      "ABSTRACTIntroduction:": [
+        237
+      ],
+      "Spermogram": [
+        238
+      ],
+      "is": [
+        239
+      ],
+      "the": [
+        240,
+        245,
+        249,
+        265,
+        270,
+        273,
+        276,
+        292,
+        299,
+        302,
+        305,
+        315,
+        331,
+        337,
+        344,
+        352,
+        362,
+        368,
+        375,
+        380,
+        384,
+        406,
+        409,
+        423,
+        447
+      ],
+      "clinical": [
+        241
+      ],
+      "examination": [
+        242
+      ],
+      "that": [
+        243,
+        386
+      ],
+      "provides": [
+        244
+      ],
+      "broadest": [
+        246
+      ],
+      "view": [
+        247
+      ],
+      "of": [
+        248,
+        258,
+        275,
+        285,
+        291,
+        304,
+        323,
+        343,
+        367,
+        422,
+        450
+      ],
+      "male": [
+        250,
+        266
+      ],
+      "reproductive": [
+        251
+      ],
+      "capacity": [
+        252
+      ],
+      "and": [
+        253,
+        399
+      ],
+      "includes": [
+        254
+      ],
+      "large": [
+        256
+      ],
+      "number": [
+        257
+      ],
+      "parameters": [
+        259
+      ],
+      "to": [
+        260,
+        404,
+        430,
+        441
+      ],
+      "be": [
+        261,
+        439
+      ],
+      "interpreted.Objective:": [
+        262
+      ],
+      "To": [
+        263
+      ],
+      "characterize": [
+        264,
+        431
+      ],
+      "patients": [
+        267,
+        296,
+        407
+      ],
+      "attended": [
+        268
+      ],
+      "at": [
+        269,
+        298
+      ],
+      "Consultation": [
+        271,
+        300
+      ],
+      "for": [
+        272,
+        301,
+        378,
+        390,
+        446
+      ],
+      "Care": [
+        274,
+        303
+      ],
+      "Infertile": [
+        277,
+        306
+      ],
+      "Couple": [
+        278,
+        307
+      ],
+      "in": [
+        279,
+        308,
+        314,
+        350,
+        361,
+        412,
+        420
+      ],
+      "through": [
+        281
+      ],
+      "cluster": [
+        283,
+        453
+      ],
+      "analysis": [
+        284
+      ],
+      "spermogram": [
+        286,
+        345,
+        363,
+        424
+      ],
+      "variables.Methods:": [
+        287
+      ],
+      "A": [
+        288
+      ],
+      "cross-sectional": [
+        289
+      ],
+      "study": [
+        290
+      ],
+      "spermograms": [
+        293
+      ],
+      "performed": [
+        294
+      ],
+      "on": [
+        295
+      ],
+      "seen": [
+        297
+      ],
+      "Municipality": [
+        310
+      ],
+      "was": [
+        311,
+        402
+      ],
+      "carried": [
+        312
+      ],
+      "out": [
+        313
+      ],
+      "period": [
+        316
+      ],
+      "-": [
+        318
+      ],
+      "The": [
+        320,
+        341,
+        354
+      ],
+      "sample": [
+        321
+      ],
+      "consisted": [
+        322
+      ],
+      "patients.": [
+        325,
+        369
+      ],
+      "Two": [
+        326
+      ],
+      "clusters": [
+        327,
+        416,
+        436
+      ],
+      "were": [
+        328,
+        371,
+        387
+      ],
+      "created": [
+        329
+      ],
+      "using": [
+        330
+      ],
+      "hierarchical": [
+        332,
+        457
+      ],
+      "k-means": [
+        333
+      ],
+      "algorithm,": [
+        334
+      ],
+      "executed": [
+        335
+      ],
+      "by": [
+        336
+      ],
+      "R": [
+        338
+      ],
+      "statistical": [
+        339
+      ],
+      "language.Results:": [
+        340
+      ],
+      "values": [
+        342,
+        360
+      ],
+      "showed": [
+        346
+      ],
+      "very": [
+        347
+      ],
+      "wide": [
+        348
+      ],
+      "ranges": [
+        349
+      ],
+      "all": [
+        351,
+        379
+      ],
+      "first": [
+        355
+      ],
+      "group,": [
+        356
+      ],
+      "with": [
+        357,
+        417
+      ],
+      "more": [
+        358
+      ],
+      "favorable": [
+        359
+      ],
+      "parameters,": [
+        364,
+        425
+      ],
+      "included": [
+        365
+      ],
+      "82.8%": [
+        366
+      ],
+      "There": [
+        370
+      ],
+      "significant": [
+        372,
+        418
+      ],
+      "differences": [
+        373,
+        419
+      ],
+      "between": [
+        374
+      ],
+      "two": [
+        376,
+        415
+      ],
+      "clutters": [
+        377
+      ],
+      "except": [
+        382
+      ],
+      "leukocytes;": [
+        383
+      ],
+      "ones": [
+        385
+      ],
+      "most": [
+        388,
+        421
+      ],
+      "defining": [
+        389
+      ],
+      "their": [
+        391
+      ],
+      "formation": [
+        392
+      ],
+      "were:": [
+        393
+      ],
+      "vitality,": [
+        394
+      ],
+      "rapid": [
+        395
+      ],
+      "mobility,": [
+        396,
+        398
+      ],
+      "concentration.Conclusions:": [
+        400
+      ],
+      "It": [
+        401
+      ],
+      "possible": [
+        403,
+        429
+      ],
+      "group": [
+        405
+      ],
+      "from": [
+        408
+      ],
+      "infertility": [
+        410
+      ],
+      "consultation": [
+        411
+      ],
+      "into": [
+        414
+      ],
+      "which": [
+        426
+      ],
+      "made": [
+        427
+      ],
+      "it": [
+        428
+      ],
+      "this": [
+        432
+      ],
+      "population": [
+        433
+      ],
+      "globally.": [
+        434
+      ],
+      "These": [
+        435
+      ],
+      "could": [
+        437
+      ],
+      "later": [
+        438
+      ],
+      "used": [
+        440
+      ],
+      "create": [
+        442
+      ],
+      "complementary": [
+        444
+      ],
+      "tool": [
+        445
+      ],
+      "diagnosis": [
+        449
+      ],
+      "these": [
+        451
+      ],
+      "patients.Keywords:": [
+        452
+      ],
+      "analysis;": [
+        454
+      ],
+      "infertility;": [
+        455
+      ],
+      "spermogram;": [
+        456
+      ],
+      "k-means;": [
+        458
+      ],
+      "unsupervised": [
+        459
+      ],
+      "learning.": [
+        460
+      ]
+    },
+    "topics": [
+      {
+        "display_name": "Sperm and Testicular Function",
+        "score": 0.9779999852180481,
+        "subfield": "Reproductive Medicine",
+        "field": "Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "display_name": "Reproductive Health and Technologies",
+        "score": 0.00839999970048666,
+        "subfield": "Reproductive Medicine",
+        "field": "Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "display_name": "Male Reproductive Health Studies",
+        "score": 0.005100000184029341,
+        "subfield": "Urology",
+        "field": "Medicine",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "male infertility",
+      "semen analysis",
+      "clustering",
+      "semen parameters",
+      "sperm viability",
+      "sperm motility",
+      "sperm concentration",
+      "patient classification",
+      "Cienfuegos",
+      "unsupervised learning",
+      "male fertility"
+    ],
+    "concepts": [
+      {
+        "display_name": "Humanities",
+        "score": 0.6011000275611877,
+        "level": 1
+      },
+      {
+        "display_name": "Medicine",
+        "score": 0.34529998898506165,
+        "level": 0
+      },
+      {
+        "display_name": "Research methodology",
+        "score": 0.32749998569488525,
+        "level": 3
+      },
+      {
+        "display_name": "Gynecology",
+        "score": 0.27379998564720154,
+        "level": 1
+      },
+      {
+        "display_name": "Geography",
+        "score": 0.2459000051021576,
+        "level": 0
+      },
+      {
+        "display_name": "Psychology",
+        "score": 0.2451000064611435,
+        "level": 0
+      },
+      {
+        "display_name": "Sex education",
+        "score": 0.22419999539852142,
+        "level": 3
+      },
+      {
+        "display_name": "Cartography",
+        "score": 0.19840000569820404,
+        "level": 1
+      },
+      {
+        "display_name": "Statistical analysis",
+        "score": 0.18449999392032623,
+        "level": 2
+      },
+      {
+        "display_name": "Biology",
+        "score": 0.18379999697208405,
+        "level": 0
+      }
+    ],
+    "authorships": [
+      {
+        "author": "Mabel A. Rodríguez-Monteagudo",
+        "author_id": "https://openalex.org/A5043662552",
+        "institutions": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ],
+        "countries": [
+          "CU"
+        ],
+        "is_corresponding": false,
+        "author_position": "first",
+        "raw_affiliation_strings": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ]
+      },
+      {
+        "author": "Raidell Avello-Martínez",
+        "author_id": "https://openalex.org/A5154155861",
+        "institutions": [
+          "Universidad Bolivariana del Ecuador"
+        ],
+        "countries": [
+          "EC"
+        ],
+        "is_corresponding": false,
+        "author_position": "middle",
+        "raw_affiliation_strings": [
+          "Universidad Bolivariana del Ecuador"
+        ]
+      },
+      {
+        "author": "Amanda Avello Rodríguez",
+        "author_id": "https://openalex.org/A5039715030",
+        "institutions": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ],
+        "countries": [
+          "CU"
+        ],
+        "is_corresponding": false,
+        "author_position": "last",
+        "raw_affiliation_strings": [
+          "Universidad de Ciencias Médicas de Cienfuegos"
+        ]
+      }
+    ],
+    "openalex": {
+      "id": "https://openalex.org/W7217541932",
+      "cited_by_count": 1,
+      "referenced_works_count": 29,
+      "primary_source": {
+        "id": "https://openalex.org/S4306526454",
+        "display_name": "Revista Cubana de Informática Médica",
+        "type": "journal",
+        "issn_l": null,
+        "issn": [
+          "1684-1859"
+        ],
+        "is_in_doaj": true
+      }
+    },
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "openalex",
+    "curation_note": "Trabajos tuyos asignados por OpenAlex a perfiles duplicados (A5109565085, A5154155861, A5153711375)."
+  },
+  {
     "id": "https://openalex.org/W4404362227",
     "slug": "analisis-de-iniciativas-internacionales-en-alfabetizacion-en-datos",
     "title": "Análisis de iniciativas internacionales en alfabetización en datos",
@@ -27685,6 +30737,151 @@
       "indexed_in": []
     },
     "source": "openalex"
+  },
+  {
+    "id": "manual:moodle-logs-analytics-an-open-web-application-to-monitor-student-activity",
+    "slug": "moodle-logs-analytics-an-open-web-application-to-monitor-student-activity",
+    "normalized_title": "moodle logs analytics an open web application to monitor student activity",
+    "author_count": 3,
+    "citations": null,
+    "doi": null,
+    "publication_date": null,
+    "subtype": null,
+    "publisher": null,
+    "issn": null,
+    "isbn": null,
+    "page_range": null,
+    "oa_status": null,
+    "oa_pdf_url": null,
+    "oa_landing_page_url": "https://rus.ucf.edu.cu/index.php/rus/article/view/4030",
+    "abstract": null,
+    "abstract_inverted_index": null,
+    "topics": [],
+    "keywords": [],
+    "concepts": [],
+    "authorships": [],
+    "openalex": null,
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "manual",
+    "title": "Moodle Logs Analytics: an open web application to monitor student activity",
+    "year": 2023,
+    "type": "article",
+    "authors": [
+      "Raidell Avello Martínez",
+      "Denis Fernández Álvarez",
+      "Víctor Gustavo Gómez Rodríguez"
+    ],
+    "venue": "Universidad y Sociedad",
+    "volume": "15",
+    "issue": "4",
+    "language": "en",
+    "source_url": "https://rus.ucf.edu.cu/index.php/rus/article/view/4030",
+    "is_open_access": true
+  },
+  {
+    "id": "manual:covid19-y-plataformas-de-tele-formacion-impacto-de-politicas-publicas",
+    "slug": "covid19-y-plataformas-de-tele-formacion-impacto-de-politicas-publicas",
+    "normalized_title": "covid19 y plataformas de tele formacion impacto de politicas publicas",
+    "author_count": 3,
+    "citations": null,
+    "doi": null,
+    "publication_date": null,
+    "subtype": null,
+    "publisher": null,
+    "issn": null,
+    "isbn": null,
+    "page_range": null,
+    "oa_status": null,
+    "oa_pdf_url": null,
+    "oa_landing_page_url": "https://rus.ucf.edu.cu/index.php/rus/article/view/2599",
+    "abstract": null,
+    "abstract_inverted_index": null,
+    "topics": [],
+    "keywords": [],
+    "concepts": [],
+    "authorships": [],
+    "openalex": null,
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "manual",
+    "title": "Covid19 y plataformas de tele-formación. Impacto de políticas públicas",
+    "year": 2022,
+    "type": "article",
+    "authors": [
+      "Raidell Avello Martínez",
+      "Denis Fernández Álvarez",
+      "M. Cortés Iglesias"
+    ],
+    "venue": "Universidad y Sociedad",
+    "volume": "14",
+    "issue": "1",
+    "first_page": "655",
+    "last_page": "662",
+    "language": "es",
+    "source_url": "https://rus.ucf.edu.cu/index.php/rus/article/view/2599",
+    "is_open_access": true
+  },
+  {
+    "id": "manual:satisfaccion-con-la-vida-en-tiempos-de-pandemia-un-estudio-en-universitarios-de-",
+    "slug": "satisfaccion-con-la-vida-en-tiempos-de-pandemia-un-estudio-en-universitarios-de-la-ciudad-de-lima",
+    "normalized_title": "satisfaccion con la vida en tiempos de pandemia un estudio en universitarios de la ciudad de lima",
+    "author_count": 6,
+    "citations": null,
+    "doi": null,
+    "publication_date": null,
+    "subtype": null,
+    "publisher": null,
+    "issn": null,
+    "isbn": null,
+    "page_range": null,
+    "oa_status": null,
+    "oa_pdf_url": null,
+    "oa_landing_page_url": "https://rus.ucf.edu.cu/index.php/rus/article/view/3242",
+    "abstract": null,
+    "abstract_inverted_index": null,
+    "topics": [],
+    "keywords": [],
+    "concepts": [],
+    "authorships": [],
+    "openalex": null,
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "manual",
+    "title": "Satisfacción con la vida en tiempos de pandemia: un estudio en universitarios de la ciudad de Lima",
+    "year": 2022,
+    "type": "article",
+    "authors": [
+      "D. Arias-Chávez",
+      "H. Jimenez-Pacheco",
+      "J. E. Postigo-Zumarán",
+      "L. M. Cangalaya-Sevillano",
+      "W. Choquehuanca-Quispe",
+      "Raidell Avello Martínez"
+    ],
+    "venue": "Universidad y Sociedad",
+    "volume": "14",
+    "issue": "5",
+    "first_page": "465",
+    "last_page": "471",
+    "language": "es",
+    "source_url": "https://rus.ucf.edu.cu/index.php/rus/article/view/3242",
+    "is_open_access": true
   },
   {
     "id": "https://openalex.org/W3160940830",
@@ -34200,7 +37397,7 @@
       "Raidell Avello Martínez"
     ],
     "author_count": 3,
-    "venue": "Revista MENDIVE",
+    "venue": "Mendive. Revista de Educación",
     "publisher": "University of Pinar del Río",
     "doi": null,
     "issn": [
@@ -34739,7 +37936,7 @@
       "Moisés Quintana Álvarez"
     ],
     "author_count": 5,
-    "venue": "Revista cubana de medicina militar",
+    "venue": "Revista Cubana de Medicina Militar",
     "publisher": null,
     "doi": null,
     "issn": [
@@ -35948,7 +39145,7 @@
       "Raidell Avello Martínez"
     ],
     "author_count": 4,
-    "venue": "Revista cubana de medicina militar",
+    "venue": "Revista Cubana de Medicina Militar",
     "publisher": null,
     "doi": null,
     "issn": [
@@ -38891,6 +42088,967 @@
     "source": "openalex"
   },
   {
+    "id": "https://openalex.org/W2277885552",
+    "slug": "una-experiencia-con-moodle-y-herramientas-web-2-0-en-el-postgrado",
+    "title": "Una experiencia con Moodle y herramientas Web 2.0 en el postgrado",
+    "normalized_title": "una experiencia con moodle y herramientas web 2 0 en el postgrado",
+    "year": 2016,
+    "publication_date": "2017-01-03",
+    "type": "article",
+    "subtype": null,
+    "authors": [
+      "Raidell Avello Martínez",
+      "Raúl Rodríguez Muñoz",
+      "Jorge Osmani DueÃ±as Figueredo"
+    ],
+    "author_count": 3,
+    "venue": "Universidad y Sociedad",
+    "publisher": null,
+    "doi": null,
+    "issn": null,
+    "isbn": null,
+    "language": "es",
+    "volume": "8",
+    "issue": "4",
+    "first_page": "57",
+    "last_page": "63",
+    "page_range": null,
+    "citations": 29,
+    "is_open_access": false,
+    "oa_status": "closed",
+    "oa_pdf_url": null,
+    "oa_landing_page_url": null,
+    "source_url": "http://scielo.sld.cu/pdf/rus/v8n4/rus07416.pdf",
+    "abstract_inverted_index": {
+      "Moodle": [
+        0,
+        196
+      ],
+      "parecen": [
+        1
+      ],
+      "estar": [
+        2
+      ],
+      "en": [
+        3,
+        19,
+        59,
+        64,
+        68,
+        79,
+        98,
+        131
+      ],
+      "sus": [
+        4,
+        132
+      ],
+      "limites": [
+        5
+      ],
+      "y": [
+        6,
+        11,
+        52,
+        84,
+        95,
+        134,
+        152
+      ],
+      "se": [
+        7,
+        110,
+        129,
+        136
+      ],
+      "comienzan": [
+        8
+      ],
+      "a": [
+        9,
+        56,
+        154,
+        163,
+        250
+      ],
+      "complementar": [
+        10
+      ],
+      "extenderse": [
+        12
+      ],
+      "con": [
+        13,
+        173
+      ],
+      "otras": [
+        14
+      ],
+      "herramientas": [
+        15,
+        48,
+        75
+      ],
+      "de": [
+        16,
+        21,
+        43,
+        46,
+        62,
+        71,
+        82,
+        86,
+        101,
+        107,
+        125,
+        138,
+        147,
+        178
+      ],
+      "trabajo": [
+        17,
+        38
+      ],
+      "colaborativo": [
+        18
+      ],
+      "red": [
+        20
+      ],
+      "gran": [
+        22
+      ],
+      "desarrollo": [
+        23
+      ],
+      "como": [
+        24,
+        54
+      ],
+      "las": [
+        25,
+        105,
+        145
+      ],
+      "que": [
+        26,
+        77,
+        113,
+        128,
+        135,
+        166
+      ],
+      "conforman": [
+        27
+      ],
+      "el": [
+        28,
+        34,
+        92,
+        142
+      ],
+      "entramado": [
+        29
+      ],
+      "web": [
+        30,
+        49,
+        183,
+        223,
+        240,
+        356
+      ],
+      "2.0.": [
+        31
+      ],
+      "Por": [
+        32
+      ],
+      "ello": [
+        33
+      ],
+      "proposito": [
+        35
+      ],
+      "del": [
+        36
+      ],
+      "presente": [
+        37
+      ],
+      "es": [
+        39
+      ],
+      "describir": [
+        40
+      ],
+      "una": [
+        41
+      ],
+      "experiencia": [
+        42,
+        117
+      ],
+      "la": [
+        44,
+        65,
+        69,
+        80,
+        116,
+        119,
+        123,
+        155
+      ],
+      "utilizacion": [
+        45
+      ],
+      "dos": [
+        47,
+        74
+      ],
+      "2.0": [
+        50,
+        224,
+        241
+      ],
+      "(Scoop.it": [
+        51,
+        243
+      ],
+      "Diigo)": [
+        53,
+        245
+      ],
+      "complemento": [
+        55
+      ],
+      "MOODLE": [
+        57,
+        248
+      ],
+      "empleado": [
+        58
+      ],
+      "un": [
+        60,
+        160,
+        174
+      ],
+      "curso": [
+        61
+      ],
+      "postgrado": [
+        63
+      ],
+      "modalidad": [
+        66
+      ],
+      "b-learning": [
+        67,
+        255
+      ],
+      "Universidad": [
+        70
+      ],
+      "Cienfuegos.": [
+        72,
+        261
+      ],
+      "Las": [
+        73
+      ],
+      "seleccionadas,": [
+        76
+      ],
+      "entran": [
+        78
+      ],
+      "categoria": [
+        81
+      ],
+      "gestion": [
+        83
+      ],
+      "curacion": [
+        85
+      ],
+      "contenidos,": [
+        87
+      ],
+      "tienen": [
+        88
+      ],
+      "grandes": [
+        89
+      ],
+      "posibilidades": [
+        90,
+        146
+      ],
+      "para": [
+        91,
+        118,
+        141
+      ],
+      "filtrado,": [
+        93
+      ],
+      "marcado": [
+        94
+      ],
+      "compartir": [
+        96,
+        126
+      ],
+      "informacion": [
+        97,
+        156
+      ],
+      "los": [
+        99,
+        108,
+        171
+      ],
+      "cursos": [
+        100
+      ],
+      "cualquier": [
+        102
+      ],
+      "nivel.": [
+        103
+      ],
+      "En": [
+        104
+      ],
+      "opiniones": [
+        106
+      ],
+      "estudiantes": [
+        109
+      ],
+      "puede": [
+        111
+      ],
+      "apreciar": [
+        112
+      ],
+      "fue": [
+        114
+      ],
+      "positiva": [
+        115
+      ],
+      "mayoria,": [
+        120
+      ],
+      "al": [
+        121
+      ],
+      "alegar": [
+        122
+      ],
+      "posibilidad": [
+        124
+      ],
+      "recursos": [
+        127,
+        165
+      ],
+      "encuentran": [
+        130
+      ],
+      "busquedas": [
+        133
+      ],
+      "consideran": [
+        137
+      ],
+      "interes": [
+        139
+      ],
+      "comun": [
+        140
+      ],
+      "grupo,": [
+        143
+      ],
+      "ademas,": [
+        144
+      ],
+      "agregarle": [
+        148
+      ],
+      "palabras": [
+        149
+      ],
+      "clave": [
+        150
+      ],
+      "marcas": [
+        151
+      ],
+      "comentarios": [
+        153
+      ],
+      "compartida": [
+        157
+      ],
+      "le": [
+        158
+      ],
+      "proporciona": [
+        159
+      ],
+      "valor": [
+        161
+      ],
+      "anadido": [
+        162
+      ],
+      "estos": [
+        164
+      ],
+      "luego": [
+        167
+      ],
+      "son": [
+        168
+      ],
+      "visitados": [
+        169
+      ],
+      "por": [
+        170
+      ],
+      "demas": [
+        172
+      ],
+      "analisis": [
+        175
+      ],
+      "critico": [
+        176
+      ],
+      "previo": [
+        177
+      ],
+      "participantes.Palabras": [
+        179
+      ],
+      "clave:Moodle,": [
+        180
+      ],
+      "scoop.it,": [
+        181
+      ],
+      "diigo,": [
+        182,
+        355
+      ],
+      "2.0,": [
+        184,
+        357
+      ],
+      "tecnologia": [
+        185
+      ],
+      "educativa. ABSTRACTVirtual": [
+        186
+      ],
+      "learning": [
+        187
+      ],
+      "environments": [
+        188
+      ],
+      "and": [
+        189,
+        195,
+        203,
+        208,
+        244,
+        273,
+        281,
+        307,
+        325,
+        339
+      ],
+      "virtual": [
+        190
+      ],
+      "classrooms": [
+        191
+      ],
+      "as": [
+        192,
+        218
+      ],
+      "Blackboard,": [
+        193
+      ],
+      "WebCT": [
+        194
+      ],
+      "seem": [
+        197
+      ],
+      "to": [
+        198,
+        206,
+        210,
+        233,
+        246,
+        321,
+        327,
+        336
+      ],
+      "be": [
+        199
+      ],
+      "within": [
+        200
+      ],
+      "their": [
+        201,
+        305
+      ],
+      "limits": [
+        202
+      ],
+      "are": [
+        204,
+        266,
+        309,
+        341
+      ],
+      "beginning": [
+        205
+      ],
+      "complement": [
+        207
+      ],
+      "extend": [
+        209
+      ],
+      "other": [
+        211
+      ],
+      "tools": [
+        212,
+        242,
+        264
+      ],
+      "for": [
+        213,
+        278,
+        314
+      ],
+      "collaborative": [
+        214
+      ],
+      "highly": [
+        215
+      ],
+      "developed": [
+        216
+      ],
+      "networking": [
+        217
+      ],
+      "those": [
+        219
+      ],
+      "that": [
+        220
+      ],
+      "constitute": [
+        221
+      ],
+      "the": [
+        222,
+        227,
+        254,
+        258,
+        268,
+        293,
+        298,
+        315,
+        328
+      ],
+      "framework.": [
+        225
+      ],
+      "Therefore,": [
+        226
+      ],
+      "objective": [
+        228
+      ],
+      "of": [
+        229,
+        237,
+        260,
+        270,
+        286,
+        300,
+        311,
+        350
+      ],
+      "this": [
+        230
+      ],
+      "paper": [
+        231
+      ],
+      "is": [
+        232,
+        319,
+        332
+      ],
+      "describe": [
+        234
+      ],
+      "an": [
+        235,
+        333
+      ],
+      "experience": [
+        236,
+        289
+      ],
+      "using": [
+        238
+      ],
+      "two": [
+        239
+      ],
+      "supplement": [
+        247
+      ],
+      "in": [
+        249,
+        253,
+        267,
+        292,
+        304
+      ],
+      "postgraduate": [
+        251
+      ],
+      "course": [
+        252
+      ],
+      "form": [
+        256
+      ],
+      "at": [
+        257
+      ],
+      "University": [
+        259
+      ],
+      "Both": [
+        262
+      ],
+      "selected": [
+        263
+      ],
+      "which": [
+        265,
+        308,
+        331,
+        340
+      ],
+      "category": [
+        269
+      ],
+      "content": [
+        271
+      ],
+      "management": [
+        272
+      ],
+      "curation,": [
+        274
+      ],
+      "have": [
+        275
+      ],
+      "great": [
+        276
+      ],
+      "potentials": [
+        277
+      ],
+      "filtering,": [
+        279
+      ],
+      "tagging": [
+        280
+      ],
+      "sharing": [
+        282
+      ],
+      "information": [
+        283,
+        329
+      ],
+      "on": [
+        284
+      ],
+      "courses": [
+        285
+      ],
+      "all": [
+        287
+      ],
+      "levels.The": [
+        288
+      ],
+      "was": [
+        290
+      ],
+      "positive": [
+        291
+      ],
+      "student’s": [
+        294
+      ],
+      "opinions.": [
+        295
+      ],
+      "They": [
+        296
+      ],
+      "allege": [
+        297
+      ],
+      "possibility": [
+        299
+      ],
+      "shearing": [
+        301
+      ],
+      "resources": [
+        302,
+        338
+      ],
+      "found": [
+        303
+      ],
+      "search": [
+        306
+      ],
+      "considered": [
+        310
+      ],
+      "common": [
+        312
+      ],
+      "interest": [
+        313
+      ],
+      "group.": [
+        316
+      ],
+      "Furthermore,": [
+        317
+      ],
+      "it": [
+        318
+      ],
+      "possible": [
+        320
+      ],
+      "add": [
+        322
+      ],
+      "keywords,": [
+        323
+      ],
+      "bookmark": [
+        324
+      ],
+      "comments": [
+        326
+      ],
+      "shared,": [
+        330
+      ],
+      "added": [
+        334
+      ],
+      "value": [
+        335
+      ],
+      "these": [
+        337
+      ],
+      "later": [
+        342
+      ],
+      "visited": [
+        343
+      ],
+      "by": [
+        344
+      ],
+      "others": [
+        345
+      ],
+      "with": [
+        346
+      ],
+      "previous": [
+        347
+      ],
+      "critical": [
+        348
+      ],
+      "analysis": [
+        349
+      ],
+      "participants.Keywords:": [
+        351
+      ],
+      "Moodle,": [
+        352
+      ],
+      "scoop.": [
+        353
+      ],
+      "it,": [
+        354
+      ],
+      "Educational": [
+        358
+      ],
+      "technology.": [
+        359
+      ]
+    },
+    "topics": [
+      {
+        "display_name": "Educational Technology and E-Learning",
+        "score": 0.6693999767303467,
+        "subfield": "Information Systems",
+        "field": "Computer Science",
+        "domain": "Physical Sciences"
+      },
+      {
+        "display_name": "Educational Technology in Learning",
+        "score": 0.2870999872684479,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      },
+      {
+        "display_name": "Online and Blended Learning",
+        "score": 0.020400000736117363,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "Moodle",
+      "Web 2.0",
+      "Diigo",
+      "content curation",
+      "content management",
+      "virtual learning environments",
+      "blended learning",
+      "graduate education",
+      "educational technology",
+      "resource sharing",
+      "student perceptions"
+    ],
+    "concepts": [
+      {
+        "display_name": "Humanities",
+        "score": 0.7689123749732971,
+        "level": 1
+      },
+      {
+        "display_name": "Computer science",
+        "score": 0.4694100618362427,
+        "level": 0
+      },
+      {
+        "display_name": "Art",
+        "score": 0.2810623049736023,
+        "level": 0
+      }
+    ],
+    "authorships": [
+      {
+        "author": "Raidell Avello Martínez",
+        "author_id": "https://openalex.org/A5109565085",
+        "institutions": [
+          "University of Cienfuegos"
+        ],
+        "countries": [
+          "CU"
+        ],
+        "is_corresponding": false,
+        "author_position": "first",
+        "raw_affiliation_strings": [
+          "Universidad  de Cienfuegos"
+        ]
+      },
+      {
+        "author": "Raúl Rodríguez Muñoz",
+        "author_id": "https://openalex.org/A5039077500",
+        "institutions": [
+          "University of Cienfuegos"
+        ],
+        "countries": [
+          "CU"
+        ],
+        "is_corresponding": false,
+        "author_position": "middle",
+        "raw_affiliation_strings": [
+          "Universidad  de Cienfuegos"
+        ]
+      },
+      {
+        "author": "Jorge Osmani DueÃ±as Figueredo",
+        "author_id": "https://openalex.org/A5025412229",
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "author_position": "last",
+        "raw_affiliation_strings": [
+          "Centro de Capacitación para el Turismo de Cienfuegos"
+        ]
+      }
+    ],
+    "openalex": {
+      "id": "https://openalex.org/W2277885552",
+      "cited_by_count": 29,
+      "referenced_works_count": 10,
+      "primary_source": {
+        "id": "https://openalex.org/S4306528029",
+        "display_name": "Revista Universidad y Sociedad",
+        "type": "journal",
+        "issn_l": null,
+        "issn": null,
+        "is_in_doaj": false
+      }
+    },
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "openalex",
+    "curation_note": "Trabajos tuyos asignados por OpenAlex a perfiles duplicados (A5109565085, A5154155861, A5153711375)."
+  },
+  {
     "id": "https://openalex.org/W2416079640",
     "slug": "competencias-tic-de-los-docentes-de-las-escuelas-de-hoteleria-y-turismo-cubanas",
     "title": "Competencias TIC de los docentes de las escuelas de Hotelería y Turismo cubanas",
@@ -38905,7 +43063,7 @@
       "Silvia Vázquez Cedeño"
     ],
     "author_count": 3,
-    "venue": "Revista Universidad y Sociedad",
+    "venue": "Universidad y Sociedad",
     "publisher": null,
     "doi": null,
     "issn": null,
@@ -46932,9 +51090,9 @@
   },
   {
     "id": "https://openalex.org/W1842902535",
-    "slug": "nivel-de-citaciun-en-google-academico-de-las-investigaciones-pedagugicas-publicadas-en-la-revista-medisur-periodo-2008-a-octubre-2013-number-of-citations-on-scholar-google-to-educational-papers-published-in-medisur-journal-from-2008-2013",
-    "title": "Nivel de citación en Google Académico de las investigaciones pedagógicas publicadas en la revista Medisur, período 2008 a octubre 2013",
-    "normalized_title": "nivel de citacion en google academico de las investigaciones pedagogicas publicadas en la revista medisur periodo 2008 a octubre 2013",
+    "slug": "nivel-de-citacion-en-google-academico-de-las-investigaciones-pedagogicas-publicadas-en-la-revista-universidad-y-sociedad",
+    "title": "Nivel de citación en Google Académico de las investigaciones pedagógicas publicadas en la revista Universidad y Sociedad",
+    "normalized_title": "nivel de citacion en google academico de las investigaciones pedagogicas publicadas en la revista universidad y sociedad",
     "year": 2014,
     "publication_date": "2014-01-01",
     "type": "article",
@@ -47584,6 +51742,869 @@
       "indexed_in": []
     },
     "source": "openalex"
+  },
+  {
+    "id": "https://openalex.org/W1588311482",
+    "slug": "concepciones-de-los-maestros-acerca-de-la-relacion-tic-aprendizaje-en-el-marco-del-programa-computadores-para-educar-region-2",
+    "title": "Concepciones de los maestros acerca de la relación: TIC-aprendizaje en el marco del Programa Computadores para Educar “Región 2”",
+    "normalized_title": "concepciones de los maestros acerca de la relacion tic aprendizaje en el marco del programa computadores para educar region 2",
+    "year": 2014,
+    "publication_date": "2014-12-04",
+    "type": "article",
+    "subtype": null,
+    "authors": [
+      "Surgei Bolivia Caicedo Villamizar",
+      "MSc. Sonia Elizabeth Alzate Rivera",
+      "Raidell Avello Martínez"
+    ],
+    "author_count": 3,
+    "venue": "Universidad y Sociedad",
+    "publisher": "University of Cienfuegos",
+    "doi": null,
+    "issn": [
+      "2218-3620",
+      "2415-2897"
+    ],
+    "isbn": null,
+    "language": "es",
+    "volume": "6",
+    "issue": "4",
+    "first_page": null,
+    "last_page": null,
+    "page_range": null,
+    "citations": 0,
+    "is_open_access": true,
+    "oa_status": "diamond",
+    "oa_pdf_url": null,
+    "oa_landing_page_url": "https://rus.ucf.edu.cu/index.php/rus/article/download/219/pdf_24",
+    "source_url": "https://rus.ucf.edu.cu/index.php/rus/article/download/219/pdf_24",
+    "abstract_inverted_index": {
+      "Esta": [
+        0
+      ],
+      "investigacion": [
+        1
+      ],
+      "se": [
+        2,
+        35,
+        42,
+        51,
+        80,
+        95
+      ],
+      "enfoca": [
+        3
+      ],
+      "en": [
+        4,
+        19,
+        53,
+        97,
+        102,
+        133
+      ],
+      "indagar": [
+        5
+      ],
+      "acerca": [
+        6
+      ],
+      "de": [
+        7,
+        30,
+        46,
+        56,
+        88,
+        100,
+        106,
+        110,
+        131,
+        145
+      ],
+      "las": [
+        8,
+        57,
+        68,
+        77,
+        84,
+        111
+      ],
+      "concepciones": [
+        9
+      ],
+      "que": [
+        10,
+        66,
+        72,
+        79,
+        124
+      ],
+      "tienen": [
+        11
+      ],
+      "los": [
+        12,
+        134
+      ],
+      "maestros": [
+        13
+      ],
+      "sobre": [
+        14
+      ],
+      "la": [
+        15,
+        40,
+        62,
+        65,
+        70,
+        103,
+        117
+      ],
+      "relacion": [
+        16
+      ],
+      "TIC-Aprendizaje,": [
+        17
+      ],
+      "especificamente": [
+        18
+      ],
+      "el": [
+        20,
+        28,
+        74,
+        98,
+        126
+      ],
+      "marco": [
+        21
+      ],
+      "del": [
+        22
+      ],
+      "Programa": [
+        23
+      ],
+      "Computadores": [
+        24
+      ],
+      "Para": [
+        25
+      ],
+      "Educar": [
+        26
+      ],
+      "y": [
+        27,
+        76,
+        108,
+        128,
+        136
+      ],
+      "Grupo": [
+        29
+      ],
+      "Investigacion": [
+        31
+      ],
+      "Pedagogica.": [
+        32
+      ],
+      "Dicha": [
+        33
+      ],
+      "indagacion": [
+        34
+      ],
+      "hizo": [
+        36
+      ],
+      "aplicando": [
+        37
+      ],
+      "una": [
+        38,
+        47
+      ],
+      "encuesta,": [
+        39
+      ],
+      "cual": [
+        41
+      ],
+      "valido": [
+        43
+      ],
+      "por": [
+        44
+      ],
+      "medio": [
+        45
+      ],
+      "prueba": [
+        48
+      ],
+      "piloto.": [
+        49
+      ],
+      "Basicamente": [
+        50
+      ],
+      "tuvo": [
+        52
+      ],
+      "cuenta": [
+        54
+      ],
+      "ademas": [
+        55
+      ],
+      "concepciones,": [
+        58
+      ],
+      "como": [
+        59,
+        114,
+        122
+      ],
+      "valor": [
+        60
+      ],
+      "agregado,": [
+        61
+      ],
+      "frecuencia": [
+        63
+      ],
+      "con": [
+        64
+      ],
+      "utilizan": [
+        67
+      ],
+      "TIC,": [
+        69,
+        221
+      ],
+      "herramienta": [
+        71
+      ],
+      "facilita": [
+        73
+      ],
+      "aprendizaje": [
+        75,
+        127
+      ],
+      "dificultades": [
+        78
+      ],
+      "presentan": [
+        81
+      ],
+      "para": [
+        82
+      ],
+      "incorporar": [
+        83
+      ],
+      "TIC": [
+        85,
+        112,
+        237,
+        265
+      ],
+      "al": [
+        86
+      ],
+      "proceso": [
+        87
+      ],
+      "ensenanza": [
+        89
+      ],
+      "aprendizaje.": [
+        90
+      ],
+      "Los": [
+        91
+      ],
+      "resultados": [
+        92
+      ],
+      "mas": [
+        93
+      ],
+      "significativos": [
+        94
+      ],
+      "ven": [
+        96
+      ],
+      "sentido": [
+        99
+      ],
+      "fallas": [
+        101
+      ],
+      "infraestructura,": [
+        104
+      ],
+      "confusion": [
+        105,
+        258
+      ],
+      "terminos": [
+        107
+      ],
+      "utilizacion": [
+        109
+      ],
+      "solo": [
+        113
+      ],
+      "apoyo": [
+        115
+      ],
+      "a": [
+        116,
+        191,
+        199
+      ],
+      "ensenanza,": [
+        118
+      ],
+      "pero": [
+        119
+      ],
+      "no": [
+        120
+      ],
+      "vistas": [
+        121
+      ],
+      "herramientas": [
+        123
+      ],
+      "facilitan": [
+        125
+      ],
+      "desarrollan": [
+        129
+      ],
+      "habilidades": [
+        130
+      ],
+      "pensamiento": [
+        132
+      ],
+      "ninos": [
+        135
+      ],
+      "ninas.": [
+        137
+      ],
+      "Palabras": [
+        140
+      ],
+      "claves:": [
+        141
+      ],
+      "Normativa": [
+        144
+      ],
+      "publicacion,": [
+        146,
+        148
+      ],
+      "procedimientos,": [
+        147
+      ],
+      "formato": [
+        149
+      ],
+      "IFAC.": [
+        150
+      ],
+      "ABSTRACT": [
+        153
+      ],
+      "This": [
+        156
+      ],
+      "investigation": [
+        157,
+        187
+      ],
+      "focuses": [
+        158
+      ],
+      "in": [
+        159,
+        175,
+        206,
+        238,
+        250,
+        255,
+        286
+      ],
+      "investigating": [
+        160
+      ],
+      "brings": [
+        161
+      ],
+      "over": [
+        162
+      ],
+      "of": [
+        163,
+        178,
+        198,
+        241,
+        253,
+        259,
+        263,
+        284
+      ],
+      "the": [
+        164,
+        167,
+        171,
+        176,
+        179,
+        209,
+        214,
+        220,
+        222,
+        226,
+        229,
+        236,
+        239,
+        251,
+        256,
+        264,
+        270,
+        279,
+        287
+      ],
+      "conceptions": [
+        165
+      ],
+      "that": [
+        166,
+        224,
+        231,
+        277
+      ],
+      "teachers": [
+        168
+      ],
+      "have": [
+        169
+      ],
+      "on": [
+        170
+      ],
+      "relation": [
+        172
+      ],
+      "ICT-Learning,": [
+        173
+      ],
+      "specifically": [
+        174
+      ],
+      "frame": [
+        177
+      ],
+      "Program": [
+        180
+      ],
+      "Computers": [
+        181
+      ],
+      "to": [
+        182,
+        234,
+        269
+      ],
+      "educate.": [
+        183
+      ],
+      "The": [
+        184,
+        244
+      ],
+      "above": [
+        185
+      ],
+      "mentioned": [
+        186
+      ],
+      "was": [
+        188,
+        194,
+        204
+      ],
+      "done": [
+        189
+      ],
+      "applying": [
+        190
+      ],
+      "survey,": [
+        192
+      ],
+      "which": [
+        193,
+        217
+      ],
+      "validated": [
+        195
+      ],
+      "by": [
+        196
+      ],
+      "means": [
+        197
+      ],
+      "pilot": [
+        200
+      ],
+      "test.": [
+        201
+      ],
+      "Basically": [
+        202
+      ],
+      "there": [
+        203,
+        218
+      ],
+      "born": [
+        205
+      ],
+      "mind": [
+        207
+      ],
+      "besides": [
+        208
+      ],
+      "conceptions,": [
+        210
+      ],
+      "as": [
+        211,
+        267,
+        275
+      ],
+      "added": [
+        212
+      ],
+      "value,": [
+        213
+      ],
+      "frequency": [
+        215
+      ],
+      "with": [
+        216
+      ],
+      "use": [
+        219
+      ],
+      "tool": [
+        223
+      ],
+      "facilitates": [
+        225
+      ],
+      "learning": [
+        227,
+        280
+      ],
+      "and": [
+        228,
+        261,
+        281,
+        289
+      ],
+      "difficulties": [
+        230
+      ],
+      "they": [
+        232
+      ],
+      "present": [
+        233
+      ],
+      "incorporate": [
+        235
+      ],
+      "process": [
+        240
+      ],
+      "education": [
+        242
+      ],
+      "learning.": [
+        243
+      ],
+      "most": [
+        245
+      ],
+      "significant": [
+        246
+      ],
+      "results": [
+        247
+      ],
+      "are": [
+        248
+      ],
+      "seen": [
+        249
+      ],
+      "sense": [
+        252
+      ],
+      "faults": [
+        254
+      ],
+      "infrastructure,": [
+        257
+      ],
+      "terms": [
+        260
+      ],
+      "utilization": [
+        262
+      ],
+      "only": [
+        266
+      ],
+      "support": [
+        268
+      ],
+      "education,": [
+        271
+      ],
+      "but": [
+        272
+      ],
+      "not": [
+        273
+      ],
+      "conference": [
+        274
+      ],
+      "tools": [
+        276
+      ],
+      "facilitate": [
+        278
+      ],
+      "develop": [
+        282
+      ],
+      "skills": [
+        283
+      ],
+      "thought": [
+        285
+      ],
+      "children": [
+        288
+      ],
+      "girls.": [
+        290
+      ],
+      "Keywords:": [
+        293
+      ],
+      "Educacion,": [
+        296
+      ],
+      "tecnologia,": [
+        297
+      ],
+      "aprendizaje,": [
+        298
+      ],
+      "herramientas,": [
+        299
+      ],
+      "TIC.": [
+        300
+      ]
+    },
+    "topics": [
+      {
+        "display_name": "ICT and E-Learning in Education",
+        "score": 0.49070000648498535,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      },
+      {
+        "display_name": "Education and Technology Integration",
+        "score": 0.375,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      },
+      {
+        "display_name": "Education and Digital Technologies",
+        "score": 0.11980000138282776,
+        "subfield": "Education",
+        "field": "Social Sciences",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "teacher conceptions",
+      "ICT in education",
+      "educational technology",
+      "thinking development",
+      "primary education"
+    ],
+    "concepts": [
+      {
+        "display_name": "Humanities",
+        "score": 0.7202973961830139,
+        "level": 1
+      },
+      {
+        "display_name": "Philosophy",
+        "score": 0.4631371796131134,
+        "level": 0
+      },
+      {
+        "display_name": "Confusion",
+        "score": 0.44125232100486755,
+        "level": 2
+      },
+      {
+        "display_name": "Sociology",
+        "score": 0.3420603275299072,
+        "level": 0
+      },
+      {
+        "display_name": "Psychology",
+        "score": 0.29954323172569275,
+        "level": 0
+      },
+      {
+        "display_name": "Psychoanalysis",
+        "score": 0,
+        "level": 1
+      }
+    ],
+    "authorships": [
+      {
+        "author": "Surgei Bolivia Caicedo Villamizar",
+        "author_id": "https://openalex.org/A5091790797",
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "author_position": "first",
+        "raw_affiliation_strings": []
+      },
+      {
+        "author": "MSc. Sonia Elizabeth Alzate Rivera",
+        "author_id": "https://openalex.org/A5048659709",
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "author_position": "middle",
+        "raw_affiliation_strings": []
+      },
+      {
+        "author": "Raidell Avello Martínez",
+        "author_id": "https://openalex.org/A5109565085",
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "author_position": "last",
+        "raw_affiliation_strings": []
+      }
+    ],
+    "openalex": {
+      "id": "https://openalex.org/W1588311482",
+      "cited_by_count": 0,
+      "referenced_works_count": 1,
+      "primary_source": {
+        "id": "https://openalex.org/S4306533858",
+        "display_name": "Universidad y Sociedad",
+        "type": "journal",
+        "issn_l": null,
+        "issn": [
+          "2218-3620",
+          "2415-2897"
+        ],
+        "is_in_doaj": true
+      }
+    },
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "openalex",
+    "curation_note": "Trabajos tuyos asignados por OpenAlex a perfiles duplicados (A5109565085, A5154155861, A5153711375)."
+  },
+  {
+    "id": "manual:implementacion-de-la-asignatura-teoria-y-metodologia-de-la-educacion-fisica-en-l",
+    "slug": "implementacion-de-la-asignatura-teoria-y-metodologia-de-la-educacion-fisica-en-la-plataforma-moodle",
+    "normalized_title": "implementacion de la asignatura teoria y metodologia de la educacion fisica en la plataforma moodle",
+    "author_count": 3,
+    "citations": null,
+    "doi": null,
+    "publication_date": null,
+    "subtype": null,
+    "publisher": null,
+    "issn": null,
+    "isbn": null,
+    "page_range": null,
+    "oa_status": null,
+    "oa_pdf_url": null,
+    "oa_landing_page_url": "https://rus.ucf.edu.cu/",
+    "abstract": null,
+    "abstract_inverted_index": null,
+    "topics": [],
+    "keywords": [],
+    "concepts": [],
+    "authorships": [],
+    "openalex": null,
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "manual",
+    "title": "Implementación de la asignatura Teoría y Metodología de la Educación Física en la plataforma Moodle",
+    "year": 2014,
+    "type": "article",
+    "authors": [
+      "F. M. Basulto",
+      "Raidell Avello Martínez",
+      "H. Álvarez"
+    ],
+    "venue": "Universidad y Sociedad",
+    "volume": "6",
+    "issue": "4",
+    "first_page": "25",
+    "last_page": "32",
+    "language": "es",
+    "source_url": "https://rus.ucf.edu.cu/",
+    "is_open_access": true
   },
   {
     "id": "https://openalex.org/W1495266210",
@@ -50222,6 +55243,52 @@
       "indexed_in": []
     },
     "source": "openalex"
+  },
+  {
+    "id": "manual:los-entornos-virtuales-de-aprendizaje-como-recurso-didactico-en-el-ambito-univer",
+    "slug": "los-entornos-virtuales-de-aprendizaje-como-recurso-didactico-en-el-ambito-universitario",
+    "normalized_title": "los entornos virtuales de aprendizaje como recurso didactico en el ambito universitario",
+    "author_count": 3,
+    "citations": null,
+    "doi": null,
+    "publication_date": null,
+    "subtype": null,
+    "publisher": null,
+    "issn": null,
+    "isbn": null,
+    "page_range": null,
+    "oa_status": null,
+    "oa_pdf_url": null,
+    "oa_landing_page_url": "http://www.ucf.edu.cu/ojsucf/index.php/uys/article/view/194",
+    "abstract": null,
+    "abstract_inverted_index": null,
+    "topics": [],
+    "keywords": [],
+    "concepts": [],
+    "authorships": [],
+    "openalex": null,
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "manual",
+    "title": "Los entornos virtuales de aprendizaje como recurso didáctico en el ámbito universitario",
+    "year": 2013,
+    "type": "article",
+    "authors": [
+      "H. Álvarez",
+      "Raidell Avello Martínez",
+      "Raúl López Fernández"
+    ],
+    "venue": "Universidad y Sociedad",
+    "volume": "5",
+    "issue": "1",
+    "language": "es",
+    "source_url": "http://www.ucf.edu.cu/ojsucf/index.php/uys/article/view/194",
+    "is_open_access": true
   },
   {
     "id": "https://openalex.org/W767606555",

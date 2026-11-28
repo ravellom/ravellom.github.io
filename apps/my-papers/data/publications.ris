@@ -140,6 +140,20 @@ DO  - 10.62305/alcon.v6i5.1309
 UR  - https://doi.org/10.62305/alcon.v6i5.1309
 ER  - 
 
+TY  - JOUR
+AU  - Olivia Narcisa Barcia-Pincay
+AU  - Raidell Avello-Martínez
+AU  - Raul Lopez-Fernandez
+TI  - Retroalimentación automatizada mediante ChatGPT para el aprendizaje de Microsoft Excel en estudiantes de bachillerato
+T2  - Revista Científica Multidisciplinaria HEXACIENCIAS
+PY  - 2026
+VL  - 6
+IS  - 11
+PB  - Sociedad Ecuatoriana de Investigación Científica
+LA  - es
+UR  - https://soeici.org/index.php/hexaciencias/article/view/1144
+ER  - 
+
 TY  - CHAP
 AU  - Raidell Avello Martínez
 AU  - H. M. Pérez Barrera
@@ -189,7 +203,7 @@ TY  - JOUR
 AU  - Lorena Elizabeth Guallpa Auqui
 AU  - Holger Jacinto Jaramillo Jaramillo
 AU  - Raidell Avello Martínez
-AU  - Raúl López Fernandez
+AU  - Raúl López Fernández
 TI  - Uso pedagógico de Lumio y aprendizaje de fracciones en séptimo grado: estudio cuasi experimental en educación básica
 T2  - Arandu UTIC
 PY  - 2026
@@ -197,10 +211,10 @@ VL  - 13
 IS  - 2
 SP  - 540
 EP  - 566
-PB  - Universidad Tecnológica Intercontinental
+PB  - National Technological University
 LA  - es
 DO  - 10.69639/arandu.v13i2.2202
-UR  - https://www.uticvirtual.edu.py/revista.ojs/index.php/revistas/article/view/2202
+UR  - https://doi.org/10.69639/arandu.v13i2.2202
 ER  - 
 
 TY  - JOUR
@@ -304,6 +318,21 @@ PB  - Universidad Pablo Latapí Sarre
 LA  - es
 DO  - 10.62697/rmiie.v4i3.236
 UR  - https://doi.org/10.62697/rmiie.v4i3.236
+ER  - 
+
+TY  - JOUR
+AU  - Amanda Avello Rodríguez
+AU  - José Alberto Suárez Amaya
+AU  - Yolanda Cabrera Macías
+AU  - Raidell Avello Martínez
+AU  - Mabel Anay Rodríguez Monteagudo
+TI  - Habilidades de aprender a aprender en estudiantes de cuarto año de medicina
+T2  - Educación Médica Superior
+PY  - 2025
+VL  - 39
+PB  - Editorial Ciencias Médicas
+LA  - es
+UR  - https://ems.sld.cu/index.php/ems/article/view/4331
 ER  - 
 
 TY  - JOUR
@@ -582,6 +611,18 @@ UR  - http://dx.doi.org/10.56048/mqr20225.8.4.2024.3010-3028
 ER  - 
 
 TY  - JOUR
+AU  - Mabel A. Rodríguez-Monteagudo
+AU  - Raidell Avello-Martínez
+AU  - Amanda Avello Rodríguez
+TI  - Análisis de clúster para la clasificación de pacientes atendidos en consulta de infertilidad
+T2  - Revista Cubana de Informática Médica
+PY  - 2024
+PB  - Editorial Ciencias Médicas
+LA  - es
+UR  - https://revinformatica.sld.cu/index.php/rcim/article/view/692
+ER  - 
+
+TY  - JOUR
 AU  - Raidell Avello Martínez
 AU  - Tomasz Janusz Gajderowicz
 AU  - Víctor Gustavo Gómez Rodríguez
@@ -689,6 +730,52 @@ PB  - Instituto Superior Tecnológico Bolivariano de Tecnología
 LA  - es
 DO  - 10.37611/ib7ol231-41
 UR  - https://doi.org/10.37611/ib7ol231-41
+ER  - 
+
+TY  - JOUR
+AU  - Raidell Avello Martínez
+AU  - Denis Fernández Álvarez
+AU  - Víctor Gustavo Gómez Rodríguez
+TI  - Moodle Logs Analytics: an open web application to monitor student activity
+T2  - Universidad y Sociedad
+PY  - 2023
+VL  - 15
+IS  - 4
+LA  - en
+UR  - https://rus.ucf.edu.cu/index.php/rus/article/view/4030
+ER  - 
+
+TY  - JOUR
+AU  - Raidell Avello Martínez
+AU  - Denis Fernández Álvarez
+AU  - M. Cortés Iglesias
+TI  - Covid19 y plataformas de tele-formación. Impacto de políticas públicas
+T2  - Universidad y Sociedad
+PY  - 2022
+VL  - 14
+IS  - 1
+SP  - 655
+EP  - 662
+LA  - es
+UR  - https://rus.ucf.edu.cu/index.php/rus/article/view/2599
+ER  - 
+
+TY  - JOUR
+AU  - D. Arias-Chávez
+AU  - H. Jimenez-Pacheco
+AU  - J. E. Postigo-Zumarán
+AU  - L. M. Cangalaya-Sevillano
+AU  - W. Choquehuanca-Quispe
+AU  - Raidell Avello Martínez
+TI  - Satisfacción con la vida en tiempos de pandemia: un estudio en universitarios de la ciudad de Lima
+T2  - Universidad y Sociedad
+PY  - 2022
+VL  - 14
+IS  - 5
+SP  - 465
+EP  - 471
+LA  - es
+UR  - https://rus.ucf.edu.cu/index.php/rus/article/view/3242
 ER  - 
 
 TY  - JOUR
@@ -855,7 +942,7 @@ AU  - Maribel Jurado Ronquillo
 AU  - Gisela Bravo López
 AU  - Raidell Avello Martínez
 TI  - Percepción de los docentes sobre un sistema de métodos problémicos para la comunicación interpersonal
-T2  - Revista MENDIVE
+T2  - Mendive. Revista de Educación
 PY  - 2020
 VL  - 18
 IS  - 3
@@ -873,7 +960,7 @@ AU  - Diana Eliza Palmero Urquiza
 AU  - Samuel Sánchez Gálvez
 AU  - Moisés Quintana Álvarez
 TI  - Validación de instrumentos como garantía de la credibilidad en las investigaciones científicas
-T2  - Revista cubana de medicina militar
+T2  - Revista Cubana de Medicina Militar
 PY  - 2019
 VL  - 48
 SP  - 441
@@ -918,7 +1005,7 @@ AU  - Kety Piedra Chávez
 AU  - Martha Yolanda Morocho Mazón
 AU  - Raidell Avello Martínez
 TI  - La creatividad en el uso de las técnicas de estudio en la educación superior
-T2  - Revista cubana de medicina militar
+T2  - Revista Cubana de Medicina Militar
 PY  - 2019
 VL  - 48
 SP  - 451
@@ -1040,10 +1127,25 @@ ER  -
 
 TY  - JOUR
 AU  - Raidell Avello Martínez
+AU  - Raúl Rodríguez Muñoz
+AU  - Jorge Osmani DueÃ±as Figueredo
+TI  - Una experiencia con Moodle y herramientas Web 2.0 en el postgrado
+T2  - Universidad y Sociedad
+PY  - 2016
+VL  - 8
+IS  - 4
+SP  - 57
+EP  - 63
+LA  - es
+UR  - http://scielo.sld.cu/pdf/rus/v8n4/rus07416.pdf
+ER  - 
+
+TY  - JOUR
+AU  - Raidell Avello Martínez
 AU  - Raúl López Fernández
 AU  - Silvia Vázquez Cedeño
 TI  - Competencias TIC de los docentes de las escuelas de Hotelería y Turismo cubanas
-T2  - Revista Universidad y Sociedad
+T2  - Universidad y Sociedad
 PY  - 2016
 VL  - 8
 IS  - 1
@@ -1284,7 +1386,7 @@ ER  -
 
 TY  - JOUR
 AU  - Raidell Avello Martínez
-TI  - Nivel de citación en Google Académico de las investigaciones pedagógicas publicadas en la revista Medisur, período 2008 a octubre 2013
+TI  - Nivel de citación en Google Académico de las investigaciones pedagógicas publicadas en la revista Universidad y Sociedad
 T2  - DOAJ (DOAJ: Directory of Open Access Journals)
 PY  - 2014
 VL  - 12
@@ -1293,6 +1395,35 @@ SP  - 130
 EP  - 134
 LA  - es
 UR  - https://doaj.org/article/c65a9c51df4e4e9c833c64d1280ceb06
+ER  - 
+
+TY  - JOUR
+AU  - Surgei Bolivia Caicedo Villamizar
+AU  - MSc. Sonia Elizabeth Alzate Rivera
+AU  - Raidell Avello Martínez
+TI  - Concepciones de los maestros acerca de la relación: TIC-aprendizaje en el marco del Programa Computadores para Educar “Región 2”
+T2  - Universidad y Sociedad
+PY  - 2014
+VL  - 6
+IS  - 4
+PB  - University of Cienfuegos
+LA  - es
+UR  - https://rus.ucf.edu.cu/index.php/rus/article/download/219/pdf_24
+ER  - 
+
+TY  - JOUR
+AU  - F. M. Basulto
+AU  - Raidell Avello Martínez
+AU  - H. Álvarez
+TI  - Implementación de la asignatura Teoría y Metodología de la Educación Física en la plataforma Moodle
+T2  - Universidad y Sociedad
+PY  - 2014
+VL  - 6
+IS  - 4
+SP  - 25
+EP  - 32
+LA  - es
+UR  - https://rus.ucf.edu.cu/
 ER  - 
 
 TY  - JOUR
@@ -1385,6 +1516,19 @@ PY  - 2013
 PB  - University of Naples Federico II
 LA  - es
 UR  - http://eprints.rclis.org/20437/1/Modelo%20de%20alfabetizaci%C3%B3n%20digital%20de%20Yoram%20Eshet-Alkalai.pdf
+ER  - 
+
+TY  - JOUR
+AU  - H. Álvarez
+AU  - Raidell Avello Martínez
+AU  - Raúl López Fernández
+TI  - Los entornos virtuales de aprendizaje como recurso didáctico en el ámbito universitario
+T2  - Universidad y Sociedad
+PY  - 2013
+VL  - 5
+IS  - 1
+LA  - es
+UR  - http://www.ucf.edu.cu/ojsucf/index.php/uys/article/view/194
 ER  - 
 
 TY  - GEN
