@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-16T17:36:23.995345+00:00",
+    "generated_at": "2026-11-29T08:52:49.622419+00:00",
     "version": "3",
-    "total_calls": 1
+    "total_calls": 2
   },
   "journals": [
     {
@@ -1721,22 +1721,42 @@
   ],
   "calls": [
     {
-      "id": "e35b24de-1348-4485-856c-2d06c1a752d2",
+      "id": "699fa14f-fe22-4671-b026-9765cad40340",
       "type": "cfp",
-      "title": "CSEDU 2027 — International Conference on Computer Supported Education",
-      "deadline": "2026-11-17",
-      "url": "https://csedu.scitevents.org/",
+      "title": "ICALT 2027 — 27th IEEE International Conference on Advanced Learning Technologies",
+      "deadline": "2027-01-15",
+      "url": "https://tc.computer.org/tclt/icalt-2027/",
       "status": "active",
-      "source_url": "https://www.callforscience.org/es/conferencias",
-      "notes": "Evento: 2027-04-16, Roma. Regular paper. Cierra el 17/11/2026. Fuente: callforscience.org; fechas coinciden en myhuiban (CORE B).",
+      "source_url": "https://tc.computer.org/tclt/icalt-2027/",
+      "notes": "Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027. Evento julio 2027; sede Dortmund segun fuente no oficial (verificar). Fuente: tc.computer.org/tclt. Verificado 16/11/2026.",
       "source": {
         "type": "conference",
-        "id": "f3a3aff8-e46f-49da-ba4d-ef091321ac7e",
-        "name": "International Conference on Computer Supported Education",
+        "id": "0c333fd8-598c-4dd7-bb96-697d0c52ff4f",
+        "name": "IEEE International Conference on Advanced Learning Technologies",
         "areas": [
-          "computer supported education",
-          "educational technology",
-          "AI in education"
+          "advanced learning technologies",
+          "adaptive learning",
+          "immersive environments"
+        ]
+      }
+    },
+    {
+      "id": "f0abf3dc-a52e-4d03-b2c1-e8060eb1e9f2",
+      "type": "special_issue",
+      "title": "Informatics in Education — Special Issue 2027: Computational Thinking and AI in School Informatics and Mathematics",
+      "deadline": "2027-02-20",
+      "url": "https://infedu.vu.lt/journal/INFEDU",
+      "status": "active",
+      "source_url": "https://infedu.vu.lt/journal/INFEDU",
+      "notes": "Plazo de resúmenes 20/02/2027; respuesta 20/03/2027; manuscrito completo 15/06/2027; publicación 10/12/2027. Editores invitados: Mart Laanpere y Melih Turgut. Acceso abierto diamante, sin APC. Verificado 16/11/2026.",
+      "source": {
+        "type": "journal",
+        "id": "5c5ddfd2-fb9b-4481-a69d-07649c344f9f",
+        "name": "Informatics in Education",
+        "areas": [
+          "informatics education",
+          "computer science education",
+          "computational thinking"
         ]
       }
     }

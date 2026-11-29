@@ -6,151 +6,141 @@
   "description": "Resumen semanal de calls for papers, special issues y monográficos activos agrupados por área temática.",
   "items": [
     {
-      "id": "computer-supported-education-2026-11-16",
-      "title": "Calls activos — computer supported education (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
-      "summary": "1 calls activos en computer supported education. Próximo: \"CSEDU 2027 — International Conference on Computer Supported \" (2026-11-17).",
-      "content_html": "<h3>computer supported education — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> CSEDU 2027 — International Conference on Computer Supported Education — <a href=\"https://csedu.scitevents.org/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 17 Nov 2026 (<span style='color:#c0392b;font-weight:bold'>1d</span>) — <em>International Conference on Computer Supported Education</em><br><small>Evento: 2027-04-16, Roma. Regular paper. Cierra el 17/11/2026. Fuente: callforscience.org; fechas coinciden en myhuiban (CORE B).</small></li></ul>",
+      "id": "adaptive-learning-2026-11-23",
+      "title": "Calls activos — adaptive learning (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en adaptive learning. Próximo: \"ICALT 2027 — 27th IEEE International Conference on Advanced \" (2027-01-15).",
+      "content_html": "<h3>adaptive learning — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ICALT 2027 — 27th IEEE International Conference on Advanced Learning Technologies — <a href=\"https://tc.computer.org/tclt/icalt-2027/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>47d</span>) — <em>IEEE International Conference on Advanced Learning Technologies</em><br><small>Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027. Evento julio 2027; sede Dortmund segun fuente no oficial (verificar). Fuente: tc.computer.org/tclt. Verificado 16/11/2026.</small></li></ul>",
       "tags": [
-        "computer supported education"
+        "adaptive learning"
       ]
     },
     {
-      "id": "didáctica-de-las-matemáticas-2026-11-16",
-      "title": "Calls activos — didáctica de las matemáticas (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "advanced-learning-technologies-2026-11-23",
+      "title": "Calls activos — advanced learning technologies (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en advanced learning technologies. Próximo: \"ICALT 2027 — 27th IEEE International Conference on Advanced \" (2027-01-15).",
+      "content_html": "<h3>advanced learning technologies — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ICALT 2027 — 27th IEEE International Conference on Advanced Learning Technologies — <a href=\"https://tc.computer.org/tclt/icalt-2027/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>47d</span>) — <em>IEEE International Conference on Advanced Learning Technologies</em><br><small>Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027. Evento julio 2027; sede Dortmund segun fuente no oficial (verificar). Fuente: tc.computer.org/tclt. Verificado 16/11/2026.</small></li></ul>",
+      "tags": [
+        "advanced learning technologies"
+      ]
+    },
+    {
+      "id": "computer-science-education-2026-11-23",
+      "title": "Calls activos — computer science education (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en computer science education. Próximo: \"Informatics in Education — Special Issue 2027: Computational\" (2027-02-20).",
+      "content_html": "<h3>computer science education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> Informatics in Education — Special Issue 2027: Computational Thinking and AI in School Informatics and Mathematics — <a href=\"https://infedu.vu.lt/journal/INFEDU\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 20 Feb 2027 (<span style='color:#27ae60;font-weight:bold'>83d</span>) — <em>Informatics in Education</em><br><small>Plazo de resúmenes 20/02/2027; respuesta 20/03/2027; manuscrito completo 15/06/2027; publicación 10/12/2027. Editores invitados: Mart Laanpere y Melih Turgut. Acceso abierto diamante, sin APC. Verificado 16/11/2026.</small></li></ul>",
+      "tags": [
+        "computer science education"
+      ]
+    },
+    {
+      "id": "didáctica-de-las-matemáticas-2026-11-23",
+      "title": "Calls activos — didáctica de las matemáticas (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "1 calls activos en didáctica de las matemáticas.",
-      "content_html": "<h3>didáctica de las matemáticas — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> AIEM - publicación de número nuevo / New issue — <a href=\"https://aiem.es/announcement/view/146\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Avances de Investigación en Educación Matemática (AIEM)</em></li></ul>",
+      "content_html": "<h3>didáctica de las matemáticas — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> AIEM - publicación de número nuevo / New issue — <a href=\"https://aiem.es/announcement/view/146\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Avances de Investigación en Educación Matemática (AIEM)</em></li></ul>",
       "tags": [
         "didáctica de las matemáticas"
       ]
     },
     {
-      "id": "digital-education-2026-11-16",
-      "title": "Calls activos — digital education (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
-      "summary": "2 calls activos en digital education. Próximo: \"DEIT 2027 — International Conference on Digital Education an\" (2026-11-17).",
-      "content_html": "<h3>digital education — Semana 47 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> DEIT 2027 — International Conference on Digital Education and Information Technology — <a href=\"https://www.ic-deit.org/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 17 Nov 2026 (<span style='color:#c0392b;font-weight:bold'>1d</span>) — <em>International Conference on Digital Education and Information Technology</em><br><small>Evento: 2027-01-22. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede segun callforscience y expomap: Kunming (ediciones previas en Nanjing y Changsha). Indexacion no verificada en web oficial.</small></li><li><strong>[Special Issue]</strong> CALL FOR PAPERS — <a href=\"https://revistes.ub.edu/index.php/der/announcement/view/385\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Digital Education Review</em></li></ul>",
+      "id": "digital-education-2026-11-23",
+      "title": "Calls activos — digital education (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en digital education.",
+      "content_html": "<h3>digital education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> CALL FOR PAPERS — <a href=\"https://revistes.ub.edu/index.php/der/announcement/view/385\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Digital Education Review</em></li></ul>",
       "tags": [
         "digital education"
       ]
     },
     {
-      "id": "e-learning-2026-11-16",
-      "title": "Calls activos — e-learning (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "e-learning-2026-11-23",
+      "title": "Calls activos — e-learning (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "2 calls activos en e-learning. Próximo: \"ITET 2027 — International Conference on Information Technolo\" (2026-12-15).",
-      "content_html": "<h3>e-learning — Semana 47 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITET 2027 — International Conference on Information Technology and Education Technology — <a href=\"https://itet.net/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Dec 2026 (<span style='color:#e67e22;font-weight:bold'>29d</span>) — <em>International Conference on Information Technology and Education Technology</em><br><small>Evento: 2027-05-28. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Kyoto (callforscience) vs Okayama (myhuiban). Verificar en web oficial.</small></li><li><strong>[Special Issue]</strong> CALL FOR PAPERS — <a href=\"https://revistes.ub.edu/index.php/der/announcement/view/385\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Digital Education Review</em></li></ul>",
+      "content_html": "<h3>e-learning — Semana 48 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITET 2027 — International Conference on Information Technology and Education Technology — <a href=\"https://itet.net/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Dec 2026 (<span style='color:#e67e22;font-weight:bold'>16d</span>) — <em>International Conference on Information Technology and Education Technology</em><br><small>Evento: 2027-05-28. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Kyoto (callforscience) vs Okayama (myhuiban). Verificar en web oficial.</small></li><li><strong>[Special Issue]</strong> CALL FOR PAPERS — <a href=\"https://revistes.ub.edu/index.php/der/announcement/view/385\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Digital Education Review</em></li></ul>",
       "tags": [
         "e-learning"
       ]
     },
     {
-      "id": "educación-matemática-2026-11-16",
-      "title": "Calls activos — educación matemática (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "educación-matemática-2026-11-23",
+      "title": "Calls activos — educación matemática (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "1 calls activos en educación matemática.",
-      "content_html": "<h3>educación matemática — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> AIEM - publicación de número nuevo / New issue — <a href=\"https://aiem.es/announcement/view/146\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Avances de Investigación en Educación Matemática (AIEM)</em></li></ul>",
+      "content_html": "<h3>educación matemática — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> AIEM - publicación de número nuevo / New issue — <a href=\"https://aiem.es/announcement/view/146\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Avances de Investigación en Educación Matemática (AIEM)</em></li></ul>",
       "tags": [
         "educación matemática"
       ]
     },
     {
-      "id": "educational-data-mining-2026-11-16",
-      "title": "Calls activos — educational data mining (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
-      "summary": "1 calls activos en educational data mining. Próximo: \"IECA 2027 — International Conference on Informatics Educatio\" (2026-11-25).",
-      "content_html": "<h3>educational data mining — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> IECA 2027 — International Conference on Informatics Education and Computer Technology Applications — <a href=\"https://www.ic-ieca.org/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 25 Nov 2026 (<span style='color:#c0392b;font-weight:bold'>9d</span>) — <em>International Conference on Informatics Education and Computer Technology Applications</em><br><small>Evento: 2027-01-15. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Shanghai (callforscience) vs Kunming (myhuiban); ediciones previas en Kuala Lumpur. Edicion 2026: actas ACM ICPS, enviadas a EI y Scopus. Verificar en web oficial.</small></li></ul>",
-      "tags": [
-        "educational data mining"
-      ]
-    },
-    {
-      "id": "educational-innovation-2026-11-16",
-      "title": "Calls activos — educational innovation (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
-      "summary": "1 calls activos en educational innovation. Próximo: \"DEIT 2027 — International Conference on Digital Education an\" (2026-11-17).",
-      "content_html": "<h3>educational innovation — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> DEIT 2027 — International Conference on Digital Education and Information Technology — <a href=\"https://www.ic-deit.org/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 17 Nov 2026 (<span style='color:#c0392b;font-weight:bold'>1d</span>) — <em>International Conference on Digital Education and Information Technology</em><br><small>Evento: 2027-01-22. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede segun callforscience y expomap: Kunming (ediciones previas en Nanjing y Changsha). Indexacion no verificada en web oficial.</small></li></ul>",
-      "tags": [
-        "educational innovation"
-      ]
-    },
-    {
-      "id": "educational-technology-2026-11-16",
-      "title": "Calls activos — educational technology (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
-      "summary": "1 calls activos en educational technology. Próximo: \"CSEDU 2027 — International Conference on Computer Supported \" (2026-11-17).",
-      "content_html": "<h3>educational technology — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> CSEDU 2027 — International Conference on Computer Supported Education — <a href=\"https://csedu.scitevents.org/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 17 Nov 2026 (<span style='color:#c0392b;font-weight:bold'>1d</span>) — <em>International Conference on Computer Supported Education</em><br><small>Evento: 2027-04-16, Roma. Regular paper. Cierra el 17/11/2026. Fuente: callforscience.org; fechas coinciden en myhuiban (CORE B).</small></li></ul>",
-      "tags": [
-        "educational technology"
-      ]
-    },
-    {
-      "id": "informatics-education-2026-11-16",
-      "title": "Calls activos — informatics education (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
-      "summary": "1 calls activos en informatics education. Próximo: \"IECA 2027 — International Conference on Informatics Educatio\" (2026-11-25).",
-      "content_html": "<h3>informatics education — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> IECA 2027 — International Conference on Informatics Education and Computer Technology Applications — <a href=\"https://www.ic-ieca.org/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 25 Nov 2026 (<span style='color:#c0392b;font-weight:bold'>9d</span>) — <em>International Conference on Informatics Education and Computer Technology Applications</em><br><small>Evento: 2027-01-15. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Shanghai (callforscience) vs Kunming (myhuiban); ediciones previas en Kuala Lumpur. Edicion 2026: actas ACM ICPS, enviadas a EI y Scopus. Verificar en web oficial.</small></li></ul>",
+      "id": "informatics-education-2026-11-23",
+      "title": "Calls activos — informatics education (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en informatics education. Próximo: \"Informatics in Education — Special Issue 2027: Computational\" (2027-02-20).",
+      "content_html": "<h3>informatics education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> Informatics in Education — Special Issue 2027: Computational Thinking and AI in School Informatics and Mathematics — <a href=\"https://infedu.vu.lt/journal/INFEDU\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 20 Feb 2027 (<span style='color:#27ae60;font-weight:bold'>83d</span>) — <em>Informatics in Education</em><br><small>Plazo de resúmenes 20/02/2027; respuesta 20/03/2027; manuscrito completo 15/06/2027; publicación 10/12/2027. Editores invitados: Mart Laanpere y Melih Turgut. Acceso abierto diamante, sin APC. Verificado 16/11/2026.</small></li></ul>",
       "tags": [
         "informatics education"
       ]
     },
     {
-      "id": "information-technology-in-education-2026-11-16",
-      "title": "Calls activos — information technology in education (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "information-technology-in-education-2026-11-23",
+      "title": "Calls activos — information technology in education (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "1 calls activos en information technology in education. Próximo: \"ITET 2027 — International Conference on Information Technolo\" (2026-12-15).",
-      "content_html": "<h3>information technology in education — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITET 2027 — International Conference on Information Technology and Education Technology — <a href=\"https://itet.net/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Dec 2026 (<span style='color:#e67e22;font-weight:bold'>29d</span>) — <em>International Conference on Information Technology and Education Technology</em><br><small>Evento: 2027-05-28. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Kyoto (callforscience) vs Okayama (myhuiban). Verificar en web oficial.</small></li></ul>",
+      "content_html": "<h3>information technology in education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITET 2027 — International Conference on Information Technology and Education Technology — <a href=\"https://itet.net/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Dec 2026 (<span style='color:#e67e22;font-weight:bold'>16d</span>) — <em>International Conference on Information Technology and Education Technology</em><br><small>Evento: 2027-05-28. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Kyoto (callforscience) vs Okayama (myhuiban). Verificar en web oficial.</small></li></ul>",
       "tags": [
         "information technology in education"
       ]
     },
     {
-      "id": "innovación-docente-2026-11-16",
-      "title": "Calls activos — innovación docente (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "innovación-docente-2026-11-23",
+      "title": "Calls activos — innovación docente (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "2 calls activos en innovación docente.",
-      "content_html": "<h3>innovación docente — Semana 47 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> Call for papers TEMÁTICA ESPECIAL: El desarrollo de la Competencia Digital Ciudadana desde la Perspectiva de Género y el Enfoque en Competencias STEM — <a href=\"https://www.edutec.es/revista/index.php/edutec-e/announcement/view/53\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>EDUTEC. Revista Electrónica de Tecnología Educativa</em></li><li><strong>[CFP]</strong> Call for papers TEMÁTICA ESPECIAL: Construyendo los espacios del futuro en los centros de Educación Superior — <a href=\"https://www.edutec.es/revista/index.php/edutec-e/announcement/view/51\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>EDUTEC. Revista Electrónica de Tecnología Educativa</em></li></ul>",
+      "content_html": "<h3>innovación docente — Semana 48 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> Call for papers TEMÁTICA ESPECIAL: El desarrollo de la Competencia Digital Ciudadana desde la Perspectiva de Género y el Enfoque en Competencias STEM — <a href=\"https://www.edutec.es/revista/index.php/edutec-e/announcement/view/53\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>EDUTEC. Revista Electrónica de Tecnología Educativa</em></li><li><strong>[CFP]</strong> Call for papers TEMÁTICA ESPECIAL: Construyendo los espacios del futuro en los centros de Educación Superior — <a href=\"https://www.edutec.es/revista/index.php/edutec-e/announcement/view/51\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>EDUTEC. Revista Electrónica de Tecnología Educativa</em></li></ul>",
       "tags": [
         "innovación docente"
       ]
     },
     {
-      "id": "investigación-educativa-2026-11-16",
-      "title": "Calls activos — investigación educativa (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "investigación-educativa-2026-11-23",
+      "title": "Calls activos — investigación educativa (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "1 calls activos en investigación educativa.",
-      "content_html": "<h3>investigación educativa — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> RIE. convocatoria abierta y métricas — <a href=\"https://revistas.um.es/rie/announcement/view/3761\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Revista de Investigación Educativa</em></li></ul>",
+      "content_html": "<h3>investigación educativa — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> RIE. convocatoria abierta y métricas — <a href=\"https://revistas.um.es/rie/announcement/view/3761\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Revista de Investigación Educativa</em></li></ul>",
       "tags": [
         "investigación educativa"
       ]
     },
     {
-      "id": "medios-de-comunicación-2026-11-16",
-      "title": "Calls activos — medios de comunicación (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "medios-de-comunicación-2026-11-23",
+      "title": "Calls activos — medios de comunicación (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "2 calls activos en medios de comunicación.",
-      "content_html": "<h3>medios de comunicación — Semana 47 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> Call for Papers — <a href=\"https://recyt.fecyt.es/index.php/pixel/CFP\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Pixel-Bit. Revista de Medios y Educación</em></li><li><strong>[CFP]</strong> Call for papers. El papel de la tecnología en el diseño e implementación del modelo Flipped Learning [The role of technology in the design and implementation of the Flipped Learning model] — <a href=\"https://recyt.fecyt.es/index.php/pixel/announcement/view/467\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Pixel-Bit. Revista de Medios y Educación</em></li></ul>",
+      "content_html": "<h3>medios de comunicación — Semana 48 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> Call for Papers — <a href=\"https://recyt.fecyt.es/index.php/pixel/CFP\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Pixel-Bit. Revista de Medios y Educación</em></li><li><strong>[CFP]</strong> Call for papers. El papel de la tecnología en el diseño e implementación del modelo Flipped Learning [The role of technology in the design and implementation of the Flipped Learning model] — <a href=\"https://recyt.fecyt.es/index.php/pixel/announcement/view/467\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Pixel-Bit. Revista de Medios y Educación</em></li></ul>",
       "tags": [
         "medios de comunicación"
       ]
     },
     {
-      "id": "metodología-2026-11-16",
-      "title": "Calls activos — metodología (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "metodología-2026-11-23",
+      "title": "Calls activos — metodología (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "1 calls activos en metodología.",
-      "content_html": "<h3>metodología — Semana 47 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> RIE. convocatoria abierta y métricas — <a href=\"https://revistas.um.es/rie/announcement/view/3761\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Revista de Investigación Educativa</em></li></ul>",
+      "content_html": "<h3>metodología — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> RIE. convocatoria abierta y métricas — <a href=\"https://revistas.um.es/rie/announcement/view/3761\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Revista de Investigación Educativa</em></li></ul>",
       "tags": [
         "metodología"
       ]
     },
     {
-      "id": "tecnología-educativa-2026-11-16",
-      "title": "Calls activos — tecnología educativa (Semana 47 / 2026)",
-      "date_published": "2026-11-16T00:00:00+00:00",
+      "id": "tecnología-educativa-2026-11-23",
+      "title": "Calls activos — tecnología educativa (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "4 calls activos en tecnología educativa.",
-      "content_html": "<h3>tecnología educativa — Semana 47 / 2026</h3><p>4 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> Call for Papers — <a href=\"https://recyt.fecyt.es/index.php/pixel/CFP\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Pixel-Bit. Revista de Medios y Educación</em></li><li><strong>[CFP]</strong> Call for papers. El papel de la tecnología en el diseño e implementación del modelo Flipped Learning [The role of technology in the design and implementation of the Flipped Learning model] — <a href=\"https://recyt.fecyt.es/index.php/pixel/announcement/view/467\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Pixel-Bit. Revista de Medios y Educación</em></li><li><strong>[CFP]</strong> Call for papers TEMÁTICA ESPECIAL: El desarrollo de la Competencia Digital Ciudadana desde la Perspectiva de Género y el Enfoque en Competencias STEM — <a href=\"https://www.edutec.es/revista/index.php/edutec-e/announcement/view/53\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>EDUTEC. Revista Electrónica de Tecnología Educativa</em></li><li><strong>[CFP]</strong> Call for papers TEMÁTICA ESPECIAL: Construyendo los espacios del futuro en los centros de Educación Superior — <a href=\"https://www.edutec.es/revista/index.php/edutec-e/announcement/view/51\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>EDUTEC. Revista Electrónica de Tecnología Educativa</em></li></ul>",
+      "content_html": "<h3>tecnología educativa — Semana 48 / 2026</h3><p>4 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> Call for Papers — <a href=\"https://recyt.fecyt.es/index.php/pixel/CFP\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Pixel-Bit. Revista de Medios y Educación</em></li><li><strong>[CFP]</strong> Call for papers. El papel de la tecnología en el diseño e implementación del modelo Flipped Learning [The role of technology in the design and implementation of the Flipped Learning model] — <a href=\"https://recyt.fecyt.es/index.php/pixel/announcement/view/467\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Pixel-Bit. Revista de Medios y Educación</em></li><li><strong>[CFP]</strong> Call for papers TEMÁTICA ESPECIAL: El desarrollo de la Competencia Digital Ciudadana desde la Perspectiva de Género y el Enfoque en Competencias STEM — <a href=\"https://www.edutec.es/revista/index.php/edutec-e/announcement/view/53\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>EDUTEC. Revista Electrónica de Tecnología Educativa</em></li><li><strong>[CFP]</strong> Call for papers TEMÁTICA ESPECIAL: Construyendo los espacios del futuro en los centros de Educación Superior — <a href=\"https://www.edutec.es/revista/index.php/edutec-e/announcement/view/51\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>EDUTEC. Revista Electrónica de Tecnología Educativa</em></li></ul>",
       "tags": [
         "tecnología educativa"
       ]
