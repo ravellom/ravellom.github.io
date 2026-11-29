@@ -161,6 +161,7 @@ function renderFilters(data) {
 }
 
 function renderJournals(journals) {
+  renderLevelJournals(journals);
   renderGroupedJournals(journals);
   renderScopusGroupedJournals(journals);
   renderSourceList({
@@ -205,6 +206,46 @@ function journalGroup(journal) {
   if (isEducation && isComputerScience) return "education-computer-science";
   if (isComputerScience) return "computer-science";
   return "education";
+}
+
+const JOURNAL_LEVELS = [
+  { id: 1, label: "Top: WoS / JCR", icon: "fa-trophy", hint: "Revistas con factor de impacto JCR" },
+  { id: 2, label: "Scopus", icon: "fa-medal", hint: "Indexadas en Scopus, sin JCR" },
+  { id: 3, label: "Regionales", icon: "fa-earth-europe", hint: "Dialnet, Latindex, MIAR, SciELO, Redalyc, FECYT" },
+];
+
+function renderLevelJournals(journals) {
+  const container = document.getElementById("journals-level");
+  if (!container) return;
+
+  const byLevel = new Map(JOURNAL_LEVELS.map((level) => [level.id, []]));
+  const unclassified = [];
+  [...journals]
+    .sort((a, b) => a.name.localeCompare(b.name, "es"))
+    .forEach((journal) => {
+      if (byLevel.has(journal.indexing_level)) byLevel.get(journal.indexing_level).push(journal);
+      else unclassified.push(journal);
+    });
+
+  const sections = JOURNAL_LEVELS.map((level) => ({ ...level, items: byLevel.get(level.id) }));
+  if (unclassified.length) {
+    sections.push({ id: 0, label: "Sin clasificar", icon: "fa-circle-question", hint: "", items: unclassified });
+  }
+
+  container.innerHTML = sections
+    .filter((section) => section.items.length)
+    .map((section) => `
+      <section class="journal-group">
+        <div class="journal-group-header">
+          <h3><i class="fa-solid ${section.icon}"></i> ${section.label}</h3>
+          <span class="journal-group-count">${section.items.length}</span>
+        </div>
+        ${section.hint ? `<div class="source-meta" style="padding:0 1rem .5rem">${escHtml(section.hint)}</div>` : ""}
+        <ul class="journal-group-list">
+          ${section.items.map(renderGroupedJournal).join("")}
+        </ul>
+      </section>
+    `).join("");
 }
 
 function renderGroupedJournals(journals) {
@@ -267,6 +308,7 @@ function renderGroupedJournal(journal) {
     journal.quartile,
     journal.scopus_active === true ? "Scopus" : "",
     journal.indexing_level === 1 ? "WoS" : "",
+    ...(journal.indexing_level === 3 ? (journal.regional_indexes || []) : []),
   ].filter(Boolean);
   const meta = [journal.publisher, (journal.areas || []).slice(0, 3).join(", ")]
     .filter(Boolean)
@@ -286,15 +328,17 @@ function renderGroupedJournal(journal) {
 }
 
 function initJournalViewToggle() {
+  const level = document.getElementById("journals-level");
   const grouped = document.getElementById("journals-grouped");
   const scopus = document.getElementById("journals-scopus");
   const alphabetical = document.getElementById("journals-list");
   const buttons = document.querySelectorAll("[data-journal-view]");
-  if (!grouped || !scopus || !alphabetical || !buttons.length) return;
+  if (!level || !grouped || !scopus || !alphabetical || !buttons.length) return;
 
   buttons.forEach((button) => {
     button.addEventListener("click", () => {
       const view = button.dataset.journalView;
+      level.hidden = view !== "level";
       grouped.hidden = view !== "grouped";
       alphabetical.hidden = view !== "alphabetical";
       scopus.hidden = view !== "scopus";
