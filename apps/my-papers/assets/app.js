@@ -36,6 +36,12 @@ const els = {
   sort: document.querySelector("#sort-filter"),
   reset: document.querySelector("#reset-filters"),
   exportJson: document.querySelector("#export-json"),
+  exportRis: document.querySelector("#export-ris"),
+  exportBibtex: document.querySelector("#export-bibtex"),
+  copyApa: document.querySelector("#copy-apa"),
+  viewMetrics: document.querySelector("#view-metrics"),
+  metricsView: document.querySelector("#metrics-view"),
+  metricsContent: document.querySelector("#metrics-content"),
 };
 
 async function loadData() {
@@ -115,6 +121,18 @@ function bindEvents() {
     URL.revokeObjectURL(url);
   });
 
+  els.exportRis.addEventListener("click", () => Extras.download("publications-filtered.ris", Extras.ris(state.filteredItems), "application/x-research-info-systems"));
+  els.exportBibtex.addEventListener("click", () => Extras.download("publications-filtered.bib", Extras.bibtex(state.filteredItems), "application/x-bibtex"));
+  els.copyApa.addEventListener("click", () => Extras.copy(state.filteredItems.map(Extras.apa).join("\n\n"), els.copyApa));
+  els.viewMetrics.addEventListener("click", () => setView("metrics"));
+  els.detailPanel.addEventListener("click", (event) => {
+    const btn = event.target.closest("[data-cite]");
+    if (!btn) return;
+    const item = state.filteredItems.find((i) => i.id === state.selectedId);
+    if (!item) return;
+    Extras.copy(btn.dataset.cite === "bibtex" ? Extras.bibtex([item]) : Extras.apa(item), btn);
+  });
+
   els.viewPublications.addEventListener("click", () => setView("publications"));
   els.viewVenues.addEventListener("click", () => setView("venues"));
 }
@@ -125,6 +143,8 @@ function setView(view) {
   els.viewVenues.classList.toggle("is-active", view === "venues");
   els.publicationsView.classList.toggle("is-active", view === "publications");
   els.venuesView.classList.toggle("is-active", view === "venues");
+  els.viewMetrics.classList.toggle("is-active", view === "metrics");
+  els.metricsView.classList.toggle("is-active", view === "metrics");
 }
 
 function rebuildAbstract(invertedIndex) {
@@ -342,6 +362,10 @@ function renderDetail(item) {
         <p>${escapeHtml(abstract)}</p>
       </div>
       ${topics.length ? `<div class="detail-block"><strong>Temas</strong><p>${escapeHtml(topics.join(" · "))}</p></div>` : ""}
+      <div class="detail-cite">
+        <button type="button" class="ghost-button" data-cite="apa">Copiar cita APA</button>
+        <button type="button" class="ghost-button" data-cite="bibtex">Copiar BibTeX</button>
+      </div>
       <div class="detail-links">
         ${[
           createLink(item.oa_landing_page_url || item.source_url, "Abrir"),
@@ -403,6 +427,7 @@ function render() {
   els.resultsTitle.textContent = `${items.length} publicaciones visibles`;
   renderStats(items);
   renderVenues(items);
+  els.metricsContent.innerHTML = Extras.metricsHtml(items, escapeHtml);
   renderActiveFilters();
   renderCards(items);
 }

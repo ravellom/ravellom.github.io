@@ -19,7 +19,10 @@
         </div>
         <div class="hero-actions">
           <div class="hero-metrics" id="hero-stats"></div>
-          <button id="export-json" class="secondary-button" type="button">Exportar JSON</button>
+          <button id="export-json" class="secondary-button" type="button">JSON</button>
+          <button id="export-ris" class="secondary-button" type="button">RIS</button>
+          <button id="export-bibtex" class="secondary-button" type="button">BibTeX</button>
+          <button id="copy-apa" class="secondary-button" type="button" title="Copia la lista filtrada en formato APA (aproximado)">Copiar APA</button>
         </div>
       </div>
     </header>
@@ -89,6 +92,7 @@
           <div class="view-switch" role="tablist" aria-label="Vistas">
             <button id="view-publications" class="view-button is-active" type="button">Publicaciones</button>
             <button id="view-venues" class="view-button" type="button">Venues</button>
+            <button id="view-metrics" class="view-button" type="button">Métricas</button>
           </div>
         </div>
 
@@ -112,6 +116,15 @@
           </div>
           <div id="venues-list" class="venues-table"></div>
         </section>
+        <section id="metrics-view" class="view-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Métricas</p>
+              <h2>Resumen de la selección actual</h2>
+            </div>
+          </div>
+          <div id="metrics-content"></div>
+        </section>
       </section>
     </main>
   </div>
@@ -131,6 +144,7 @@
     </button>
   </template>
 
+  <script src="./assets/extras.js" defer></script>
   <script src="./assets/app.js" defer></script>
 </body>
 </html>
