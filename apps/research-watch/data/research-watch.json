@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T09:05:25.354988+00:00",
+    "generated_at": "2026-11-29T09:17:19.935064+00:00",
     "version": "3",
-    "total_calls": 13
+    "total_calls": 17
   },
   "journals": [
     {
@@ -1307,6 +1307,32 @@
       "notes": "Publicación: IEEE Xplore. Organiza: IEEE Education Society."
     },
     {
+      "id": "abe20f74-cc4f-4b90-8428-e5b3d0c2ce5d",
+      "name": "Future Facing Learning",
+      "acronym": "FFL",
+      "url": "https://easychair.org/cfp/FFL2027",
+      "rss_url": null,
+      "areas": [
+        "educational technology",
+        "digital learning"
+      ],
+      "periodicity": "annual",
+      "notes": "Evento: 7-9/04/2027, Teesside University (Middlesbrough). Actas en ScienceOpen (DOI); sin Scopus/WoS declarados. Fuente: easychair.org/cfp/FFL2027 (29/11/2026)."
+    },
+    {
+      "id": "625efaef-3a99-46b9-a291-ca60951c2e9d",
+      "name": "Human-Centred AI in Education Conference: Partnering with Students for Future Success",
+      "acronym": "HCAIE",
+      "url": "https://le.ac.uk/school-of-business/human-centred-ai-in-education/call-for-abstracts",
+      "rss_url": null,
+      "areas": [
+        "AI in education",
+        "higher education"
+      ],
+      "periodicity": "annual",
+      "notes": "Evento: 22/04/2027, Universidad de Leicester. Sin actas indicadas. Fuente: le.ac.uk (29/11/2026)."
+    },
+    {
       "id": "93e76d0c-1b41-4477-8b69-8f1fef5ad266",
       "name": "I Congreso Internacional y XVIII Jornadas de Innovación Docente",
       "acronym": "INNOVA Uniovi",
@@ -1431,6 +1457,19 @@
       ],
       "periodicity": "annual",
       "notes": "Publicación: ICERI Proceedings (IATED). Suele celebrarse en Sevilla en noviembre."
+    },
+    {
+      "id": "8284ccdd-acfb-4456-ac25-c58df07608fc",
+      "name": "International Conference of Innovative Technologies and Learning",
+      "acronym": "ICITL",
+      "url": "https://easychair.org/cfp/icitl2027",
+      "rss_url": null,
+      "areas": [
+        "educational technology",
+        "technology-enhanced learning"
+      ],
+      "periodicity": "annual",
+      "notes": "Evento: 13-15/07/2027, Gijón (Universidad de Oviedo). Actas LNCS (Springer) declaradas; contacto en gmail: verificar el volumen con Springer. Fuente: easychair.org/cfp/icitl2027 (29/11/2026)."
     },
     {
       "id": "9b8e3b12-c522-4f6d-857d-b177fff9466c",
@@ -1599,6 +1638,20 @@
       ],
       "periodicity": "annual",
       "notes": "Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Kyoto (callforscience) vs Okayama (myhuiban). Verificar en web oficial."
+    },
+    {
+      "id": "c9939f84-11ee-4641-840e-8f60109ee24c",
+      "name": "International Conference on Intelligent Tutoring Systems",
+      "acronym": "ITS",
+      "url": "https://easychair.org/cfp/ITS-2027",
+      "rss_url": null,
+      "areas": [
+        "intelligent tutoring systems",
+        "AI in education",
+        "learning technologies"
+      ],
+      "periodicity": "annual",
+      "notes": "Evento: 14-18/06/2027, Roma (Universitas Mercatorum, híbrido). Actas LNCS (Springer). Fuente: easychair.org/cfp/ITS-2027 (29/11/2026). La página tiene fechas incoherentes entre cabecera y tabla."
     },
     {
       "id": "7b2d2a2c-17d2-4b07-935e-5a61ee75bb0c",
@@ -1861,6 +1914,26 @@
       }
     },
     {
+      "id": "7a54a7ef-b541-449a-b2ff-db37c49091a1",
+      "type": "cfp",
+      "title": "ITS 2027 — papers, posters y doctoral consortium",
+      "deadline": "2027-01-15",
+      "url": "https://easychair.org/cfp/ITS-2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/ITS-2027",
+      "notes": "Papers, posters y DC 15/01/2027; workshops/tutoriales 31/12/2026; industry track 15/02/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "c9939f84-11ee-4641-840e-8f60109ee24c",
+        "name": "International Conference on Intelligent Tutoring Systems",
+        "areas": [
+          "intelligent tutoring systems",
+          "AI in education",
+          "learning technologies"
+        ]
+      }
+    },
+    {
       "id": "fdbc8ce4-d796-4592-a4b8-daa5ff78b4dc",
       "type": "cfp",
       "title": "ITiCSE 2027 — Papers",
@@ -1877,6 +1950,25 @@
           "computer science education",
           "computing education",
           "pedagogy"
+        ]
+      }
+    },
+    {
+      "id": "0ab3bc26-08cf-4572-acc6-8f8f23dd4390",
+      "type": "cfp",
+      "title": "Human-Centred AI in Education 2027 — resúmenes",
+      "deadline": "2027-01-18",
+      "url": "https://le.ac.uk/school-of-business/human-centred-ai-in-education/call-for-abstracts",
+      "status": "active",
+      "source_url": "https://le.ac.uk/school-of-business/human-centred-ai-in-education/call-for-abstracts",
+      "notes": "Resúmenes hasta 18/01/2027 17:00. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "625efaef-3a99-46b9-a291-ca60951c2e9d",
+        "name": "Human-Centred AI in Education Conference: Partnering with Students for Future Success",
+        "areas": [
+          "AI in education",
+          "higher education"
         ]
       }
     },
@@ -1921,6 +2013,25 @@
       }
     },
     {
+      "id": "a2798bed-58d2-4e51-8257-d8767f86b908",
+      "type": "cfp",
+      "title": "ICITL 2027 — papers",
+      "deadline": "2027-02-15",
+      "url": "https://easychair.org/cfp/icitl2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/icitl2027",
+      "notes": "Special tracks 04/01/2027; papers 15/02/2027; notificación 15/03/2027; camera-ready 05/04/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "8284ccdd-acfb-4456-ac25-c58df07608fc",
+        "name": "International Conference of Innovative Technologies and Learning",
+        "areas": [
+          "educational technology",
+          "technology-enhanced learning"
+        ]
+      }
+    },
+    {
       "id": "f0abf3dc-a52e-4d03-b2c1-e8060eb1e9f2",
       "type": "special_issue",
       "title": "Informatics in Education — Special Issue 2027: Computational Thinking and AI in School Informatics and Mathematics",
@@ -1937,6 +2048,25 @@
           "informatics education",
           "computer science education",
           "computational thinking"
+        ]
+      }
+    },
+    {
+      "id": "2d50dc65-5d17-4ceb-a926-c7d9d474397e",
+      "type": "cfp",
+      "title": "FFL 2027 — papers completos",
+      "deadline": "2027-02-24",
+      "url": "https://easychair.org/cfp/FFL2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/FFL2027",
+      "notes": "Resúmenes cerraron 10/11/2026 (versión final 10/12/2026); papers completos 24/02/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "abe20f74-cc4f-4b90-8428-e5b3d0c2ce5d",
+        "name": "Future Facing Learning",
+        "areas": [
+          "educational technology",
+          "digital learning"
         ]
       }
     },

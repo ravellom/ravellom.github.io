@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T09:06:00.518465+00:00",
+    "generated_at": "2026-11-29T09:17:50.010132+00:00",
     "version": "2",
     "total_journals": 48,
-    "total_conferences": 33,
+    "total_conferences": 37,
     "total_funding_sources": 2
   },
   "journals": [
@@ -2896,22 +2896,10 @@
       "notes": "Indexada en SCOPUS.",
       "recent_entries": [
         {
-          "title": "Ausentismo escolar y vulnerabilidad social",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61975",
+          "title": "Agenda actual de la educación superior latinoamericana",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61768",
           "published": "2026-07-03",
-          "summary": "El artículo presenta los resultados de una investigación de enfoque cualitativo que exploró la relación entre vulnerabilidad social y ausentismo escolar desde la perspectiva de 55 profesionales que trabajan en escuelas públicas chilenas. Este grupo fue entrevistado individualmente, incluyendo a dire"
-        },
-        {
-          "title": "Significados atribuidos al plagio y prácticas asociadas en estudiantes de pregrado de una universidad chilena",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61942",
-          "published": "2026-07-03",
-          "summary": "Este estudio analizó la relación entre los significados atribuidos al plagio y sus prácticas asociadas en estudiantes de una universidad chilena, junto con sus características sociodemográficas y académicas, así como con las diferentes dimensiones del fenómeno, surgidas de una primera fase de la inv"
-        },
-        {
-          "title": "Desarrollo infantil postpandemia",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62093",
-          "published": "2026-05-05",
-          "summary": "Cuatro años después de la pandemia y dos desde que se retomó la presencialidad en las escuelas, el desarrollo infantil se ha visto afectado por el confinamiento, clases virtuales y otros factores socioeconómicos. El objetivo de la investigación es evaluar el desarrollo de las funciones básicas en ni"
+          "summary": "Este trabajo se enmarca en el análisis de las políticas y agendas de la educación superior, particularmente en Latinoamérica, la región más desigual del planeta, que tiene una fuerte matriz de universidades públicas estatales. Nos proponemos analizar cuál es la agenda de las universidades y las rede"
         },
         {
           "title": "Bienestar desde el conocimiento mapuche",
@@ -2930,6 +2918,18 @@
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61925",
           "published": "2026-07-03",
           "summary": "Partiendo de una investigación en una escuela secundaria de un club deportivo, se analizan la pedagogización del deporte y la deportivización de las subjetividades como procesos sociales interdependientes. Metodológicamente se utilizó un enfoque socio-antropológico, empleando herramientas como entre"
+        },
+        {
+          "title": "Experiencias de los participantes en el concurso de ingreso a la educación media superior Comipems",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62016",
+          "published": "2026-05-05",
+          "summary": "En este artículo se analizan las experiencias de estudiantes que, tras su participación en el concurso de ingreso a la educación media superior de la Comisión Metropolitana de Instituciones Públicas de Educación Media Superior (Comipems), eligieron continuar sus estudios a través de distintos mecani"
+        },
+        {
+          "title": "Cuando la experiencia extraescolar resignifica la construcción del conocimiento en el aula",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61746",
+          "published": "2026-05-05",
+          "summary": "Este artículo surge de un proyecto de investigación de corte cualitativo que se propuso analizar cómo el conocimiento extraescolar ingresa y se resignifica en la construcción del conocimiento escolar en la educación secundaria. Para ello, se configuró un estudio de caso a partir del registro discurs"
         }
       ],
       "openalex": {
@@ -4354,6 +4354,40 @@
       }
     },
     {
+      "id": "abe20f74-cc4f-4b90-8428-e5b3d0c2ce5d",
+      "name": "Future Facing Learning",
+      "acronym": "FFL",
+      "url": "https://easychair.org/cfp/FFL2027",
+      "rss_url": null,
+      "areas": [
+        "educational technology",
+        "digital learning"
+      ],
+      "periodicity": "annual",
+      "notes": "Evento: 7-9/04/2027, Teesside University (Middlesbrough). Actas en ScienceOpen (DOI); sin Scopus/WoS declarados. Fuente: easychair.org/cfp/FFL2027 (29/11/2026).",
+      "recent_entries": [],
+      "links": {
+        "website": "https://easychair.org/cfp/FFL2027"
+      }
+    },
+    {
+      "id": "625efaef-3a99-46b9-a291-ca60951c2e9d",
+      "name": "Human-Centred AI in Education Conference: Partnering with Students for Future Success",
+      "acronym": "HCAIE",
+      "url": "https://le.ac.uk/school-of-business/human-centred-ai-in-education/call-for-abstracts",
+      "rss_url": null,
+      "areas": [
+        "AI in education",
+        "higher education"
+      ],
+      "periodicity": "annual",
+      "notes": "Evento: 22/04/2027, Universidad de Leicester. Sin actas indicadas. Fuente: le.ac.uk (29/11/2026).",
+      "recent_entries": [],
+      "links": {
+        "website": "https://le.ac.uk/school-of-business/human-centred-ai-in-education/call-for-abstracts"
+      }
+    },
+    {
       "id": "93e76d0c-1b41-4477-8b69-8f1fef5ad266",
       "name": "I Congreso Internacional y XVIII Jornadas de Innovación Docente",
       "acronym": "INNOVA Uniovi",
@@ -4513,6 +4547,23 @@
       "recent_entries": [],
       "links": {
         "website": "https://iated.org/iceri/"
+      }
+    },
+    {
+      "id": "8284ccdd-acfb-4456-ac25-c58df07608fc",
+      "name": "International Conference of Innovative Technologies and Learning",
+      "acronym": "ICITL",
+      "url": "https://easychair.org/cfp/icitl2027",
+      "rss_url": null,
+      "areas": [
+        "educational technology",
+        "technology-enhanced learning"
+      ],
+      "periodicity": "annual",
+      "notes": "Evento: 13-15/07/2027, Gijón (Universidad de Oviedo). Actas LNCS (Springer) declaradas; contacto en gmail: verificar el volumen con Springer. Fuente: easychair.org/cfp/icitl2027 (29/11/2026).",
+      "recent_entries": [],
+      "links": {
+        "website": "https://easychair.org/cfp/icitl2027"
       }
     },
     {
@@ -4729,6 +4780,24 @@
       "recent_entries": [],
       "links": {
         "website": "https://itet.net/"
+      }
+    },
+    {
+      "id": "c9939f84-11ee-4641-840e-8f60109ee24c",
+      "name": "International Conference on Intelligent Tutoring Systems",
+      "acronym": "ITS",
+      "url": "https://easychair.org/cfp/ITS-2027",
+      "rss_url": null,
+      "areas": [
+        "intelligent tutoring systems",
+        "AI in education",
+        "learning technologies"
+      ],
+      "periodicity": "annual",
+      "notes": "Evento: 14-18/06/2027, Roma (Universitas Mercatorum, híbrido). Actas LNCS (Springer). Fuente: easychair.org/cfp/ITS-2027 (29/11/2026). La página tiene fechas incoherentes entre cabecera y tabla.",
+      "recent_entries": [],
+      "links": {
+        "website": "https://easychair.org/cfp/ITS-2027"
       }
     },
     {
