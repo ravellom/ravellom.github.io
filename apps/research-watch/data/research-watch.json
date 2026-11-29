@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T09:24:12.145759+00:00",
+    "generated_at": "2026-11-29T09:29:14.478030+00:00",
     "version": "3",
     "total_calls": 17
   },
@@ -1916,11 +1916,11 @@
     {
       "id": "7a54a7ef-b541-449a-b2ff-db37c49091a1",
       "type": "cfp",
-      "title": "ITS 2027 — papers, posters y doctoral consortium",
+      "title": "ITS2027 — 23th International Conference on Intelligent Tutoring Systems (Roma, Italy, Jun 14, 2027)",
       "deadline": "2027-01-15",
       "url": "https://easychair.org/cfp/ITS-2027",
       "status": "active",
-      "source_url": "https://easychair.org/cfp/ITS-2027",
+      "source_url": "https://easychair.org/cfp/",
       "notes": "Papers, posters y DC 15/01/2027; workshops/tutoriales 31/12/2026; industry track 15/02/2027. Verificado 29/11/2026.",
       "source": {
         "type": "conference",
@@ -2015,11 +2015,11 @@
     {
       "id": "a2798bed-58d2-4e51-8257-d8767f86b908",
       "type": "cfp",
-      "title": "ICITL 2027 — papers",
+      "title": "ICITL 2027 — International Conference of Innovative Technologies and Learning 2027 (Gijón, Spain, Jul 13, 2027)",
       "deadline": "2027-02-15",
       "url": "https://easychair.org/cfp/icitl2027",
       "status": "active",
-      "source_url": "https://easychair.org/cfp/icitl2027",
+      "source_url": "https://easychair.org/cfp/",
       "notes": "Special tracks 04/01/2027; papers 15/02/2027; notificación 15/03/2027; camera-ready 05/04/2027. Verificado 29/11/2026.",
       "source": {
         "type": "conference",
@@ -2054,11 +2054,11 @@
     {
       "id": "2d50dc65-5d17-4ceb-a926-c7d9d474397e",
       "type": "cfp",
-      "title": "FFL 2027 — papers completos",
+      "title": "FFL2027 — Future Facing Learning 2027 (Middlesbrough, UK, Apr 7, 2027)",
       "deadline": "2027-02-24",
       "url": "https://easychair.org/cfp/FFL2027",
       "status": "active",
-      "source_url": "https://easychair.org/cfp/FFL2027",
+      "source_url": "https://easychair.org/cfp/",
       "notes": "Resúmenes cerraron 10/11/2026 (versión final 10/12/2026); papers completos 24/02/2027. Verificado 29/11/2026.",
       "source": {
         "type": "conference",

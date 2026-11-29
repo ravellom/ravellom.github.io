@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T09:24:42.220557+00:00",
+    "generated_at": "2026-11-29T09:29:45.270485+00:00",
     "version": "2",
     "total_journals": 48,
     "total_conferences": 37,
@@ -2896,12 +2896,6 @@
       "notes": "Indexada en SCOPUS.",
       "recent_entries": [
         {
-          "title": "Ausentismo escolar y vulnerabilidad social",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61975",
-          "published": "2026-07-03",
-          "summary": "El artículo presenta los resultados de una investigación de enfoque cualitativo que exploró la relación entre vulnerabilidad social y ausentismo escolar desde la perspectiva de 55 profesionales que trabajan en escuelas públicas chilenas. Este grupo fue entrevistado individualmente, incluyendo a dire"
-        },
-        {
           "title": "Significados atribuidos al plagio y prácticas asociadas en estudiantes de pregrado de una universidad chilena",
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61942",
           "published": "2026-07-03",
@@ -2930,6 +2924,12 @@
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61925",
           "published": "2026-07-03",
           "summary": "Partiendo de una investigación en una escuela secundaria de un club deportivo, se analizan la pedagogización del deporte y la deportivización de las subjetividades como procesos sociales interdependientes. Metodológicamente se utilizó un enfoque socio-antropológico, empleando herramientas como entre"
+        },
+        {
+          "title": "Experiencias de los participantes en el concurso de ingreso a la educación media superior Comipems",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62016",
+          "published": "2026-05-05",
+          "summary": "En este artículo se analizan las experiencias de estudiantes que, tras su participación en el concurso de ingreso a la educación media superior de la Comisión Metropolitana de Instituciones Públicas de Educación Media Superior (Comipems), eligieron continuar sus estudios a través de distintos mecani"
         }
       ],
       "openalex": {
@@ -2996,24 +2996,6 @@
       "notes": "Open Access (Unpaywall).",
       "recent_entries": [
         {
-          "title": "Formación docente participativa en el Prácticum y desarrollo profesional: contribución de la foto-elicitación y la narración [Participatory teacher training in practicum and professional development: contribution of photo-elicitation and narration]",
-          "url": "https://recyt.fecyt.es/index.php/pixel/article/view/117865",
-          "published": "2026-09-01",
-          "summary": "En el marco de los nuevos enfoques y metodologías demandados en la formación del profesorado y en su desarrollo personal y profesional, nuestra investigación explora esta temática de forma participativa y va a introducir un innovador procedimiento narrativo visual, cuya perspectiva es relacional y h"
-        },
-        {
-          "title": "Realidad virtual y RCP: un análisis de la brecha sociocultural y tecnológica entre centros educativos [Virtual reality and CPR: an analysis of the social-cultural and technological gap between educational centers]",
-          "url": "https://recyt.fecyt.es/index.php/pixel/article/view/117328",
-          "published": "2026-09-01",
-          "summary": "El uso de la realidad virtual (RV) en contextos educativos ha demostrado ser eficaz en el desarrollo de habilidades prácticas; sin embargo, su impacto en la infancia y su relación con la brecha digital siguen siendo poco explorados. Esta investigación, financiada por Fundación Mapfre, analiza las cu"
-        },
-        {
-          "title": "El papel del pensamiento crítico, el pensamiento creativo y la preparación digital en la promoción del desempeño académico [The role of critical thinking, creative thinking, and digital readiness in promoting academic achievement]",
-          "url": "https://recyt.fecyt.es/index.php/pixel/article/view/116601",
-          "published": "2026-09-01",
-          "summary": "El pensamiento matemático crítico y creativo es ampliamente considerado como una competencia vital para el siglo XXI, desempeñando un papel significativo en la consecución del éxito académico. A pesar de su importancia, son pocos los estudios que han explorado cómo estas habilidades se relacionan co"
-        },
-        {
           "title": "Selfis, adolescencia, redes sociales y privacidad: un reto desde la perspectiva de género para la Competencia Digital [Selfies, Teenagers, Social Media and Privacy: A Challenge from a Gender Perspective for Digital Competence]",
           "url": "https://recyt.fecyt.es/index.php/pixel/article/view/119178",
           "published": "2026-09-01",
@@ -3030,6 +3012,24 @@
           "url": "https://recyt.fecyt.es/index.php/pixel/article/view/120444",
           "published": "2026-09-01",
           "summary": "La inteligencia artificial generativa (IAG) está transformando los procesos de enseñanza, aprendizaje y evaluación en la educación superior. Este estudio analiza la percepción del profesorado universitario sobre la integración pedagógica de la IAG, identificando posibles diferencias según género en "
+        },
+        {
+          "title": "Transformando el interés por disciplinas STEM en Educación Secundaria: una mirada feminista [Transforming Interest in STEM Disciplines in Secondary Education: A Feminist Perspective]",
+          "url": "https://recyt.fecyt.es/index.php/pixel/article/view/120489",
+          "published": "2026-09-01",
+          "summary": "La presente investigación analiza cómo el alumnado de Educación Secundaria construye el valor subjetivo de las materias tecnológicas mediante metodologías activas y cómo esta experiencia se relaciona con el interés hacia STEM desde una perspectiva de género. Se adoptó un enfoque cualitativo, con est"
+        },
+        {
+          "title": "Resistencias antifeministas en red: análisis memético del hashtag #8MEME y respuestas coeducativas [Antifeminist resistance online: memetic analysis of the hashtag #8MEME and co-educational responses]",
+          "url": "https://recyt.fecyt.es/index.php/pixel/article/view/120490",
+          "published": "2026-09-01",
+          "summary": "El presente texto recoge una investigación realizada en torno al discurso antifeminista y misógino difundido en redes sociales a través de la memética, utilizando como ejemplo el análisis del hastag #8MEME. Tras una fundamentación teórica sobre el reacccionismo antifeminista en el ecositesma digital"
+        },
+        {
+          "title": "Actitudes positivas, desigualdades persistentes: Análisis crítico de las percepciones de género sobre Inteligencia Artificial en educación superior peruana [Positive attitudes, persistent inequalities: Critical analysis of gender perceptions about Artificial Intelligence in Peruvian higher education]",
+          "url": "https://recyt.fecyt.es/index.php/pixel/article/view/120494",
+          "published": "2026-09-01",
+          "summary": "La creciente integración de la inteligencia artificial en la educación superior requiere comprender las actitudes del estudiantado hacia esta tecnología, especialmente en contextos latinoamericanos donde la investigación es escasa y los instrumentos de medición carecen de validación cultural. Este e"
         }
       ],
       "openalex": {
@@ -3774,40 +3774,40 @@
       "notes": "Open Access (Unpaywall).",
       "recent_entries": [
         {
-          "title": "El prácticum como espacio de formación ética: hacia una identidad docente crítica en contextos reales",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117999",
+          "title": "Escuelas en transformación: estudio cuantitativo sobre Entornos Innovadores de Aprendizaje",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/110134",
           "published": "2025-12-26",
-          "summary": "Este artículo analiza los dilemas éticos vividos por el estudiantado del Grado en Educación Primaria de la Universitat Oberta de Catalunya (UOC) durante el Prácticum, así como las formas de afrontamiento y acompañamiento recibidas, con el objetivo de comprender su impacto en la construcción de una i"
+          "summary": "Las escuelas están inmersas en procesos de transformación constante para adaptarse a las necesidades de la sociedad. La difusión de los Entornos Innovadores de Aprendizaje ha promovido transformaciones en términos de metodologías implementadas, espacios diseñados y tecnologías digitales utilizadas. "
         },
         {
-          "title": "Aprender desde el Sur Global: narrativas del prácticum en Ghana como experiencia transformadora en la formación inicial del profesorado",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117991",
+          "title": "Factores que influyen en la mejora de la competencia narrativa: la competencia digital de partida y el papel mediador de la calibración de desempeño",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/110190",
           "published": "2025-12-26",
-          "summary": "Las prácticas internacionales en contextos del Sur Global, marcados por la escasez de recursos, las elevadas ratios escolares y profundas desigualdades sociales, brindan a los futuros y futuras docentes una experiencia formativa única que trasciende lo académico y favorece aprendizajes transformador"
+          "summary": "Diseñar y proponer estrategias eficaces es fundamental para la adquisición de competencias. La integración de narraciones gamificadas es una estrategia que puede ser utilizada para promover y potenciar aprendizajes. Si bien, su desarrollo puede estar condicionado por diferentes factores. El objetivo"
         },
         {
-          "title": "Universidad y centro de prácticas: análisis de la satisfacción del estudiantado en los Grados en Educación Infantil y Primaria",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/116884",
+          "title": "Actitudes y percepciones de estudiantes y docentes en torno a los museos: revisión sistemática de la literatura científica",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/103898",
           "published": "2025-12-26",
-          "summary": "El Prácticum en los Grados en Educación Infantil y Primaria constituye un componente esencial en la formación inicial del profesorado, al permitir que el estudiantado desarrolle competencias académicas y profesionales. Este estudio examina la satisfacción de los futuros docentes desde dos dimensione"
+          "summary": "Actualmente, escuelas y museos comparten un buen número de objetivos y metas educativas. En relación con esto, los grupos de investigación desarrollan una labor fundamental en la mejora tanto de la calidad docente como de la relación entre escuelas, jóvenes y museos. Por ello, tanto la investigación"
         },
         {
-          "title": "Percepción del estudiantado de los Grados de Educación sobre las prácticas académicas externas: un estudio cualitativo",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117848",
+          "title": "Un modelo explicativo del efecto de las variables psicosociales sobre los factores comunicativos no verbales en profesores universitarios de grados de educación",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/111079",
           "published": "2025-12-26",
-          "summary": "Las prácticas académicas externas son un periodo fundamental en la formación del futuro profesorado. Los objetivos de esta investigación son: (1) Analizar la percepción del estudiantado sobre su grado de preparación inicial para afrontar el período de prácticas académicas externas y las competencias"
+          "summary": "Diversos estudios han puesto de manifiesto la alarmante situación laboral de los docentes universitarios. El ámbito docente junto con la labor investigadora incrementa los niveles de estrés y burnout. Es fundamental estudiar cómo algunos factores psicosociales pueden incidir sobre el lenguaje no ver"
         },
         {
-          "title": "El prácticum y los ODS en la formación docente: competencias, percepciones y desafíos",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117502",
+          "title": "Sensibilización y formación en igualdad de género del alumnado de grado en Magisterio en Castilla-La Mancha (España)",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/115097",
           "published": "2025-12-26",
-          "summary": "La relevancia de los Objetivos de Desarrollo Sostenible (ODS) subraya la necesidad de analizar su integración en la formación inicial del profesorado como herramienta para contribuir a la transformación socioeducativa. Este estudio analiza el impacto del Prácticum en Educación Infantil y Primaria en"
+          "summary": "La incorporación de la perspectiva de género en la formación docente es esencial para garantizar un sistema educativo equitativo, pero su inclusión en los programas formativos presenta deficiencias que perpetúan desigualdades estructurales y limitan la capacidad del profesorado para actuar como agen"
         },
         {
-          "title": "Elección de los centros educativos para prácticas según el perfil del estudiante de la ULE",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/118450",
+          "title": "¿Hacia la virtualización del Máster de Formación del Profesorado en España? Percepciones del alumnado y variables implicadas",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/115239",
           "published": "2025-12-26",
-          "summary": "La formación de los futuros maestros, ya sea en Educación Infantil o Primaria, exige la necesidad de una fase de prácticas de carácter presencial en centros reconocidos como centros de formación en prácticas. Los centros educativos donde pueden realizar estas prácticas tienen características propias"
+          "summary": "La virtualización de la educación superior ha cobrado protagonismo en España, impulsada por factores como el desarrollo tecnológico y la creciente demanda de flexibilidad formativa. En este contexto, se analiza el impacto de la virtualización en el Máster de Formación del Profesorado (MESOB) en el p"
         }
       ],
       "openalex": {
