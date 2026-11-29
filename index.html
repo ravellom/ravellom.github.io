@@ -120,6 +120,7 @@
     /* Link tiles */
     .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .tiles.four { grid-template-columns: repeat(4, 1fr); }
+    .tiles.three { grid-template-columns: repeat(3, 1fr); }
     .tile {
       display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 12px; text-decoration: none;
       background: var(--surface); border: 1px solid var(--line); transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
@@ -130,7 +131,7 @@
     .tile .t { display: block; font-weight: 600; font-size: .95rem; line-height: 1.3; }
     .tile > span:last-child { min-width: 0; }
     .tile .d { display: block; color: var(--muted); font-size: .8rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .tiles.four .tile { padding: 14px 12px; gap: 10px; }
+    .tiles.four .tile, .tiles.three .tile { padding: 14px 12px; gap: 10px; }
     .tile.inst { padding: 18px; }
     .tile.inst .badge { width: 46px; height: 46px; font-family: var(--serif); font-size: 1.05rem; }
 
@@ -180,7 +181,7 @@
       .hero-main { flex-direction: column; align-items: flex-start; gap: 16px; margin-top: 8px; }
       .monogram { width: 88px; height: 88px; }
       .about { padding: 22px 20px; }
-      .tiles, .tiles.four { grid-template-columns: 1fr; }
+      .tiles, .tiles.four, .tiles.three { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) { .card, .tile { transition: none; } .card:hover, .tile:hover { transform: none; } }
   </style>
@@ -322,23 +323,35 @@
           <span class="badge" style="background:#14998a" aria-hidden="true">RG</span>
           <span><span class="t">ResearchGate</span><span class="d"><span data-lang="es">Textos completos</span><span data-lang="en">Full texts</span></span></span>
         </a>
+        <a class="tile" href="https://openalex.org/A5074957042" target="_blank" rel="noopener">
+          <span class="badge" style="background:#5b4bb7" aria-hidden="true">OA</span>
+          <span><span class="t">OpenAlex</span><span class="d"><span data-lang="es">Producción abierta</span><span data-lang="en">Open bibliometrics</span></span></span>
+        </a>
+        <a class="tile" href="https://www.webofscience.com/wos/author/rid/I-4852-2013" target="_blank" rel="noopener">
+          <span class="badge" style="background:#5e33bf" aria-hidden="true">WoS</span>
+          <span><span class="t">Web of Science</span><span class="d">ResearcherID I-4852-2013</span></span>
+        </a>
+        <a class="tile" href="https://dialnet.unirioja.es/servlet/autor?codigo=1363599" target="_blank" rel="noopener">
+          <span class="badge" style="background:#b5121b" aria-hidden="true">D</span>
+          <span><span class="t">Dialnet</span><span class="d"><span data-lang="es">Producción en español</span><span data-lang="en">Spanish-language output</span></span></span>
+        </a>
+        <a class="tile" href="https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier:0000-0001-7200-632X" target="_blank" rel="noopener">
+          <span class="badge" style="background:#1f63b5" aria-hidden="true">Z</span>
+          <span><span class="t">Zenodo</span><span class="d"><span data-lang="es">Datos e informes</span><span data-lang="en">Data and reports</span></span></span>
+        </a>
       </div>
     </section>
 
     <section>
       <h2><span data-lang="es">En otros sitios</span><span data-lang="en">Elsewhere</span></h2>
-      <div class="tiles four">
-        <a class="tile" href="http://ravellom.blogspot.com/" target="_blank" rel="noopener">
+      <div class="tiles three">
+        <a class="tile" href="https://ravellom.blogspot.com/" target="_blank" rel="noopener">
           <span class="badge" style="background:#e07b39" aria-hidden="true">B</span>
           <span><span class="t">Blog</span><span class="d">ravellom.blogspot.com</span></span>
         </a>
         <a class="tile" href="https://github.com/ravellom" target="_blank" rel="noopener">
           <span class="badge" style="background:#2f343b" aria-hidden="true">GH</span>
           <span><span class="t">GitHub</span><span class="d">@ravellom</span></span>
-        </a>
-        <a class="tile" href="https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier:0000-0001-7200-632X" target="_blank" rel="noopener">
-          <span class="badge" style="background:#1f63b5" aria-hidden="true">Z</span>
-          <span><span class="t">Zenodo</span><span class="d"><span data-lang="es">Datos e informes</span><span data-lang="en">Data and reports</span></span></span>
         </a>
         <a class="tile" href="https://www.linkedin.com/in/raidell-avello-martinez-4b248831/" target="_blank" rel="noopener">
           <span class="badge" style="background:#0a66c2" aria-hidden="true">in</span>
