@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T09:17:50.010132+00:00",
+    "generated_at": "2026-11-29T09:24:42.220557+00:00",
     "version": "2",
     "total_journals": 48,
     "total_conferences": 37,
@@ -1417,16 +1417,16 @@
           "summary": ""
         },
         {
-          "title": "Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions",
-          "url": "https://doi.org/10.1007/s11423-026-10749-1",
-          "published": "2026-11-20",
-          "summary": "Abstract Instructors increasingly use chatbots to reduce their workload and to support students with individualized learning opportunities. However, there is still limited knowledge about how students engage with chatbot-based formats for practice and assessment compared to similar human-authored fo"
-        },
-        {
           "title": "Exploring metaverse technology adoption in English college education and learning performance in China: mediating effects of critical thinking and learning anxiety",
           "url": "https://doi.org/10.1007/s11423-026-10761-5",
           "published": "2026-11-20",
           "summary": ""
+        },
+        {
+          "title": "Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions",
+          "url": "https://doi.org/10.1007/s11423-026-10749-1",
+          "published": "2026-11-20",
+          "summary": "Abstract Instructors increasingly use chatbots to reduce their workload and to support students with individualized learning opportunities. However, there is still limited knowledge about how students engage with chatbot-based formats for practice and assessment compared to similar human-authored fo"
         },
         {
           "title": "Mobile computer supported collaborative learning adoption in resource-constrained nations: perspectives of undergraduates in Nigeria",
@@ -2896,10 +2896,22 @@
       "notes": "Indexada en SCOPUS.",
       "recent_entries": [
         {
-          "title": "Agenda actual de la educación superior latinoamericana",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61768",
+          "title": "Ausentismo escolar y vulnerabilidad social",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61975",
           "published": "2026-07-03",
-          "summary": "Este trabajo se enmarca en el análisis de las políticas y agendas de la educación superior, particularmente en Latinoamérica, la región más desigual del planeta, que tiene una fuerte matriz de universidades públicas estatales. Nos proponemos analizar cuál es la agenda de las universidades y las rede"
+          "summary": "El artículo presenta los resultados de una investigación de enfoque cualitativo que exploró la relación entre vulnerabilidad social y ausentismo escolar desde la perspectiva de 55 profesionales que trabajan en escuelas públicas chilenas. Este grupo fue entrevistado individualmente, incluyendo a dire"
+        },
+        {
+          "title": "Significados atribuidos al plagio y prácticas asociadas en estudiantes de pregrado de una universidad chilena",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61942",
+          "published": "2026-07-03",
+          "summary": "Este estudio analizó la relación entre los significados atribuidos al plagio y sus prácticas asociadas en estudiantes de una universidad chilena, junto con sus características sociodemográficas y académicas, así como con las diferentes dimensiones del fenómeno, surgidas de una primera fase de la inv"
+        },
+        {
+          "title": "Desarrollo infantil postpandemia",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62093",
+          "published": "2026-05-05",
+          "summary": "Cuatro años después de la pandemia y dos desde que se retomó la presencialidad en las escuelas, el desarrollo infantil se ha visto afectado por el confinamiento, clases virtuales y otros factores socioeconómicos. El objetivo de la investigación es evaluar el desarrollo de las funciones básicas en ni"
         },
         {
           "title": "Bienestar desde el conocimiento mapuche",
@@ -2918,18 +2930,6 @@
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61925",
           "published": "2026-07-03",
           "summary": "Partiendo de una investigación en una escuela secundaria de un club deportivo, se analizan la pedagogización del deporte y la deportivización de las subjetividades como procesos sociales interdependientes. Metodológicamente se utilizó un enfoque socio-antropológico, empleando herramientas como entre"
-        },
-        {
-          "title": "Experiencias de los participantes en el concurso de ingreso a la educación media superior Comipems",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62016",
-          "published": "2026-05-05",
-          "summary": "En este artículo se analizan las experiencias de estudiantes que, tras su participación en el concurso de ingreso a la educación media superior de la Comisión Metropolitana de Instituciones Públicas de Educación Media Superior (Comipems), eligieron continuar sus estudios a través de distintos mecani"
-        },
-        {
-          "title": "Cuando la experiencia extraescolar resignifica la construcción del conocimiento en el aula",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61746",
-          "published": "2026-05-05",
-          "summary": "Este artículo surge de un proyecto de investigación de corte cualitativo que se propuso analizar cómo el conocimiento extraescolar ingresa y se resignifica en la construcción del conocimiento escolar en la educación secundaria. Para ello, se configuró un estudio de caso a partir del registro discurs"
         }
       ],
       "openalex": {
@@ -3774,40 +3774,40 @@
       "notes": "Open Access (Unpaywall).",
       "recent_entries": [
         {
-          "title": "Escuelas en transformación: estudio cuantitativo sobre Entornos Innovadores de Aprendizaje",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/110134",
+          "title": "El prácticum como espacio de formación ética: hacia una identidad docente crítica en contextos reales",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117999",
           "published": "2025-12-26",
-          "summary": "Las escuelas están inmersas en procesos de transformación constante para adaptarse a las necesidades de la sociedad. La difusión de los Entornos Innovadores de Aprendizaje ha promovido transformaciones en términos de metodologías implementadas, espacios diseñados y tecnologías digitales utilizadas. "
+          "summary": "Este artículo analiza los dilemas éticos vividos por el estudiantado del Grado en Educación Primaria de la Universitat Oberta de Catalunya (UOC) durante el Prácticum, así como las formas de afrontamiento y acompañamiento recibidas, con el objetivo de comprender su impacto en la construcción de una i"
         },
         {
-          "title": "Factores que influyen en la mejora de la competencia narrativa: la competencia digital de partida y el papel mediador de la calibración de desempeño",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/110190",
+          "title": "Aprender desde el Sur Global: narrativas del prácticum en Ghana como experiencia transformadora en la formación inicial del profesorado",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117991",
           "published": "2025-12-26",
-          "summary": "Diseñar y proponer estrategias eficaces es fundamental para la adquisición de competencias. La integración de narraciones gamificadas es una estrategia que puede ser utilizada para promover y potenciar aprendizajes. Si bien, su desarrollo puede estar condicionado por diferentes factores. El objetivo"
+          "summary": "Las prácticas internacionales en contextos del Sur Global, marcados por la escasez de recursos, las elevadas ratios escolares y profundas desigualdades sociales, brindan a los futuros y futuras docentes una experiencia formativa única que trasciende lo académico y favorece aprendizajes transformador"
         },
         {
-          "title": "Actitudes y percepciones de estudiantes y docentes en torno a los museos: revisión sistemática de la literatura científica",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/103898",
+          "title": "Universidad y centro de prácticas: análisis de la satisfacción del estudiantado en los Grados en Educación Infantil y Primaria",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/116884",
           "published": "2025-12-26",
-          "summary": "Actualmente, escuelas y museos comparten un buen número de objetivos y metas educativas. En relación con esto, los grupos de investigación desarrollan una labor fundamental en la mejora tanto de la calidad docente como de la relación entre escuelas, jóvenes y museos. Por ello, tanto la investigación"
+          "summary": "El Prácticum en los Grados en Educación Infantil y Primaria constituye un componente esencial en la formación inicial del profesorado, al permitir que el estudiantado desarrolle competencias académicas y profesionales. Este estudio examina la satisfacción de los futuros docentes desde dos dimensione"
         },
         {
-          "title": "Un modelo explicativo del efecto de las variables psicosociales sobre los factores comunicativos no verbales en profesores universitarios de grados de educación",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/111079",
+          "title": "Percepción del estudiantado de los Grados de Educación sobre las prácticas académicas externas: un estudio cualitativo",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117848",
           "published": "2025-12-26",
-          "summary": "Diversos estudios han puesto de manifiesto la alarmante situación laboral de los docentes universitarios. El ámbito docente junto con la labor investigadora incrementa los niveles de estrés y burnout. Es fundamental estudiar cómo algunos factores psicosociales pueden incidir sobre el lenguaje no ver"
+          "summary": "Las prácticas académicas externas son un periodo fundamental en la formación del futuro profesorado. Los objetivos de esta investigación son: (1) Analizar la percepción del estudiantado sobre su grado de preparación inicial para afrontar el período de prácticas académicas externas y las competencias"
         },
         {
-          "title": "Sensibilización y formación en igualdad de género del alumnado de grado en Magisterio en Castilla-La Mancha (España)",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/115097",
+          "title": "El prácticum y los ODS en la formación docente: competencias, percepciones y desafíos",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117502",
           "published": "2025-12-26",
-          "summary": "La incorporación de la perspectiva de género en la formación docente es esencial para garantizar un sistema educativo equitativo, pero su inclusión en los programas formativos presenta deficiencias que perpetúan desigualdades estructurales y limitan la capacidad del profesorado para actuar como agen"
+          "summary": "La relevancia de los Objetivos de Desarrollo Sostenible (ODS) subraya la necesidad de analizar su integración en la formación inicial del profesorado como herramienta para contribuir a la transformación socioeducativa. Este estudio analiza el impacto del Prácticum en Educación Infantil y Primaria en"
         },
         {
-          "title": "¿Hacia la virtualización del Máster de Formación del Profesorado en España? Percepciones del alumnado y variables implicadas",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/115239",
+          "title": "Elección de los centros educativos para prácticas según el perfil del estudiante de la ULE",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/118450",
           "published": "2025-12-26",
-          "summary": "La virtualización de la educación superior ha cobrado protagonismo en España, impulsada por factores como el desarrollo tecnológico y la creciente demanda de flexibilidad formativa. En este contexto, se analiza el impacto de la virtualización en el Máster de Formación del Profesorado (MESOB) en el p"
+          "summary": "La formación de los futuros maestros, ya sea en Educación Infantil o Primaria, exige la necesidad de una fase de prácticas de carácter presencial en centros reconocidos como centros de formación en prácticas. Los centros educativos donde pueden realizar estas prácticas tienen características propias"
         }
       ],
       "openalex": {
