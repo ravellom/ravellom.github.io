@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T09:36:46.942707+00:00",
+    "generated_at": "2026-11-29T09:54:08.541345+00:00",
     "version": "3",
-    "total_calls": 19
+    "total_calls": 40
   },
   "journals": [
     {
@@ -1854,6 +1854,38 @@
       }
     },
     {
+      "id": "410b2917-639b-4266-88fb-bbaddaaf8b19",
+      "type": "cfp",
+      "title": "IEEE--2027 15th International Conference on Information and Education Technology (ICIET 2027)",
+      "deadline": "2026-12-10",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200170&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "3f8832d5-ace7-48aa-b6fd-6198ea39fa7d",
+      "type": "cfp",
+      "title": "12th International Conference on Educational Technologies 2027",
+      "deadline": "2026-12-14",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203248&copyownerid=118738",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
       "id": "40044c29-8876-47b8-ad31-de6ace85e032",
       "type": "cfp",
       "title": "ITET 2027 — International Conference on Information Technology and Education Technology",
@@ -1874,6 +1906,118 @@
       }
     },
     {
+      "id": "0d1d45dc-5b81-4549-a4b3-a2a2fc0f3894",
+      "type": "cfp",
+      "title": "Springer--2027 8th International Conference on Advances in Education and Information Technology (AEIT 2027)",
+      "deadline": "2026-12-15",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194951&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "e7139836-4e86-4722-a57a-a87cb780a4db",
+      "type": "cfp",
+      "title": "IEEE--2027 the 16th International Conference on Educational and Information Technology (ICEIT 2027)",
+      "deadline": "2026-12-20",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194997&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "31bdb256-fa92-4b89-bc34-680d83d30e1b",
+      "type": "cfp",
+      "title": "2027 International Conference on Artificial Intelligence and Education (ICAIE 2027)",
+      "deadline": "2026-12-25",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203827&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "3e706a6f-b611-4878-8301-4d14a76988bc",
+      "type": "cfp",
+      "title": "2027 13th International Conference on Education and Training Technologies (ICETT 2027)",
+      "deadline": "2026-12-25",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202621&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "f0707ec3-cd9c-4e3a-9cac-941667435be9",
+      "type": "cfp",
+      "title": "IEEE--2027 9th International Conference on Computer Science and Technologies in Education (CSTE 2027)",
+      "deadline": "2026-12-25",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199683&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "086c05e5-40a1-4a17-abbe-907e55c14500",
+      "type": "cfp",
+      "title": "IEEE--2027 The 7th International Conference on Big Data Engineering and Education (BDEE 2027)",
+      "deadline": "2026-12-25",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202767&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "5a46d1a5-930c-45b8-8c71-1a504fd3ca3d",
+      "type": "cfp",
+      "title": "SELAC-27 — International Congress Student Engagement in Learning and in the Academic Community: Challenges of Education in the Age of Artificial Intelligence. (Faro, Portugal, Jun 23, 2027)",
+      "deadline": "2026-12-31",
+      "url": "https://easychair.org/cfp/SELAC-27",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
       "id": "e631d738-f045-4df9-ad80-077c2564103b",
       "type": "cfp",
       "title": "EdMedia 2027 — Call for Proposals",
@@ -1891,6 +2035,38 @@
           "e-learning",
           "instructional design"
         ]
+      }
+    },
+    {
+      "id": "3acf1645-92ba-45c8-8571-98660759d72a",
+      "type": "cfp",
+      "title": "XIX International Conference on Mathematics, Science and Technology Education",
+      "deadline": "2027-01-10",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204585&copyownerid=58262",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=educational+technology",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "4b0a00a3-00cd-4d56-bfed-24d5a030c503",
+      "type": "cfp",
+      "title": "2027 the 12th International Conference on Distance Education and Learning (ICDEL 2027)",
+      "deadline": "2027-01-10",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204554&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
       }
     },
     {
@@ -2072,6 +2248,22 @@
       }
     },
     {
+      "id": "15cf3944-975e-4aa5-a2b1-ae6cc26e8a5c",
+      "type": "cfp",
+      "title": "INCTE'27 — International Conference on Teacher Education (Bragança, Portugal, May 7, 2027)",
+      "deadline": "2027-02-21",
+      "url": "https://easychair.org/cfp/incte27",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
       "id": "2d50dc65-5d17-4ceb-a926-c7d9d474397e",
       "type": "cfp",
       "title": "FFL2027 — Future Facing Learning 2027 (Middlesbrough, UK, Apr 7, 2027)",
@@ -2088,6 +2280,22 @@
           "educational technology",
           "digital learning"
         ]
+      }
+    },
+    {
+      "id": "89563c17-1517-417a-ba36-bffcf4f0ac2d",
+      "type": "cfp",
+      "title": "CSEE&T 2027 — 39th IEEE International Conference on Software Engineering Education and Training (Limassol, Cyprus, Jul 8, 2027)",
+      "deadline": "2027-02-26",
+      "url": "https://easychair.org/cfp/cseet2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
       }
     },
     {
@@ -2108,6 +2316,38 @@
           "educational innovation",
           "digital tools"
         ]
+      }
+    },
+    {
+      "id": "7141078c-58af-4b5b-9ced-56ef48e8e636",
+      "type": "cfp",
+      "title": "5th International Conference on Digital Transformation in Education and Artificial Intelligence Applications",
+      "deadline": "2027-03-19",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203854&copyownerid=183337",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=educational+technology",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "e644f1a3-3880-47ae-b65f-d45b07c920c2",
+      "type": "cfp",
+      "title": "Mostart 2027 — 5th International Conference on Digital Transformation in Education and Artificial Intelligence Applications (Mostar, Bosnia and Herzegovina, Apr 21, 2027)",
+      "deadline": "2027-03-19",
+      "url": "https://easychair.org/cfp/mostart2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
       }
     },
     {
@@ -2148,6 +2388,102 @@
           "innovación docente",
           "e-learning"
         ]
+      }
+    },
+    {
+      "id": "f1d83854-a4be-4c75-b682-573fcb5b616f",
+      "type": "cfp",
+      "title": "WISE2027 — 19th World Conference on Information Security Education (Linköping, Sweden, Jun 14, 2027)",
+      "deadline": null,
+      "url": "https://easychair.org/cfp/wise2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
+      "id": "1adef9e6-c6b6-41ad-9b02-f4b5374b9e87",
+      "type": "cfp",
+      "title": "RiE2027 — Robotics in Education 2027 (Prague, Czechia, May 26, 2027)",
+      "deadline": null,
+      "url": "https://easychair.org/cfp/rie2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
+      "id": "6ecb23ba-7832-46c5-a9cd-aa0c844a3c51",
+      "type": "cfp",
+      "title": "ieTIC2027 — XIII Conferência Ibérica de Inovação na Educação com TIC - Tecnologías para mejorar el aprendizaje en el ecosistema de Ciencia Abierta. Recursos Educativos (Salamanca, Spain, Feb 11, 2027)",
+      "deadline": null,
+      "url": "https://easychair.org/cfp/ietic2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
+      "id": "1cf467c5-b251-46f5-8a53-f2cc6da7ef63",
+      "type": "cfp",
+      "title": "CEP 27 — Computing Education Practice 2027 (Durham, UK, Jan 7, 2027)",
+      "deadline": null,
+      "url": "https://easychair.org/cfp/CEP27",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
+      "id": "21d93e57-c165-4488-8a6e-dc2d5e1ccad6",
+      "type": "cfp",
+      "title": "ESSLLI 2027 — European Summer School in Logic, Language and Information 2027 (Tartu, Estonia, Aug 2, 2027)",
+      "deadline": null,
+      "url": "https://easychair.org/cfp/ESSLLI27",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
+      "id": "a8c9453d-0d8d-41a6-aea6-fb12db3476b1",
+      "type": "cfp",
+      "title": "Helmeto2026 — 8th International Conference on Higher Education Learning Methodologies and Technologies Online (Cagliari, Italy, Sep 28, 2026)",
+      "deadline": null,
+      "url": "https://easychair.org/cfp/HELMeTO26",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
       }
     }
   ]

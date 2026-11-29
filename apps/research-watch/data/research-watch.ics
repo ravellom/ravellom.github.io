@@ -1,0 +1,757 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ResearchWatch//Deadlines//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ResearchWatch - plazos
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:e35b24de-1348-4485-856c-2d06c1a752d2@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: CSEDU 2027 — International Conference on Computer Suppo
+ rted Education
+DESCRIPTION:International Conference on Computer Supported Education\nhttps
+ ://csedu.scitevents.org/
+URL:https://csedu.scitevents.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: CSEDU 2027 — International Conference on Computer S
+ upported Education
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: CSEDU 2027 — International Conference on Computer S
+ upported Education
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3b273721-3e2a-40cf-85a1-36351c9ccb30@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Deadline: EARLI 2027 — envíos
+DESCRIPTION:EARLI Biennial Conference\nhttps://www.earli.org/events/earli20
+ 27
+URL:https://www.earli.org/events/earli2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: EARLI 2027 — envíos
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: EARLI 2027 — envíos
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:66b9082a-2b6d-4443-bb32-2af5da5370e8@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Deadline: INTED 2027 — 21st International Technology\, Education 
+ and Development Conference (resúmenes)
+DESCRIPTION:International Technology\, Education and Development Conference
+ \nhttps://iated.org/inted/online_submission
+URL:https://iated.org/inted/online_submission
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: INTED 2027 — 21st International Technology\, Educat
+ ion and Development Conference (resúmenes)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: INTED 2027 — 21st International Technology\, Educat
+ ion and Development Conference (resúmenes)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:464e0593-afe4-42e0-9d59-4046a5bb311e@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: IEEE EDUCON 2027 — preliminary papers y workshops/panel
+ s
+DESCRIPTION:IEEE Global Engineering Education Conference\nhttps://educon-co
+ nference.org/2027/authors/call-for-papers
+URL:https://educon-conference.org/2027/authors/call-for-papers
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE EDUCON 2027 — preliminary papers y workshops/p
+ anels
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE EDUCON 2027 — preliminary papers y workshops/p
+ anels
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:410b2917-639b-4266-88fb-bbaddaaf8b19@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: IEEE--2027 15th International Conference on Information a
+ nd Education Technology (ICIET 2027)
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=200170&copyownerid=13881
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200170&copyown
+ erid=13881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE--2027 15th International Conference on Informati
+ on and Education Technology (ICIET 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE--2027 15th International Conference on Informati
+ on and Education Technology (ICIET 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f8832d5-ace7-48aa-b6fd-6198ea39fa7d@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: 12th International Conference on Educational Technologies
+  2027
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=203248&copyownerid=118738
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203248&copyown
+ erid=118738
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 12th International Conference on Educational Technolo
+ gies 2027
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 12th International Conference on Educational Technolo
+ gies 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:40044c29-8876-47b8-ad31-de6ace85e032@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: ITET 2027 — International Conference on Information Tec
+ hnology and Education Technology
+DESCRIPTION:International Conference on Information Technology and Educatio
+ n Technology\nhttps://itet.net/
+URL:https://itet.net/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ITET 2027 — International Conference on Information
+  Technology and Education Technology
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ITET 2027 — International Conference on Information
+  Technology and Education Technology
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0d1d45dc-5b81-4549-a4b3-a2a2fc0f3894@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Springer--2027 8th International Conference on Advances i
+ n Education and Information Technology (AEIT 2027)
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=194951&copyownerid=13881
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194951&copyown
+ erid=13881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Springer--2027 8th International Conference on Advanc
+ es in Education and Information Technology (AEIT 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Springer--2027 8th International Conference on Advanc
+ es in Education and Information Technology (AEIT 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7139836-4e86-4722-a57a-a87cb780a4db@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: IEEE--2027 the 16th International Conference on Education
+ al and Information Technology (ICEIT 2027)
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=194997&copyownerid=13881
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194997&copyown
+ erid=13881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE--2027 the 16th International Conference on Educa
+ tional and Information Technology (ICEIT 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE--2027 the 16th International Conference on Educa
+ tional and Information Technology (ICEIT 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31bdb256-fa92-4b89-bc34-680d83d30e1b@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Deadline: 2027 International Conference on Artificial Intelligence 
+ and Education (ICAIE 2027)
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=203827&copyownerid=13881
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203827&copyown
+ erid=13881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 2027 International Conference on Artificial Intellige
+ nce and Education (ICAIE 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 2027 International Conference on Artificial Intellige
+ nce and Education (ICAIE 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3e706a6f-b611-4878-8301-4d14a76988bc@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Deadline: 2027 13th International Conference on Education and Train
+ ing Technologies (ICETT 2027)
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=202621&copyownerid=13881
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202621&copyown
+ erid=13881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 2027 13th International Conference on Education and T
+ raining Technologies (ICETT 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 2027 13th International Conference on Education and T
+ raining Technologies (ICETT 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0707ec3-cd9c-4e3a-9cac-941667435be9@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Deadline: IEEE--2027 9th International Conference on Computer Scien
+ ce and Technologies in Education (CSTE 2027)
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=199683&copyownerid=13881
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199683&copyown
+ erid=13881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE--2027 9th International Conference on Computer S
+ cience and Technologies in Education (CSTE 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE--2027 9th International Conference on Computer S
+ cience and Technologies in Education (CSTE 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:086c05e5-40a1-4a17-abbe-907e55c14500@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Deadline: IEEE--2027 The 7th International Conference on Big Data E
+ ngineering and Education (BDEE 2027)
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=202767&copyownerid=13881
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202767&copyown
+ erid=13881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE--2027 The 7th International Conference on Big Da
+ ta Engineering and Education (BDEE 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: IEEE--2027 The 7th International Conference on Big Da
+ ta Engineering and Education (BDEE 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a46d1a5-930c-45b8-8c71-1a504fd3ca3d@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: SELAC-27 — International Congress Student Engagement in
+  Learning and in the Academic Community: Challenges of Education in the Ag
+ e of Artificial Intelligence. (Faro\, Portugal\, Jun 23\, 2027)
+DESCRIPTION:EasyChair\nhttps://easychair.org/cfp/SELAC-27
+URL:https://easychair.org/cfp/SELAC-27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: SELAC-27 — International Congress Student Engagemen
+ t in Learning and in the Academic Community: Challenges of Education in th
+ e Age of Artificial Intelligence. (Faro\, Portugal\, Jun 23\, 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: SELAC-27 — International Congress Student Engagemen
+ t in Learning and in the Academic Community: Challenges of Education in th
+ e Age of Artificial Intelligence. (Faro\, Portugal\, Jun 23\, 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e631d738-f045-4df9-ad80-077c2564103b@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: EdMedia 2027 — Call for Proposals
+DESCRIPTION:World Conference on Educational Media and Technology\nhttps://a
+ ace.org/conf/edmedia/call/
+URL:https://aace.org/conf/edmedia/call/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: EdMedia 2027 — Call for Proposals
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: EdMedia 2027 — Call for Proposals
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3acf1645-92ba-45c8-8571-98660759d72a@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: XIX International Conference on Mathematics\, Science and
+  Technology Education
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=204585&copyownerid=58262
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204585&copyown
+ erid=58262
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: XIX International Conference on Mathematics\, Science
+  and Technology Education
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: XIX International Conference on Mathematics\, Science
+  and Technology Education
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b0a00a3-00cd-4d56-bfed-24d5a030c503@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: 2027 the 12th International Conference on Distance Educat
+ ion and Learning (ICDEL 2027)
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=204554&copyownerid=13881
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204554&copyown
+ erid=13881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 2027 the 12th International Conference on Distance Ed
+ ucation and Learning (ICDEL 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 2027 the 12th International Conference on Distance Ed
+ ucation and Learning (ICDEL 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03829d08-1766-4bc5-a2fe-2edbce2aeb1a@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: SITE 2027 — Final Call for Proposals
+DESCRIPTION:Society for Information Technology and Teacher Education Intern
+ ational Conference\nhttps://site.aace.org/site-2027-nashville/rates-deadli
+ nes-visas/
+URL:https://site.aace.org/site-2027-nashville/rates-deadlines-visas/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: SITE 2027 — Final Call for Proposals
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: SITE 2027 — Final Call for Proposals
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:699fa14f-fe22-4671-b026-9765cad40340@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: ICALT 2027 — 27th IEEE International Conference on Adva
+ nced Learning Technologies
+DESCRIPTION:IEEE International Conference on Advanced Learning Technologies
+ \nhttps://tc.computer.org/tclt/icalt-2027/
+URL:https://tc.computer.org/tclt/icalt-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ICALT 2027 — 27th IEEE International Conference on 
+ Advanced Learning Technologies
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ICALT 2027 — 27th IEEE International Conference on 
+ Advanced Learning Technologies
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a54a7ef-b541-449a-b2ff-db37c49091a1@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: ITS2027 — 23th International Conference on Intelligent 
+ Tutoring Systems (Roma\, Italy\, Jun 14\, 2027)
+DESCRIPTION:International Conference on Intelligent Tutoring Systems\nhttps
+ ://easychair.org/cfp/ITS-2027
+URL:https://easychair.org/cfp/ITS-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ITS2027 — 23th International Conference on Intellig
+ ent Tutoring Systems (Roma\, Italy\, Jun 14\, 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ITS2027 — 23th International Conference on Intellig
+ ent Tutoring Systems (Roma\, Italy\, Jun 14\, 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdbc8ce4-d796-4592-a4b8-daa5ff78b4dc@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: ITiCSE 2027 — Papers
+DESCRIPTION:Annual Conference on Innovation and Technology in Computer Scie
+ nce Education\nhttps://iticse.acm.org/2027
+URL:https://iticse.acm.org/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ITiCSE 2027 — Papers
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ITiCSE 2027 — Papers
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0ab3bc26-08cf-4572-acc6-8f8f23dd4390@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: Human-Centred AI in Education 2027 — resúmenes
+DESCRIPTION:Human-Centred AI in Education Conference: Partnering with Stude
+ nts for Future Success\nhttps://le.ac.uk/school-of-business/human-centred-
+ ai-in-education/call-for-abstracts
+URL:https://le.ac.uk/school-of-business/human-centred-ai-in-education/call-
+ for-abstracts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Human-Centred AI in Education 2027 — resúmenes
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Human-Centred AI in Education 2027 — resúmenes
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc6fa672-0f1a-4f9e-b237-0b94d0ff2070@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: LACCEI 2027 — full papers y WIP
+DESCRIPTION:LACCEI International Multi-Conference for Engineering\, Educati
+ on and Technology\nhttps://laccei.org/laccei2027/
+URL:https://laccei.org/laccei2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: LACCEI 2027 — full papers y WIP
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: LACCEI 2027 — full papers y WIP
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:399cb7fd-414e-4588-8135-ce44e531a431@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: RiE 2027 — full papers
+DESCRIPTION:International Conference on Robotics in Education\nhttps://rie.
+ science/2027/index.html
+URL:https://rie.science/2027/index.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: RiE 2027 — full papers
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: RiE 2027 — full papers
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a2798bed-58d2-4e51-8257-d8767f86b908@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: ICITL 2027 — International Conference of Innovative Tec
+ hnologies and Learning 2027 (Gijón\, Spain\, Jul 13\, 2027)
+DESCRIPTION:International Conference of Innovative Technologies and Learnin
+ g\nhttps://easychair.org/cfp/icitl2027
+URL:https://easychair.org/cfp/icitl2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ICITL 2027 — International Conference of Innovative
+  Technologies and Learning 2027 (Gijón\, Spain\, Jul 13\, 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ICITL 2027 — International Conference of Innovative
+  Technologies and Learning 2027 (Gijón\, Spain\, Jul 13\, 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0abf3dc-a52e-4d03-b2c1-e8060eb1e9f2@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Deadline: Informatics in Education — Special Issue 2027: Computat
+ ional Thinking and AI in School Informatics and Mathematics
+DESCRIPTION:Informatics in Education\nhttps://infedu.vu.lt/journal/INFEDU
+URL:https://infedu.vu.lt/journal/INFEDU
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Informatics in Education — Special Issue 2027: Comp
+ utational Thinking and AI in School Informatics and Mathematics
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Informatics in Education — Special Issue 2027: Comp
+ utational Thinking and AI in School Informatics and Mathematics
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15cf3944-975e-4aa5-a2b1-ae6cc26e8a5c@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Deadline: INCTE'27 — International Conference on Teacher Educatio
+ n (Bragança\, Portugal\, May 7\, 2027)
+DESCRIPTION:EasyChair\nhttps://easychair.org/cfp/incte27
+URL:https://easychair.org/cfp/incte27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: INCTE'27 — International Conference on Teacher Educ
+ ation (Bragança\, Portugal\, May 7\, 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: INCTE'27 — International Conference on Teacher Educ
+ ation (Bragança\, Portugal\, May 7\, 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2d50dc65-5d17-4ceb-a926-c7d9d474397e@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Deadline: FFL2027 — Future Facing Learning 2027 (Middlesbrough\, 
+ UK\, Apr 7\, 2027)
+DESCRIPTION:Future Facing Learning\nhttps://easychair.org/cfp/FFL2027
+URL:https://easychair.org/cfp/FFL2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: FFL2027 — Future Facing Learning 2027 (Middlesbroug
+ h\, UK\, Apr 7\, 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: FFL2027 — Future Facing Learning 2027 (Middlesbroug
+ h\, UK\, Apr 7\, 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:89563c17-1517-417a-ba36-bffcf4f0ac2d@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: CSEE&T 2027 — 39th IEEE International Conference on Sof
+ tware Engineering Education and Training (Limassol\, Cyprus\, Jul 8\, 2027
+ )
+DESCRIPTION:EasyChair\nhttps://easychair.org/cfp/cseet2027
+URL:https://easychair.org/cfp/cseet2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: CSEE&T 2027 — 39th IEEE International Conference on
+  Software Engineering Education and Training (Limassol\, Cyprus\, Jul 8\, 
+ 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: CSEE&T 2027 — 39th IEEE International Conference on
+  Software Engineering Education and Training (Limassol\, Cyprus\, Jul 8\, 
+ 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efec089f-5510-4582-b205-e343a0767c61@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Deadline: EDULEARN27 — resúmenes
+DESCRIPTION:International Conference on Education and New Learning Technolo
+ gies\nhttps://iated.org/edulearn/dates
+URL:https://iated.org/edulearn/dates
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: EDULEARN27 — resúmenes
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: EDULEARN27 — resúmenes
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7141078c-58af-4b5b-9ced-56ef48e8e636@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: 5th International Conference on Digital Transformation in
+  Education and Artificial Intelligence Applications
+DESCRIPTION:WikiCFP\nhttp://www.wikicfp.com/cfp/servlet/event.showcfp?event
+ id=203854&copyownerid=183337
+URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203854&copyown
+ erid=183337
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 5th International Conference on Digital Transformatio
+ n in Education and Artificial Intelligence Applications
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: 5th International Conference on Digital Transformatio
+ n in Education and Artificial Intelligence Applications
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e644f1a3-3880-47ae-b65f-d45b07c920c2@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: Mostart 2027 — 5th International Conference on Digital 
+ Transformation in Education and Artificial Intelligence Applications (Most
+ ar\, Bosnia and Herzegovina\, Apr 21\, 2027)
+DESCRIPTION:EasyChair\nhttps://easychair.org/cfp/mostart2027
+URL:https://easychair.org/cfp/mostart2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Mostart 2027 — 5th International Conference on Digi
+ tal Transformation in Education and Artificial Intelligence Applications (
+ Mostar\, Bosnia and Herzegovina\, Apr 21\, 2027)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Mostart 2027 — 5th International Conference on Digi
+ tal Transformation in Education and Artificial Intelligence Applications (
+ Mostar\, Bosnia and Herzegovina\, Apr 21\, 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f9baf47-5bf3-4bf3-bc6a-2d58af1f265f@research-watch
+DTSTAMP:20261129T095504Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Deadline: ACIT 2027 — papers
+DESCRIPTION:International Conference on Advanced Computer Information Techn
+ ologies\nhttps://acit.tech/index.php/call-for-papers
+URL:https://acit.tech/index.php/call-for-papers
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ACIT 2027 — papers
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: ACIT 2027 — papers
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
