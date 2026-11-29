@@ -6,11 +6,41 @@
   "description": "Resumen semanal de calls for papers, special issues y monográficos activos agrupados por área temática.",
   "items": [
     {
+      "id": "ai-2026-11-23",
+      "title": "Calls activos — AI (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en AI. Próximo: \"ACIT 2027 — papers\" (2027-04-04).",
+      "content_html": "<h3>AI — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ACIT 2027 — papers — <a href=\"https://acit.tech/index.php/call-for-papers\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 04 Apr 2027 (<span style='color:#27ae60;font-weight:bold'>126d</span>) — <em>International Conference on Advanced Computer Information Technologies</em><br><small>Evento: 13-15/09/2027, Nitra (Eslovaquia), híbrido. Papers 04/04/2027; notificación 23/05/2027; versión final 13/06/2027. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "latin-america-2026-11-23",
+      "title": "Calls activos — Latin America (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en Latin America. Próximo: \"LACCEI 2027 — full papers y WIP\" (2027-01-29).",
+      "content_html": "<h3>Latin America — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> LACCEI 2027 — full papers y WIP — <a href=\"https://laccei.org/laccei2027/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 29 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>61d</span>) — <em>LACCEI International Multi-Conference for Engineering, Education and Technology</em><br><small>Evento: 21-23/07/2027, Boca Raton (EE. UU.), híbrido. Full papers/WIP 29/01/2027; estudiantes 27/02/2027; versión final 03/05/2027. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "id": "stem-2026-11-23",
+      "title": "Calls activos — STEM (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en STEM. Próximo: \"RiE 2027 — full papers\" (2027-01-31).",
+      "content_html": "<h3>STEM — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> RiE 2027 — full papers — <a href=\"https://rie.science/2027/index.html\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 31 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>63d</span>) — <em>International Conference on Robotics in Education</em><br><small>Evento: 26-28/05/2027, Praga. Full papers 31/01/2027; la web dice \"Submission opens soon\". Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "STEM"
+      ]
+    },
+    {
       "id": "adaptive-learning-2026-11-23",
       "title": "Calls activos — adaptive learning (Semana 48 / 2026)",
       "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "1 calls activos en adaptive learning. Próximo: \"ICALT 2027 — 27th IEEE International Conference on Advanced \" (2027-01-15).",
-      "content_html": "<h3>adaptive learning — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ICALT 2027 — 27th IEEE International Conference on Advanced Learning Technologies — <a href=\"https://tc.computer.org/tclt/icalt-2027/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>47d</span>) — <em>IEEE International Conference on Advanced Learning Technologies</em><br><small>Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027. Evento julio 2027; sede Dortmund segun fuente no oficial (verificar). Fuente: tc.computer.org/tclt. Verificado 16/11/2026.</small></li></ul>",
+      "content_html": "<h3>adaptive learning — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ICALT 2027 — 27th IEEE International Conference on Advanced Learning Technologies — <a href=\"https://tc.computer.org/tclt/icalt-2027/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>47d</span>) — <em>IEEE International Conference on Advanced Learning Technologies</em><br><small>Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027; evento 19-22/07/2027, Dortmund (web oficial). El enlace de envío aún figura como TBA. Verificado 29/11/2026.</small></li></ul>",
       "tags": [
         "adaptive learning"
       ]
@@ -20,19 +50,49 @@
       "title": "Calls activos — advanced learning technologies (Semana 48 / 2026)",
       "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "1 calls activos en advanced learning technologies. Próximo: \"ICALT 2027 — 27th IEEE International Conference on Advanced \" (2027-01-15).",
-      "content_html": "<h3>advanced learning technologies — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ICALT 2027 — 27th IEEE International Conference on Advanced Learning Technologies — <a href=\"https://tc.computer.org/tclt/icalt-2027/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>47d</span>) — <em>IEEE International Conference on Advanced Learning Technologies</em><br><small>Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027. Evento julio 2027; sede Dortmund segun fuente no oficial (verificar). Fuente: tc.computer.org/tclt. Verificado 16/11/2026.</small></li></ul>",
+      "content_html": "<h3>advanced learning technologies — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ICALT 2027 — 27th IEEE International Conference on Advanced Learning Technologies — <a href=\"https://tc.computer.org/tclt/icalt-2027/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>47d</span>) — <em>IEEE International Conference on Advanced Learning Technologies</em><br><small>Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027; evento 19-22/07/2027, Dortmund (web oficial). El enlace de envío aún figura como TBA. Verificado 29/11/2026.</small></li></ul>",
       "tags": [
         "advanced learning technologies"
+      ]
+    },
+    {
+      "id": "computer-information-technologies-2026-11-23",
+      "title": "Calls activos — computer information technologies (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en computer information technologies. Próximo: \"ACIT 2027 — papers\" (2027-04-04).",
+      "content_html": "<h3>computer information technologies — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ACIT 2027 — papers — <a href=\"https://acit.tech/index.php/call-for-papers\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 04 Apr 2027 (<span style='color:#27ae60;font-weight:bold'>126d</span>) — <em>International Conference on Advanced Computer Information Technologies</em><br><small>Evento: 13-15/09/2027, Nitra (Eslovaquia), híbrido. Papers 04/04/2027; notificación 23/05/2027; versión final 13/06/2027. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "computer information technologies"
       ]
     },
     {
       "id": "computer-science-education-2026-11-23",
       "title": "Calls activos — computer science education (Semana 48 / 2026)",
       "date_published": "2026-11-23T00:00:00+00:00",
-      "summary": "1 calls activos en computer science education. Próximo: \"Informatics in Education — Special Issue 2027: Computational\" (2027-02-20).",
-      "content_html": "<h3>computer science education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> Informatics in Education — Special Issue 2027: Computational Thinking and AI in School Informatics and Mathematics — <a href=\"https://infedu.vu.lt/journal/INFEDU\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 20 Feb 2027 (<span style='color:#27ae60;font-weight:bold'>83d</span>) — <em>Informatics in Education</em><br><small>Plazo de resúmenes 20/02/2027; respuesta 20/03/2027; manuscrito completo 15/06/2027; publicación 10/12/2027. Editores invitados: Mart Laanpere y Melih Turgut. Acceso abierto diamante, sin APC. Verificado 16/11/2026.</small></li></ul>",
+      "summary": "2 calls activos en computer science education. Próximo: \"ITiCSE 2027 — Papers\" (2027-01-18).",
+      "content_html": "<h3>computer science education — Semana 48 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITiCSE 2027 — Papers — <a href=\"https://iticse.acm.org/2027\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 18 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>50d</span>) — <em>Annual Conference on Innovation and Technology in Computer Science Education</em><br><small>Evento: 12-14/07/2027, Glasgow. Abstract obligatorio 11/01/2027, artículo completo 18/01/2027; posters/panels 15/03/2027; notificación 08/03/2027. Verificado 29/11/2026.</small></li><li><strong>[Special Issue]</strong> Informatics in Education — Special Issue 2027: Computational Thinking and AI in School Informatics and Mathematics — <a href=\"https://infedu.vu.lt/journal/INFEDU\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 20 Feb 2027 (<span style='color:#27ae60;font-weight:bold'>83d</span>) — <em>Informatics in Education</em><br><small>Plazo de resúmenes 20/02/2027; respuesta 20/03/2027; manuscrito completo 15/06/2027; publicación 10/12/2027. Editores invitados: Mart Laanpere y Melih Turgut. Acceso abierto diamante, sin APC. Verificado 16/11/2026.</small></li></ul>",
       "tags": [
         "computer science education"
+      ]
+    },
+    {
+      "id": "computer-supported-education-2026-11-23",
+      "title": "Calls activos — computer supported education (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en computer supported education. Próximo: \"CSEDU 2027 — International Conference on Computer Supported \" (2026-12-01).",
+      "content_html": "<h3>computer supported education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> CSEDU 2027 — International Conference on Computer Supported Education — <a href=\"https://csedu.scitevents.org/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 01 Dec 2026 (<span style='color:#c0392b;font-weight:bold'>2d</span>) — <em>International Conference on Computer Supported Education</em><br><small>Evento: 16-18/04/2027, Roma. Regular papers 1.ª fase AMPLIADO a 01/12/2026; 2.ª fase 21/12/2026; abstracts/workshops/special sessions 16/02/2027. Fuente oficial: csedu.scitevents.org/ImportantDates. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "computer supported education"
+      ]
+    },
+    {
+      "id": "computing-education-2026-11-23",
+      "title": "Calls activos — computing education (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en computing education. Próximo: \"ITiCSE 2027 — Papers\" (2027-01-18).",
+      "content_html": "<h3>computing education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITiCSE 2027 — Papers — <a href=\"https://iticse.acm.org/2027\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 18 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>50d</span>) — <em>Annual Conference on Innovation and Technology in Computer Science Education</em><br><small>Evento: 12-14/07/2027, Glasgow. Abstract obligatorio 11/01/2027, artículo completo 18/01/2027; posters/panels 15/03/2027; notificación 08/03/2027. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "computing education"
       ]
     },
     {
@@ -49,8 +109,8 @@
       "id": "digital-education-2026-11-23",
       "title": "Calls activos — digital education (Semana 48 / 2026)",
       "date_published": "2026-11-23T00:00:00+00:00",
-      "summary": "1 calls activos en digital education.",
-      "content_html": "<h3>digital education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> CALL FOR PAPERS — <a href=\"https://revistes.ub.edu/index.php/der/announcement/view/385\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Digital Education Review</em></li></ul>",
+      "summary": "2 calls activos en digital education. Próximo: \"IEEE EDUCON 2027 — preliminary papers y workshops/panels\" (2026-12-07).",
+      "content_html": "<h3>digital education — Semana 48 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> IEEE EDUCON 2027 — preliminary papers y workshops/panels — <a href=\"https://educon-conference.org/2027/authors/call-for-papers\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 07 Dec 2026 (<span style='color:#c0392b;font-weight:bold'>8d</span>) — <em>IEEE Global Engineering Education Conference</em><br><small>Evento: 5-9/04/2027, Timisoara (Rumanía). Preliminary papers y propuestas de workshops/panels hasta 07/12/2026; resúmenes cerraron 30/10/2026; decisiones 11/01/2027. Verificado 29/11/2026.</small></li><li><strong>[Special Issue]</strong> CALL FOR PAPERS — <a href=\"https://revistes.ub.edu/index.php/der/announcement/view/385\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Digital Education Review</em></li></ul>",
       "tags": [
         "digital education"
       ]
@@ -59,8 +119,8 @@
       "id": "e-learning-2026-11-23",
       "title": "Calls activos — e-learning (Semana 48 / 2026)",
       "date_published": "2026-11-23T00:00:00+00:00",
-      "summary": "2 calls activos en e-learning. Próximo: \"ITET 2027 — International Conference on Information Technolo\" (2026-12-15).",
-      "content_html": "<h3>e-learning — Semana 48 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITET 2027 — International Conference on Information Technology and Education Technology — <a href=\"https://itet.net/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Dec 2026 (<span style='color:#e67e22;font-weight:bold'>16d</span>) — <em>International Conference on Information Technology and Education Technology</em><br><small>Evento: 2027-05-28. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Kyoto (callforscience) vs Okayama (myhuiban). Verificar en web oficial.</small></li><li><strong>[Special Issue]</strong> CALL FOR PAPERS — <a href=\"https://revistes.ub.edu/index.php/der/announcement/view/385\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Digital Education Review</em></li></ul>",
+      "summary": "5 calls activos en e-learning. Próximo: \"INTED 2027 — 21st International Technology, Education and De\" (2026-12-03).",
+      "content_html": "<h3>e-learning — Semana 48 / 2026</h3><p>5 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> INTED 2027 — 21st International Technology, Education and Development Conference (resúmenes) — <a href=\"https://iated.org/inted/online_submission\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 03 Dec 2026 (<span style='color:#c0392b;font-weight:bold'>4d</span>) — <em>International Technology, Education and Development Conference</em><br><small>Evento: 9-11/03/2027, Valencia. Plazo de resúmenes AMPLIADO a 03/12/2026 (23:59 Los Ángeles); notificación 21/12/2026; registro de autores 14/01/2027. Fuente oficial: iated.org/inted. Verificado 29/11/2026.</small></li><li><strong>[CFP]</strong> ITET 2027 — International Conference on Information Technology and Education Technology — <a href=\"https://itet.net/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Dec 2026 (<span style='color:#e67e22;font-weight:bold'>16d</span>) — <em>International Conference on Information Technology and Education Technology</em><br><small>Evento: 28-30/05/2027, Okayama (Japón), co-patrocinio IEEE. Full papers 15/12/2026; notificación 15/01/2027; final 30/01/2027. Web oficial leída 29/11/2026; aviso: el enlace de cabecera apunta a otro dominio (metroaerospace.org) y el contacto es un correo 163.com; verificar antes de enviar.</small></li><li><strong>[CFP]</strong> EdMedia 2027 — Call for Proposals — <a href=\"https://aace.org/conf/edmedia/call/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 08 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>40d</span>) — <em>World Conference on Educational Media and Technology</em><br><small>Evento: 7-11/06/2027, La Haya. Papers, workshops, posters y showcases; la web dice \"January 8\" sin año (se asume 2027). Verificado 29/11/2026.</small></li><li><strong>[CFP]</strong> EDULEARN27 — resúmenes — <a href=\"https://iated.org/edulearn/dates\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 18 Mar 2027 (<span style='color:#27ae60;font-weight:bold'>109d</span>) — <em>International Conference on Education and New Learning Technologies</em><br><small>Evento: 5-7/07/2027, Palma de Mallorca. Abstract 18/03/2027; notificación 15/04/2027; paper final 13/05/2027. Verificado 29/11/2026.</small></li><li><strong>[Special Issue]</strong> CALL FOR PAPERS — <a href=\"https://revistes.ub.edu/index.php/der/announcement/view/385\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Digital Education Review</em></li></ul>",
       "tags": [
         "e-learning"
       ]
@@ -73,6 +133,56 @@
       "content_html": "<h3>educación matemática — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[Special Issue]</strong> AIEM - publicación de número nuevo / New issue — <a href=\"https://aiem.es/announcement/view/146\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Avances de Investigación en Educación Matemática (AIEM)</em></li></ul>",
       "tags": [
         "educación matemática"
+      ]
+    },
+    {
+      "id": "educational-innovation-2026-11-23",
+      "title": "Calls activos — educational innovation (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en educational innovation. Próximo: \"EDULEARN27 — resúmenes\" (2027-03-18).",
+      "content_html": "<h3>educational innovation — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> EDULEARN27 — resúmenes — <a href=\"https://iated.org/edulearn/dates\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 18 Mar 2027 (<span style='color:#27ae60;font-weight:bold'>109d</span>) — <em>International Conference on Education and New Learning Technologies</em><br><small>Evento: 5-7/07/2027, Palma de Mallorca. Abstract 18/03/2027; notificación 15/04/2027; paper final 13/05/2027. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "educational innovation"
+      ]
+    },
+    {
+      "id": "educational-media-2026-11-23",
+      "title": "Calls activos — educational media (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en educational media. Próximo: \"EdMedia 2027 — Call for Proposals\" (2027-01-08).",
+      "content_html": "<h3>educational media — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> EdMedia 2027 — Call for Proposals — <a href=\"https://aace.org/conf/edmedia/call/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 08 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>40d</span>) — <em>World Conference on Educational Media and Technology</em><br><small>Evento: 7-11/06/2027, La Haya. Papers, workshops, posters y showcases; la web dice \"January 8\" sin año (se asume 2027). Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "educational media"
+      ]
+    },
+    {
+      "id": "educational-robotics-2026-11-23",
+      "title": "Calls activos — educational robotics (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en educational robotics. Próximo: \"RiE 2027 — full papers\" (2027-01-31).",
+      "content_html": "<h3>educational robotics — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> RiE 2027 — full papers — <a href=\"https://rie.science/2027/index.html\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 31 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>63d</span>) — <em>International Conference on Robotics in Education</em><br><small>Evento: 26-28/05/2027, Praga. Full papers 31/01/2027; la web dice \"Submission opens soon\". Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "educational robotics"
+      ]
+    },
+    {
+      "id": "educational-technology-2026-11-23",
+      "title": "Calls activos — educational technology (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "2 calls activos en educational technology. Próximo: \"CSEDU 2027 — International Conference on Computer Supported \" (2026-12-01).",
+      "content_html": "<h3>educational technology — Semana 48 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> CSEDU 2027 — International Conference on Computer Supported Education — <a href=\"https://csedu.scitevents.org/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 01 Dec 2026 (<span style='color:#c0392b;font-weight:bold'>2d</span>) — <em>International Conference on Computer Supported Education</em><br><small>Evento: 16-18/04/2027, Roma. Regular papers 1.ª fase AMPLIADO a 01/12/2026; 2.ª fase 21/12/2026; abstracts/workshops/special sessions 16/02/2027. Fuente oficial: csedu.scitevents.org/ImportantDates. Verificado 29/11/2026.</small></li><li><strong>[CFP]</strong> INTED 2027 — 21st International Technology, Education and Development Conference (resúmenes) — <a href=\"https://iated.org/inted/online_submission\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 03 Dec 2026 (<span style='color:#c0392b;font-weight:bold'>4d</span>) — <em>International Technology, Education and Development Conference</em><br><small>Evento: 9-11/03/2027, Valencia. Plazo de resúmenes AMPLIADO a 03/12/2026 (23:59 Los Ángeles); notificación 21/12/2026; registro de autores 14/01/2027. Fuente oficial: iated.org/inted. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "educational technology"
+      ]
+    },
+    {
+      "id": "engineering-education-2026-11-23",
+      "title": "Calls activos — engineering education (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "2 calls activos en engineering education. Próximo: \"IEEE EDUCON 2027 — preliminary papers y workshops/panels\" (2026-12-07).",
+      "content_html": "<h3>engineering education — Semana 48 / 2026</h3><p>2 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> IEEE EDUCON 2027 — preliminary papers y workshops/panels — <a href=\"https://educon-conference.org/2027/authors/call-for-papers\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 07 Dec 2026 (<span style='color:#c0392b;font-weight:bold'>8d</span>) — <em>IEEE Global Engineering Education Conference</em><br><small>Evento: 5-9/04/2027, Timisoara (Rumanía). Preliminary papers y propuestas de workshops/panels hasta 07/12/2026; resúmenes cerraron 30/10/2026; decisiones 11/01/2027. Verificado 29/11/2026.</small></li><li><strong>[CFP]</strong> LACCEI 2027 — full papers y WIP — <a href=\"https://laccei.org/laccei2027/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 29 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>61d</span>) — <em>LACCEI International Multi-Conference for Engineering, Education and Technology</em><br><small>Evento: 21-23/07/2027, Boca Raton (EE. UU.), híbrido. Full papers/WIP 29/01/2027; estudiantes 27/02/2027; versión final 03/05/2027. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "engineering education"
       ]
     },
     {
@@ -90,7 +200,7 @@
       "title": "Calls activos — information technology in education (Semana 48 / 2026)",
       "date_published": "2026-11-23T00:00:00+00:00",
       "summary": "1 calls activos en information technology in education. Próximo: \"ITET 2027 — International Conference on Information Technolo\" (2026-12-15).",
-      "content_html": "<h3>information technology in education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITET 2027 — International Conference on Information Technology and Education Technology — <a href=\"https://itet.net/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Dec 2026 (<span style='color:#e67e22;font-weight:bold'>16d</span>) — <em>International Conference on Information Technology and Education Technology</em><br><small>Evento: 2027-05-28. Pendiente de revisar. Fuente: callforscience.org (16/11/2026). Sede discrepante: Kyoto (callforscience) vs Okayama (myhuiban). Verificar en web oficial.</small></li></ul>",
+      "content_html": "<h3>information technology in education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> ITET 2027 — International Conference on Information Technology and Education Technology — <a href=\"https://itet.net/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 15 Dec 2026 (<span style='color:#e67e22;font-weight:bold'>16d</span>) — <em>International Conference on Information Technology and Education Technology</em><br><small>Evento: 28-30/05/2027, Okayama (Japón), co-patrocinio IEEE. Full papers 15/12/2026; notificación 15/01/2027; final 30/01/2027. Web oficial leída 29/11/2026; aviso: el enlace de cabecera apunta a otro dominio (metroaerospace.org) y el contacto es un correo 163.com; verificar antes de enviar.</small></li></ul>",
       "tags": [
         "information technology in education"
       ]
@@ -106,6 +216,16 @@
       ]
     },
     {
+      "id": "instruction-2026-11-23",
+      "title": "Calls activos — instruction (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en instruction. Próximo: \"EARLI 2027 — envíos\" (2026-12-02).",
+      "content_html": "<h3>instruction — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> EARLI 2027 — envíos — <a href=\"https://www.earli.org/events/earli2027\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 02 Dec 2026 (<span style='color:#c0392b;font-weight:bold'>3d</span>) — <em>EARLI Biennial Conference</em><br><small>Evento: 23-27/08/2027, Belfast; JURE 21-22/08/2027. Envíos hasta 02/12/2026 23:59 CET (ampliado); revisiones 26/12/2026. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "instruction"
+      ]
+    },
+    {
       "id": "investigación-educativa-2026-11-23",
       "title": "Calls activos — investigación educativa (Semana 48 / 2026)",
       "date_published": "2026-11-23T00:00:00+00:00",
@@ -113,6 +233,16 @@
       "content_html": "<h3>investigación educativa — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> RIE. convocatoria abierta y métricas — <a href=\"https://revistas.um.es/rie/announcement/view/3761\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Revista de Investigación Educativa</em></li></ul>",
       "tags": [
         "investigación educativa"
+      ]
+    },
+    {
+      "id": "learning-2026-11-23",
+      "title": "Calls activos — learning (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en learning. Próximo: \"EARLI 2027 — envíos\" (2026-12-02).",
+      "content_html": "<h3>learning — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> EARLI 2027 — envíos — <a href=\"https://www.earli.org/events/earli2027\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 02 Dec 2026 (<span style='color:#c0392b;font-weight:bold'>3d</span>) — <em>EARLI Biennial Conference</em><br><small>Evento: 23-27/08/2027, Belfast; JURE 21-22/08/2027. Envíos hasta 02/12/2026 23:59 CET (ampliado); revisiones 26/12/2026. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "learning"
       ]
     },
     {
@@ -133,6 +263,26 @@
       "content_html": "<h3>metodología — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> RIE. convocatoria abierta y métricas — <a href=\"https://revistas.um.es/rie/announcement/view/3761\" target=\"_blank\">más info</a><br><em>Sin deadline</em> — <em>Revista de Investigación Educativa</em></li></ul>",
       "tags": [
         "metodología"
+      ]
+    },
+    {
+      "id": "teacher-education-2026-11-23",
+      "title": "Calls activos — teacher education (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en teacher education. Próximo: \"SITE 2027 — Final Call for Proposals\" (2027-01-11).",
+      "content_html": "<h3>teacher education — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> SITE 2027 — Final Call for Proposals — <a href=\"https://site.aace.org/site-2027-nashville/rates-deadlines-visas/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 11 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>43d</span>) — <em>Society for Information Technology and Teacher Education International Conference</em><br><small>Evento: 15-19/03/2027, Nashville. Final call 11/01/2027; registro anticipado 19/02/2027; proceedings 01/03/2027. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "teacher education"
+      ]
+    },
+    {
+      "id": "technology-integration-2026-11-23",
+      "title": "Calls activos — technology integration (Semana 48 / 2026)",
+      "date_published": "2026-11-23T00:00:00+00:00",
+      "summary": "1 calls activos en technology integration. Próximo: \"SITE 2027 — Final Call for Proposals\" (2027-01-11).",
+      "content_html": "<h3>technology integration — Semana 48 / 2026</h3><p>1 call(s) activo(s).</p><ul><li><strong>[CFP]</strong> SITE 2027 — Final Call for Proposals — <a href=\"https://site.aace.org/site-2027-nashville/rates-deadlines-visas/\" target=\"_blank\">más info</a><br><strong>Deadline:</strong> 11 Jan 2027 (<span style='color:#27ae60;font-weight:bold'>43d</span>) — <em>Society for Information Technology and Teacher Education International Conference</em><br><small>Evento: 15-19/03/2027, Nashville. Final call 11/01/2027; registro anticipado 19/02/2027; proceedings 01/03/2027. Verificado 29/11/2026.</small></li></ul>",
+      "tags": [
+        "technology integration"
       ]
     },
     {

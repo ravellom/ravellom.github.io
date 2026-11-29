@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T08:52:49.622419+00:00",
+    "generated_at": "2026-11-29T09:05:25.354988+00:00",
     "version": "3",
-    "total_calls": 2
+    "total_calls": 13
   },
   "journals": [
     {
@@ -1721,6 +1721,126 @@
   ],
   "calls": [
     {
+      "id": "e35b24de-1348-4485-856c-2d06c1a752d2",
+      "type": "cfp",
+      "title": "CSEDU 2027 — International Conference on Computer Supported Education",
+      "deadline": "2026-12-01",
+      "url": "https://csedu.scitevents.org/",
+      "status": "active",
+      "source_url": "https://www.callforscience.org/es/conferencias",
+      "notes": "Evento: 16-18/04/2027, Roma. Regular papers 1.ª fase AMPLIADO a 01/12/2026; 2.ª fase 21/12/2026; abstracts/workshops/special sessions 16/02/2027. Fuente oficial: csedu.scitevents.org/ImportantDates. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "f3a3aff8-e46f-49da-ba4d-ef091321ac7e",
+        "name": "International Conference on Computer Supported Education",
+        "areas": [
+          "computer supported education",
+          "educational technology",
+          "AI in education"
+        ]
+      }
+    },
+    {
+      "id": "3b273721-3e2a-40cf-85a1-36351c9ccb30",
+      "type": "cfp",
+      "title": "EARLI 2027 — envíos",
+      "deadline": "2026-12-02",
+      "url": "https://www.earli.org/events/earli2027",
+      "status": "active",
+      "source_url": "https://www.earli.org/events/earli2027",
+      "notes": "Evento: 23-27/08/2027, Belfast; JURE 21-22/08/2027. Envíos hasta 02/12/2026 23:59 CET (ampliado); revisiones 26/12/2026. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "a1ae49e3-c0b5-42e2-99f1-7a73fd8e7b84",
+        "name": "EARLI Biennial Conference",
+        "areas": [
+          "learning",
+          "instruction",
+          "educational research"
+        ]
+      }
+    },
+    {
+      "id": "66b9082a-2b6d-4443-bb32-2af5da5370e8",
+      "type": "cfp",
+      "title": "INTED 2027 — 21st International Technology, Education and Development Conference (resúmenes)",
+      "deadline": "2026-12-03",
+      "url": "https://iated.org/inted/online_submission",
+      "status": "active",
+      "source_url": "https://iated.org/inted/online_submission",
+      "notes": "Evento: 9-11/03/2027, Valencia. Plazo de resúmenes AMPLIADO a 03/12/2026 (23:59 Los Ángeles); notificación 21/12/2026; registro de autores 14/01/2027. Fuente oficial: iated.org/inted. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "08ac4a4a-3a69-427e-ad8f-836407767285",
+        "name": "International Technology, Education and Development Conference",
+        "areas": [
+          "educational technology",
+          "e-learning",
+          "higher education"
+        ]
+      }
+    },
+    {
+      "id": "464e0593-afe4-42e0-9d59-4046a5bb311e",
+      "type": "cfp",
+      "title": "IEEE EDUCON 2027 — preliminary papers y workshops/panels",
+      "deadline": "2026-12-07",
+      "url": "https://educon-conference.org/2027/authors/call-for-papers",
+      "status": "active",
+      "source_url": "https://educon-conference.org/2027/authors/call-for-papers",
+      "notes": "Evento: 5-9/04/2027, Timisoara (Rumanía). Preliminary papers y propuestas de workshops/panels hasta 07/12/2026; resúmenes cerraron 30/10/2026; decisiones 11/01/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "719f25e9-a658-4156-9936-01931c98a11b",
+        "name": "IEEE Global Engineering Education Conference",
+        "areas": [
+          "engineering education",
+          "digital education",
+          "STEAM"
+        ]
+      }
+    },
+    {
+      "id": "e631d738-f045-4df9-ad80-077c2564103b",
+      "type": "cfp",
+      "title": "EdMedia 2027 — Call for Proposals",
+      "deadline": "2027-01-08",
+      "url": "https://aace.org/conf/edmedia/call/",
+      "status": "active",
+      "source_url": "https://aace.org/conf/edmedia/call/",
+      "notes": "Evento: 7-11/06/2027, La Haya. Papers, workshops, posters y showcases; la web dice \"January 8\" sin año (se asume 2027). Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "29eebcf1-98ec-4c24-8f9b-22ef52bd5a65",
+        "name": "World Conference on Educational Media and Technology",
+        "areas": [
+          "educational media",
+          "e-learning",
+          "instructional design"
+        ]
+      }
+    },
+    {
+      "id": "03829d08-1766-4bc5-a2fe-2edbce2aeb1a",
+      "type": "cfp",
+      "title": "SITE 2027 — Final Call for Proposals",
+      "deadline": "2027-01-11",
+      "url": "https://site.aace.org/site-2027-nashville/rates-deadlines-visas/",
+      "status": "active",
+      "source_url": "https://site.aace.org/site-2027-nashville/rates-deadlines-visas/",
+      "notes": "Evento: 15-19/03/2027, Nashville. Final call 11/01/2027; registro anticipado 19/02/2027; proceedings 01/03/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "ed864484-56ce-4e48-acfe-23cbcb0ce445",
+        "name": "Society for Information Technology and Teacher Education International Conference",
+        "areas": [
+          "teacher education",
+          "technology integration",
+          "digital competence"
+        ]
+      }
+    },
+    {
       "id": "699fa14f-fe22-4671-b026-9765cad40340",
       "type": "cfp",
       "title": "ICALT 2027 — 27th IEEE International Conference on Advanced Learning Technologies",
@@ -1728,7 +1848,7 @@
       "url": "https://tc.computer.org/tclt/icalt-2027/",
       "status": "active",
       "source_url": "https://tc.computer.org/tclt/icalt-2027/",
-      "notes": "Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027. Evento julio 2027; sede Dortmund segun fuente no oficial (verificar). Fuente: tc.computer.org/tclt. Verificado 16/11/2026.",
+      "notes": "Deadline 15/01/2027 para todos los tipos (full, short, discussion, DC); notificación 12/04/2027; evento 19-22/07/2027, Dortmund (web oficial). El enlace de envío aún figura como TBA. Verificado 29/11/2026.",
       "source": {
         "type": "conference",
         "id": "0c333fd8-598c-4dd7-bb96-697d0c52ff4f",
@@ -1737,6 +1857,66 @@
           "advanced learning technologies",
           "adaptive learning",
           "immersive environments"
+        ]
+      }
+    },
+    {
+      "id": "fdbc8ce4-d796-4592-a4b8-daa5ff78b4dc",
+      "type": "cfp",
+      "title": "ITiCSE 2027 — Papers",
+      "deadline": "2027-01-18",
+      "url": "https://iticse.acm.org/2027",
+      "status": "active",
+      "source_url": "https://iticse.acm.org/2027",
+      "notes": "Evento: 12-14/07/2027, Glasgow. Abstract obligatorio 11/01/2027, artículo completo 18/01/2027; posters/panels 15/03/2027; notificación 08/03/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "2ce1a324-0c10-4609-9de0-e1d7e765d06b",
+        "name": "Annual Conference on Innovation and Technology in Computer Science Education",
+        "areas": [
+          "computer science education",
+          "computing education",
+          "pedagogy"
+        ]
+      }
+    },
+    {
+      "id": "fc6fa672-0f1a-4f9e-b237-0b94d0ff2070",
+      "type": "cfp",
+      "title": "LACCEI 2027 — full papers y WIP",
+      "deadline": "2027-01-29",
+      "url": "https://laccei.org/laccei2027/",
+      "status": "active",
+      "source_url": "https://laccei.org/laccei2027/",
+      "notes": "Evento: 21-23/07/2027, Boca Raton (EE. UU.), híbrido. Full papers/WIP 29/01/2027; estudiantes 27/02/2027; versión final 03/05/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "f998f15b-aa5a-444a-8506-f4863387657b",
+        "name": "LACCEI International Multi-Conference for Engineering, Education and Technology",
+        "areas": [
+          "engineering education",
+          "Latin America",
+          "technology"
+        ]
+      }
+    },
+    {
+      "id": "399cb7fd-414e-4588-8135-ce44e531a431",
+      "type": "cfp",
+      "title": "RiE 2027 — full papers",
+      "deadline": "2027-01-31",
+      "url": "https://rie.science/2027/index.html",
+      "status": "active",
+      "source_url": "https://rie.science/2027/index.html",
+      "notes": "Evento: 26-28/05/2027, Praga. Full papers 31/01/2027; la web dice \"Submission opens soon\". Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "0a4244c2-c362-4417-922b-5f6d0f556894",
+        "name": "International Conference on Robotics in Education",
+        "areas": [
+          "educational robotics",
+          "STEM",
+          "robot programming"
         ]
       }
     },
@@ -1757,6 +1937,46 @@
           "informatics education",
           "computer science education",
           "computational thinking"
+        ]
+      }
+    },
+    {
+      "id": "efec089f-5510-4582-b205-e343a0767c61",
+      "type": "cfp",
+      "title": "EDULEARN27 — resúmenes",
+      "deadline": "2027-03-18",
+      "url": "https://iated.org/edulearn/dates",
+      "status": "active",
+      "source_url": "https://iated.org/edulearn/dates",
+      "notes": "Evento: 5-7/07/2027, Palma de Mallorca. Abstract 18/03/2027; notificación 15/04/2027; paper final 13/05/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "c55b8ac1-5751-48d2-8457-48e80a7246f7",
+        "name": "International Conference on Education and New Learning Technologies",
+        "areas": [
+          "e-learning",
+          "educational innovation",
+          "digital tools"
+        ]
+      }
+    },
+    {
+      "id": "5f9baf47-5bf3-4bf3-bc6a-2d58af1f265f",
+      "type": "cfp",
+      "title": "ACIT 2027 — papers",
+      "deadline": "2027-04-04",
+      "url": "https://acit.tech/index.php/call-for-papers",
+      "status": "active",
+      "source_url": "https://acit.tech/index.php/call-for-papers",
+      "notes": "Evento: 13-15/09/2027, Nitra (Eslovaquia), híbrido. Papers 04/04/2027; notificación 23/05/2027; versión final 13/06/2027. Verificado 29/11/2026.",
+      "source": {
+        "type": "conference",
+        "id": "8621e5f4-870e-4b08-b387-99954980c8fe",
+        "name": "International Conference on Advanced Computer Information Technologies",
+        "areas": [
+          "computer information technologies",
+          "AI",
+          "education"
         ]
       }
     }

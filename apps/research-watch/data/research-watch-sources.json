@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T08:53:19.012229+00:00",
+    "generated_at": "2026-11-29T09:06:00.518465+00:00",
     "version": "2",
     "total_journals": 48,
     "total_conferences": 33,
@@ -1417,16 +1417,16 @@
           "summary": ""
         },
         {
-          "title": "Exploring metaverse technology adoption in English college education and learning performance in China: mediating effects of critical thinking and learning anxiety",
-          "url": "https://doi.org/10.1007/s11423-026-10761-5",
-          "published": "2026-11-20",
-          "summary": ""
-        },
-        {
           "title": "Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions",
           "url": "https://doi.org/10.1007/s11423-026-10749-1",
           "published": "2026-11-20",
           "summary": "Abstract Instructors increasingly use chatbots to reduce their workload and to support students with individualized learning opportunities. However, there is still limited knowledge about how students engage with chatbot-based formats for practice and assessment compared to similar human-authored fo"
+        },
+        {
+          "title": "Exploring metaverse technology adoption in English college education and learning performance in China: mediating effects of critical thinking and learning anxiety",
+          "url": "https://doi.org/10.1007/s11423-026-10761-5",
+          "published": "2026-11-20",
+          "summary": ""
         },
         {
           "title": "Mobile computer supported collaborative learning adoption in resource-constrained nations: perspectives of undergraduates in Nigeria",
@@ -2896,10 +2896,22 @@
       "notes": "Indexada en SCOPUS.",
       "recent_entries": [
         {
-          "title": "Agenda actual de la educación superior latinoamericana",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61768",
+          "title": "Ausentismo escolar y vulnerabilidad social",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61975",
           "published": "2026-07-03",
-          "summary": "Este trabajo se enmarca en el análisis de las políticas y agendas de la educación superior, particularmente en Latinoamérica, la región más desigual del planeta, que tiene una fuerte matriz de universidades públicas estatales. Nos proponemos analizar cuál es la agenda de las universidades y las rede"
+          "summary": "El artículo presenta los resultados de una investigación de enfoque cualitativo que exploró la relación entre vulnerabilidad social y ausentismo escolar desde la perspectiva de 55 profesionales que trabajan en escuelas públicas chilenas. Este grupo fue entrevistado individualmente, incluyendo a dire"
+        },
+        {
+          "title": "Significados atribuidos al plagio y prácticas asociadas en estudiantes de pregrado de una universidad chilena",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61942",
+          "published": "2026-07-03",
+          "summary": "Este estudio analizó la relación entre los significados atribuidos al plagio y sus prácticas asociadas en estudiantes de una universidad chilena, junto con sus características sociodemográficas y académicas, así como con las diferentes dimensiones del fenómeno, surgidas de una primera fase de la inv"
+        },
+        {
+          "title": "Desarrollo infantil postpandemia",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62093",
+          "published": "2026-05-05",
+          "summary": "Cuatro años después de la pandemia y dos desde que se retomó la presencialidad en las escuelas, el desarrollo infantil se ha visto afectado por el confinamiento, clases virtuales y otros factores socioeconómicos. El objetivo de la investigación es evaluar el desarrollo de las funciones básicas en ni"
         },
         {
           "title": "Bienestar desde el conocimiento mapuche",
@@ -2918,18 +2930,6 @@
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61925",
           "published": "2026-07-03",
           "summary": "Partiendo de una investigación en una escuela secundaria de un club deportivo, se analizan la pedagogización del deporte y la deportivización de las subjetividades como procesos sociales interdependientes. Metodológicamente se utilizó un enfoque socio-antropológico, empleando herramientas como entre"
-        },
-        {
-          "title": "Experiencias de los participantes en el concurso de ingreso a la educación media superior Comipems",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62016",
-          "published": "2026-05-05",
-          "summary": "En este artículo se analizan las experiencias de estudiantes que, tras su participación en el concurso de ingreso a la educación media superior de la Comisión Metropolitana de Instituciones Públicas de Educación Media Superior (Comipems), eligieron continuar sus estudios a través de distintos mecani"
-        },
-        {
-          "title": "Cuando la experiencia extraescolar resignifica la construcción del conocimiento en el aula",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61746",
-          "published": "2026-05-05",
-          "summary": "Este artículo surge de un proyecto de investigación de corte cualitativo que se propuso analizar cómo el conocimiento extraescolar ingresa y se resignifica en la construcción del conocimiento escolar en la educación secundaria. Para ello, se configuró un estudio de caso a partir del registro discurs"
         }
       ],
       "openalex": {
