@@ -36,6 +36,7 @@ function render(data) {
   renderJournals(data.journals || []);
   renderConferences(data.conferences || []);
   renderFundingSources(data.funding_sources || []);
+  renderPreprints();
   renderFilters(data);
   renderBlogspotSnippet();
   initTabs();
@@ -331,6 +332,35 @@ function renderFundingSources(fundingSources) {
     badgeText: (source) => [source.acronym, source.program_type].filter(Boolean),
     metaText: (source) => (source.areas || []).slice(0, 3).join(", "),
   });
+}
+
+const PREPRINT_SERVERS = [
+  { name: "arXiv", url: "https://arxiv.org/", scope: "Ciencias e ingeniería",
+    links: [
+      ["cs.CY (Computers and Society)", "https://arxiv.org/list/cs.CY/recent"],
+      ["cs.AI", "https://arxiv.org/list/cs.AI/recent"],
+      ["cs.HC (Human-Computer Interaction)", "https://arxiv.org/list/cs.HC/recent"],
+      ["cs.RO (Robotics)", "https://arxiv.org/list/cs.RO/recent"],
+    ] },
+  { name: "SSRN", url: "https://www.ssrn.com/", scope: "Ciencias sociales y humanidades" },
+  { name: "OSF Preprints", url: "https://osf.io/preprints/", scope: "Multidisciplinar",
+    links: [["EdArXiv (educación)", "https://osf.io/preprints/edarxiv"]] },
+  { name: "Research Square", url: "https://www.researchsquare.com/", scope: "Multidisciplinar" },
+  { name: "Zenodo", url: "https://zenodo.org/", scope: "Repositorio general (datos, software, preprints)" },
+  { name: "Preprints.org", url: "https://www.preprints.org/", scope: "Multidisciplinar (MDPI)" },
+];
+
+function renderPreprints() {
+  const list = document.getElementById("preprints-list");
+  if (!list) return;
+  list.innerHTML = PREPRINT_SERVERS.map((p) => `
+    <li>
+      <div class="source-name">
+        <a href="${escHtml(p.url)}" target="_blank" rel="noopener" class="src-name-text">${escHtml(p.name)}</a>
+      </div>
+      <div class="source-meta">${escHtml(p.scope)}</div>
+      ${(p.links || []).length ? `<div class="area-tags" style="margin:.35rem 0">${p.links.map(([label, href]) => `<a class="area-tag" href="${escHtml(href)}" target="_blank" rel="noopener">${escHtml(label)}</a>`).join("")}</div>` : ""}
+    </li>`).join("");
 }
 
 function renderSourceList(config) {
