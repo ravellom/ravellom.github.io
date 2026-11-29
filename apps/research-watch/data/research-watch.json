@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T09:29:14.478030+00:00",
+    "generated_at": "2026-11-29T09:36:46.942707+00:00",
     "version": "3",
-    "total_calls": 17
+    "total_calls": 19
   },
   "journals": [
     {
@@ -1854,6 +1854,26 @@
       }
     },
     {
+      "id": "40044c29-8876-47b8-ad31-de6ace85e032",
+      "type": "cfp",
+      "title": "ITET 2027 — International Conference on Information Technology and Education Technology",
+      "deadline": "2026-12-15",
+      "url": "https://itet.net/",
+      "status": "active",
+      "source_url": "https://www.callforscience.org/es/conferencias",
+      "notes": "Evento: 28-30/05/2027, Okayama (Japón), co-patrocinio IEEE. Full papers 15/12/2026; notificación 15/01/2027; final 30/01/2027. Web oficial leída 29/11/2026; aviso: el enlace de cabecera apunta a otro dominio (metroaerospace.org) y el contacto es un correo 163.com; verificar antes de enviar.",
+      "source": {
+        "type": "conference",
+        "id": "e56071be-752b-4382-a4ef-0348803c04a5",
+        "name": "International Conference on Information Technology and Education Technology",
+        "areas": [
+          "information technology in education",
+          "e-learning",
+          "educational innovation"
+        ]
+      }
+    },
+    {
       "id": "e631d738-f045-4df9-ad80-077c2564103b",
       "type": "cfp",
       "title": "EdMedia 2027 — Call for Proposals",
@@ -2107,6 +2127,26 @@
           "computer information technologies",
           "AI",
           "education"
+        ]
+      }
+    },
+    {
+      "id": "51ac1b1a-dec2-4c41-bd98-58723c243988",
+      "type": "cfp",
+      "title": "CALL FOR PAPERS SECCIÓN ESPECIAL: Formación del profesorado potenciada por herramientas digitales: desarrollo profesional docente y competencia digital en educación",
+      "deadline": null,
+      "url": "https://www.edutec.es/revista/index.php/edutec-e/announcement/view/64",
+      "status": "active",
+      "source_url": "https://www.edutec.es/revista/index.php/edutec-e/announcement",
+      "notes": null,
+      "source": {
+        "type": "journal",
+        "id": "58236087-1fef-4260-a345-04ac43b1a94a",
+        "name": "EDUTEC. Revista Electrónica de Tecnología Educativa",
+        "areas": [
+          "tecnología educativa",
+          "innovación docente",
+          "e-learning"
         ]
       }
     }

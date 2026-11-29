@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T09:29:45.270485+00:00",
+    "generated_at": "2026-11-29T09:37:19.557409+00:00",
     "version": "2",
     "total_journals": 48,
     "total_conferences": 37,
@@ -1417,16 +1417,16 @@
           "summary": ""
         },
         {
-          "title": "Exploring metaverse technology adoption in English college education and learning performance in China: mediating effects of critical thinking and learning anxiety",
-          "url": "https://doi.org/10.1007/s11423-026-10761-5",
-          "published": "2026-11-20",
-          "summary": ""
-        },
-        {
           "title": "Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions",
           "url": "https://doi.org/10.1007/s11423-026-10749-1",
           "published": "2026-11-20",
           "summary": "Abstract Instructors increasingly use chatbots to reduce their workload and to support students with individualized learning opportunities. However, there is still limited knowledge about how students engage with chatbot-based formats for practice and assessment compared to similar human-authored fo"
+        },
+        {
+          "title": "Exploring metaverse technology adoption in English college education and learning performance in China: mediating effects of critical thinking and learning anxiety",
+          "url": "https://doi.org/10.1007/s11423-026-10761-5",
+          "published": "2026-11-20",
+          "summary": ""
         },
         {
           "title": "Mobile computer supported collaborative learning adoption in resource-constrained nations: perspectives of undergraduates in Nigeria",
@@ -2896,16 +2896,10 @@
       "notes": "Indexada en SCOPUS.",
       "recent_entries": [
         {
-          "title": "Significados atribuidos al plagio y prácticas asociadas en estudiantes de pregrado de una universidad chilena",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61942",
+          "title": "Agenda actual de la educación superior latinoamericana",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61768",
           "published": "2026-07-03",
-          "summary": "Este estudio analizó la relación entre los significados atribuidos al plagio y sus prácticas asociadas en estudiantes de una universidad chilena, junto con sus características sociodemográficas y académicas, así como con las diferentes dimensiones del fenómeno, surgidas de una primera fase de la inv"
-        },
-        {
-          "title": "Desarrollo infantil postpandemia",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62093",
-          "published": "2026-05-05",
-          "summary": "Cuatro años después de la pandemia y dos desde que se retomó la presencialidad en las escuelas, el desarrollo infantil se ha visto afectado por el confinamiento, clases virtuales y otros factores socioeconómicos. El objetivo de la investigación es evaluar el desarrollo de las funciones básicas en ni"
+          "summary": "Este trabajo se enmarca en el análisis de las políticas y agendas de la educación superior, particularmente en Latinoamérica, la región más desigual del planeta, que tiene una fuerte matriz de universidades públicas estatales. Nos proponemos analizar cuál es la agenda de las universidades y las rede"
         },
         {
           "title": "Bienestar desde el conocimiento mapuche",
@@ -2930,6 +2924,12 @@
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62016",
           "published": "2026-05-05",
           "summary": "En este artículo se analizan las experiencias de estudiantes que, tras su participación en el concurso de ingreso a la educación media superior de la Comisión Metropolitana de Instituciones Públicas de Educación Media Superior (Comipems), eligieron continuar sus estudios a través de distintos mecani"
+        },
+        {
+          "title": "Cuando la experiencia extraescolar resignifica la construcción del conocimiento en el aula",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61746",
+          "published": "2026-05-05",
+          "summary": "Este artículo surge de un proyecto de investigación de corte cualitativo que se propuso analizar cómo el conocimiento extraescolar ingresa y se resignifica en la construcción del conocimiento escolar en la educación secundaria. Para ello, se configuró un estudio de caso a partir del registro discurs"
         }
       ],
       "openalex": {
@@ -4020,6 +4020,12 @@
       "notes": null,
       "recent_entries": [
         {
+          "title": "Professional Learning is Social: Longitudinal Network Change Among Rural Science Teachers Participating in Technology-Mediated Lesson Study",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005597?dgcid=rss_sd_all",
+          "published": null,
+          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Syahrul Amin, Rebecca L. Sansom, Peter Bjorklund Jr"
+        },
+        {
           "title": "Rethinking Belief–Practice Relations in Mandarin Immersion Classrooms: A Case Study of Content–Language Integration",
           "url": "https://www.sciencedirect.com/science/article/pii/S0742051X2600555X?dgcid=rss_sd_all",
           "published": null,
@@ -4048,12 +4054,6 @@
           "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005536?dgcid=rss_sd_all",
           "published": null,
           "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 186 Author(s): Rinat Arviv Elyashiv, Smadar Donitsa-Schmidt, Ruth Zuzovsky"
-        },
-        {
-          "title": "Pre-Service Teachers' Motivations for and Perceptions of Teaching: Finnish Vocational, Primary, and Subject Teacher Education",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005408?dgcid=rss_sd_all",
-          "published": null,
-          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 186 Author(s): Katja Vähäsantanen, Merly Kosenkranius, Piia Kolho, Merja Kauppinen, Marjaana Veermans, Piia Näykki, Michael Goller"
         }
       ],
       "openalex": {
