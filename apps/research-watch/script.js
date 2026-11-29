@@ -543,13 +543,15 @@ function renderSourceLabel(source) {
       ? "Revista"
       : source.type === "conference"
       ? "Congreso"
+      : source.type === "external"
+      ? "Agregador"
       : "Programa";
   return `<span title="${escHtml(source.name)}">${escHtml(source.name)} <span class="text-muted">(${kind})</span></span>`;
 }
 
 function getMainCalls(calls) {
   return (calls || []).filter(
-    (call) => call.source && (call.source.type === "journal" || call.source.type === "conference")
+    (call) => call.source && ["journal", "conference", "external"].includes(call.source.type)
   );
 }
 
