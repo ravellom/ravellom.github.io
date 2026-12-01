@@ -1,5 +1,58 @@
 [
   {
+    "id": "manual:from-sensors-to-optimization-evaluating-a-progressive-ai-robotics-curriculum-for",
+    "slug": "from-sensors-to-optimization-evaluating-a-progressive-ai-robotics-curriculum-for-vocational-education",
+    "normalized_title": "from sensors to optimization evaluating a progressive ai robotics curriculum for vocational education",
+    "author_count": 2,
+    "citations": null,
+    "doi": "10.1007/978-3-032-33868-6_9",
+    "publication_date": "2027-02-02",
+    "subtype": null,
+    "publisher": "Springer Nature Switzerland",
+    "issn": "2367-3389",
+    "isbn": "978-3-032-33868-6",
+    "page_range": "83-94",
+    "oa_status": null,
+    "oa_pdf_url": null,
+    "oa_landing_page_url": "https://link.springer.com/chapter/10.1007/978-3-032-33868-6_9",
+    "abstract": "The effective integration of Artificial Intelligence (AI) into Vocational Education and Training (VET) remains challenging due to student heterogeneity and conceptual abstraction. This paper evaluates an AI-oriented robotics curriculum developed within the AIM@VET project, consisting of twelve vertically structured Teaching Units. The sequence progresses from basic mobile robotics to complex manipulation, visual servoing, and optimization, utilizing physical platforms (Robobo, Dobot Magician) and simulation tools (RoboDK). Adopting a Design-Based Research approach, the study employs a multi-instrument triangulation strategy to assess technical performance, conceptual gains, transversal skills, and teacher feedback across two independent cohorts. Results demonstrate a coherent progression: students maintained stable performance in foundational units and successfully consolidated advanced competences, such as vision-based control and algorithmic optimization, despite increased cognitive demands. Transversal skills, including debugging and teamwork, remained consistently strong. While conceptual assessments confirmed meaningful learning gains, they also identified specific challenges in mathematical abstraction. Overall, the findings provide empirical evidence that a progressively scaffolded curriculum can support advanced AI learning in VET contexts under realistic constraints. This study offers a transferable model and practical insights for educators seeking to integrate AI-driven robotics into vocational programmes.",
+    "abstract_inverted_index": null,
+    "topics": [],
+    "keywords": [
+      "Artificial Intelligence",
+      "Vocational Education",
+      "Educational Robotics",
+      "Curriculum Design",
+      "AI Literacy"
+    ],
+    "concepts": [],
+    "authorships": [],
+    "openalex": null,
+    "crossref": null,
+    "classification": {
+      "level": "",
+      "quartile": "",
+      "scope": "",
+      "indexed_in": []
+    },
+    "source": "manual",
+    "title": "From Sensors to Optimization: Evaluating a Progressive AI-Robotics Curriculum for Vocational Education",
+    "year": 2027,
+    "type": "book-chapter",
+    "authors": [
+      "Raidell Avello-Martínez",
+      "Abraham Prieto-García"
+    ],
+    "venue": "Robotics in Education",
+    "first_page": "83",
+    "last_page": "94",
+    "language": "en",
+    "source_url": "https://link.springer.com/chapter/10.1007/978-3-032-33868-6_9",
+    "is_open_access": false,
+    "curation_note": "Añadido a mano el 2026-12-01 desde Springer (RiE 2026, Lecture Notes in Networks and Systems, vol. 2102; publicado 02-02-2027). OpenAlex aún no lo recoge.",
+    "volume": "2102"
+  },
+  {
     "id": "https://openalex.org/W7155156394",
     "slug": "explainable-ai-in-education-structural-limits-human-oversight-and-the-role-of-pedagogical-design",
     "title": "Explainable AI in Education: Structural Limits, Human Oversight, and the Role of Pedagogical Design",
