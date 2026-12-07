@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T08:03:46.131360+00:00",
+    "generated_at": "2026-12-07T08:17:17.508035+00:00",
     "version": "2",
     "total_journals": 48,
     "total_conferences": 37,
@@ -2896,6 +2896,18 @@
       "notes": "Indexada en SCOPUS.",
       "recent_entries": [
         {
+          "title": "Entre la deportivización de las subjetividades y la pedagogización del deporte",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61925",
+          "published": "2026-07-03",
+          "summary": "Partiendo de una investigación en una escuela secundaria de un club deportivo, se analizan la pedagogización del deporte y la deportivización de las subjetividades como procesos sociales interdependientes. Metodológicamente se utilizó un enfoque socio-antropológico, empleando herramientas como entre"
+        },
+        {
+          "title": "Experiencias de los participantes en el concurso de ingreso a la educación media superior Comipems",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62016",
+          "published": "2026-05-05",
+          "summary": "En este artículo se analizan las experiencias de estudiantes que, tras su participación en el concurso de ingreso a la educación media superior de la Comisión Metropolitana de Instituciones Públicas de Educación Media Superior (Comipems), eligieron continuar sus estudios a través de distintos mecani"
+        },
+        {
           "title": "Cuando la experiencia extraescolar resignifica la construcción del conocimiento en el aula",
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61746",
           "published": "2026-05-05",
@@ -2918,18 +2930,6 @@
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62093",
           "published": "2026-05-05",
           "summary": "Cuatro años después de la pandemia y dos desde que se retomó la presencialidad en las escuelas, el desarrollo infantil se ha visto afectado por el confinamiento, clases virtuales y otros factores socioeconómicos. El objetivo de la investigación es evaluar el desarrollo de las funciones básicas en ni"
-        },
-        {
-          "title": "Bienestar desde el conocimiento mapuche",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62005",
-          "published": "2026-07-03",
-          "summary": "El artículo da cuenta de los resultados de la investigación sobre la concepción de bienestar desde los conocimientos de personas mapuche de La Araucanía, Chile, y cómo ésta incide en los procesos de escolarización de las nuevas generaciones de niños, niñas y jóvenes indígenas desde un sentido de per"
-        },
-        {
-          "title": "Evaluación del pensamiento crítico en el estudiantado universitario español",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61950",
-          "published": "2026-05-05",
-          "summary": "El objetivo de este estudio es valorar el nivel de pensamiento crítico del estudiantado universitario español con el fin de identificar sus principales áreas de mejora y facilitar el diseño de propuestas educativas. Para ello, se diseñó un instrumento tipo Likert con alta fiabilidad (α=0.86) y valid"
         }
       ],
       "openalex": {
@@ -3774,40 +3774,40 @@
       "notes": "Open Access (Unpaywall).",
       "recent_entries": [
         {
-          "title": "El prácticum como espacio de formación ética: hacia una identidad docente crítica en contextos reales",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117999",
+          "title": "Escuelas en transformación: estudio cuantitativo sobre Entornos Innovadores de Aprendizaje",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/110134",
           "published": "2025-12-26",
-          "summary": "Este artículo analiza los dilemas éticos vividos por el estudiantado del Grado en Educación Primaria de la Universitat Oberta de Catalunya (UOC) durante el Prácticum, así como las formas de afrontamiento y acompañamiento recibidas, con el objetivo de comprender su impacto en la construcción de una i"
+          "summary": "Las escuelas están inmersas en procesos de transformación constante para adaptarse a las necesidades de la sociedad. La difusión de los Entornos Innovadores de Aprendizaje ha promovido transformaciones en términos de metodologías implementadas, espacios diseñados y tecnologías digitales utilizadas. "
         },
         {
-          "title": "Aprender desde el Sur Global: narrativas del prácticum en Ghana como experiencia transformadora en la formación inicial del profesorado",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117991",
+          "title": "Factores que influyen en la mejora de la competencia narrativa: la competencia digital de partida y el papel mediador de la calibración de desempeño",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/110190",
           "published": "2025-12-26",
-          "summary": "Las prácticas internacionales en contextos del Sur Global, marcados por la escasez de recursos, las elevadas ratios escolares y profundas desigualdades sociales, brindan a los futuros y futuras docentes una experiencia formativa única que trasciende lo académico y favorece aprendizajes transformador"
+          "summary": "Diseñar y proponer estrategias eficaces es fundamental para la adquisición de competencias. La integración de narraciones gamificadas es una estrategia que puede ser utilizada para promover y potenciar aprendizajes. Si bien, su desarrollo puede estar condicionado por diferentes factores. El objetivo"
         },
         {
-          "title": "Universidad y centro de prácticas: análisis de la satisfacción del estudiantado en los Grados en Educación Infantil y Primaria",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/116884",
+          "title": "Actitudes y percepciones de estudiantes y docentes en torno a los museos: revisión sistemática de la literatura científica",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/103898",
           "published": "2025-12-26",
-          "summary": "El Prácticum en los Grados en Educación Infantil y Primaria constituye un componente esencial en la formación inicial del profesorado, al permitir que el estudiantado desarrolle competencias académicas y profesionales. Este estudio examina la satisfacción de los futuros docentes desde dos dimensione"
+          "summary": "Actualmente, escuelas y museos comparten un buen número de objetivos y metas educativas. En relación con esto, los grupos de investigación desarrollan una labor fundamental en la mejora tanto de la calidad docente como de la relación entre escuelas, jóvenes y museos. Por ello, tanto la investigación"
         },
         {
-          "title": "Percepción del estudiantado de los Grados de Educación sobre las prácticas académicas externas: un estudio cualitativo",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117848",
+          "title": "Un modelo explicativo del efecto de las variables psicosociales sobre los factores comunicativos no verbales en profesores universitarios de grados de educación",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/111079",
           "published": "2025-12-26",
-          "summary": "Las prácticas académicas externas son un periodo fundamental en la formación del futuro profesorado. Los objetivos de esta investigación son: (1) Analizar la percepción del estudiantado sobre su grado de preparación inicial para afrontar el período de prácticas académicas externas y las competencias"
+          "summary": "Diversos estudios han puesto de manifiesto la alarmante situación laboral de los docentes universitarios. El ámbito docente junto con la labor investigadora incrementa los niveles de estrés y burnout. Es fundamental estudiar cómo algunos factores psicosociales pueden incidir sobre el lenguaje no ver"
         },
         {
-          "title": "El prácticum y los ODS en la formación docente: competencias, percepciones y desafíos",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117502",
+          "title": "Sensibilización y formación en igualdad de género del alumnado de grado en Magisterio en Castilla-La Mancha (España)",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/115097",
           "published": "2025-12-26",
-          "summary": "La relevancia de los Objetivos de Desarrollo Sostenible (ODS) subraya la necesidad de analizar su integración en la formación inicial del profesorado como herramienta para contribuir a la transformación socioeducativa. Este estudio analiza el impacto del Prácticum en Educación Infantil y Primaria en"
+          "summary": "La incorporación de la perspectiva de género en la formación docente es esencial para garantizar un sistema educativo equitativo, pero su inclusión en los programas formativos presenta deficiencias que perpetúan desigualdades estructurales y limitan la capacidad del profesorado para actuar como agen"
         },
         {
-          "title": "Elección de los centros educativos para prácticas según el perfil del estudiante de la ULE",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/118450",
+          "title": "¿Hacia la virtualización del Máster de Formación del Profesorado en España? Percepciones del alumnado y variables implicadas",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/115239",
           "published": "2025-12-26",
-          "summary": "La formación de los futuros maestros, ya sea en Educación Infantil o Primaria, exige la necesidad de una fase de prácticas de carácter presencial en centros reconocidos como centros de formación en prácticas. Los centros educativos donde pueden realizar estas prácticas tienen características propias"
+          "summary": "La virtualización de la educación superior ha cobrado protagonismo en España, impulsada por factores como el desarrollo tecnológico y la creciente demanda de flexibilidad formativa. En este contexto, se analiza el impacto de la virtualización en el Máster de Formación del Profesorado (MESOB) en el p"
         }
       ],
       "openalex": {

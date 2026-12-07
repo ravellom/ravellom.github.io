@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T08:01:49.786681+00:00",
+    "generated_at": "2026-12-07T08:15:42.073692+00:00",
     "version": "3",
-    "total_calls": 37
+    "total_calls": 39
   },
   "journals": [
     {
@@ -1862,6 +1862,22 @@
       }
     },
     {
+      "id": "730548a2-42cf-4e97-9799-0c92e870126a",
+      "type": "cfp",
+      "title": "IN2COP2027 — International Conference on Co-Creation Processes in Higher Education (Bragança, Portugal, Jan 26, 2027)",
+      "deadline": "2026-12-18",
+      "url": "https://easychair.org/cfp/IN2COP2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
       "id": "e7139836-4e86-4722-a57a-a87cb780a4db",
       "type": "cfp",
       "title": "IEEE--2027 the 16th International Conference on Educational and Information Technology (ICEIT 2027)",
@@ -2146,6 +2162,22 @@
           "STEM",
           "robot programming"
         ]
+      }
+    },
+    {
+      "id": "ac9bed08-9c7a-4b6f-93d6-b94278341bd1",
+      "type": "cfp",
+      "title": "AIED2027 — 28th International Conference on Artificial Intelligence (Adelaide, Australia, Jul 18, 2027)",
+      "deadline": "2027-02-01",
+      "url": "https://easychair.org/cfp/aied2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
       }
     },
     {
