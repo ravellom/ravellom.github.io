@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T08:00:08.123248+00:00",
+    "generated_at": "2026-12-07T08:01:49.786681+00:00",
     "version": "3",
-    "total_calls": 40
+    "total_calls": 37
   },
   "journals": [
     {
@@ -1773,66 +1773,6 @@
     }
   ],
   "calls": [
-    {
-      "id": "e35b24de-1348-4485-856c-2d06c1a752d2",
-      "type": "cfp",
-      "title": "CSEDU 2027 — International Conference on Computer Supported Education",
-      "deadline": "2026-12-01",
-      "url": "https://csedu.scitevents.org/",
-      "status": "active",
-      "source_url": "https://www.callforscience.org/es/conferencias",
-      "notes": "Evento: 16-18/04/2027, Roma. Regular papers 1.ª fase AMPLIADO a 01/12/2026; 2.ª fase 21/12/2026; abstracts/workshops/special sessions 16/02/2027. Fuente oficial: csedu.scitevents.org/ImportantDates. Verificado 29/11/2026.",
-      "source": {
-        "type": "conference",
-        "id": "f3a3aff8-e46f-49da-ba4d-ef091321ac7e",
-        "name": "International Conference on Computer Supported Education",
-        "areas": [
-          "computer supported education",
-          "educational technology",
-          "AI in education"
-        ]
-      }
-    },
-    {
-      "id": "3b273721-3e2a-40cf-85a1-36351c9ccb30",
-      "type": "cfp",
-      "title": "EARLI 2027 — envíos",
-      "deadline": "2026-12-02",
-      "url": "https://www.earli.org/events/earli2027",
-      "status": "active",
-      "source_url": "https://www.earli.org/events/earli2027",
-      "notes": "Evento: 23-27/08/2027, Belfast; JURE 21-22/08/2027. Envíos hasta 02/12/2026 23:59 CET (ampliado); revisiones 26/12/2026. Verificado 29/11/2026.",
-      "source": {
-        "type": "conference",
-        "id": "a1ae49e3-c0b5-42e2-99f1-7a73fd8e7b84",
-        "name": "EARLI Biennial Conference",
-        "areas": [
-          "learning",
-          "instruction",
-          "educational research"
-        ]
-      }
-    },
-    {
-      "id": "66b9082a-2b6d-4443-bb32-2af5da5370e8",
-      "type": "cfp",
-      "title": "INTED 2027 — 21st International Technology, Education and Development Conference (resúmenes)",
-      "deadline": "2026-12-03",
-      "url": "https://iated.org/inted/online_submission",
-      "status": "active",
-      "source_url": "https://iated.org/inted/online_submission",
-      "notes": "Evento: 9-11/03/2027, Valencia. Plazo de resúmenes AMPLIADO a 03/12/2026 (23:59 Los Ángeles); notificación 21/12/2026; registro de autores 14/01/2027. Fuente oficial: iated.org/inted. Verificado 29/11/2026.",
-      "source": {
-        "type": "conference",
-        "id": "08ac4a4a-3a69-427e-ad8f-836407767285",
-        "name": "International Technology, Education and Development Conference",
-        "areas": [
-          "educational technology",
-          "e-learning",
-          "higher education"
-        ]
-      }
-    },
     {
       "id": "464e0593-afe4-42e0-9d59-4046a5bb311e",
       "type": "cfp",

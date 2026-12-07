@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T08:01:24.139191+00:00",
+    "generated_at": "2026-12-07T08:03:46.131360+00:00",
     "version": "2",
     "total_journals": 48,
     "total_conferences": 37,
@@ -36,50 +36,50 @@
       "notes": "Open Access (Unpaywall).",
       "recent_entries": [
         {
-          "title": "Conocimientos y actitudes que salvan vidas: Tres métodos de enseñanza sobre Soporte Vital Básico con alumnado de Educación Secundaria",
-          "url": "https://reunido.uniovi.es/index.php/AA/article/view/24361",
-          "published": "2026-09-24",
-          "summary": "El objetivo de este estudio fue evaluar y comparar la efectividad de tres métodos de enseñanza de soporte vital básico (SVB) en alumnado de Educación Secundaria, así como analizar su impacto en los conocimientos teóricos y en variables actitudinales relacionadas con la conducta de ayuda. Se realizó "
-        },
-        {
-          "title": "Barreras para la inclusión de la diversidad sexo-genérica en las aulas según el profesorado",
-          "url": "https://reunido.uniovi.es/index.php/AA/article/view/23805",
-          "published": "2026-09-24",
-          "summary": "El objetivo del estudio es analizar las barreras para la inclusión de la diversidad sexo-genérica en las aulas. Siguiendo los principios de la metodología cualitativa, se realizaron entrevistas semiestructuradas a 30 docentes en activo procedentes de cuatro centros educativos de una provincia de la "
-        },
-        {
-          "title": "La Didáctica de las Ciencias Sociales ante los discursos hegemónicos. Análisis en Educación Primaria obligatoria desde el marco DigCompEdugatoria con el marco DigiCompEdu",
-          "url": "https://reunido.uniovi.es/index.php/AA/article/view/23745",
-          "published": "2026-09-24",
-          "summary": "El desarrollo de las competencias digitales discentes en educación primaria con la finalidad de preparar al alumnado para tomar decisiones en la sociedad digital actual, repleta de discursos hegemónicos, debe conllevar el desarrollo y la aplicación del pensamiento crítico. Se presenta una investigac"
+          "title": "Predictores Familiares y Digitales de Ciberacoso en Alumnado de Educación Primaria",
+          "url": "https://doi.org/10.17811/rifie.23403",
+          "published": "2026-09-25",
+          "summary": "Este estudio analiza la perpetración de ciberacoso en alumnado de 10 a 12 años, una problemática aun escasamente abordada en comparación con etapas evolutivas posteriores o con la cibervictimización. El objetivo principal es identificar cómo influyen, de manera conjunta, las características sociodem"
         },
         {
           "title": "Acoso escolar en alumnado con necesidades específicas de apoyo educativo: una revisión sistemática",
-          "url": "https://reunido.uniovi.es/index.php/AA/article/view/23740",
-          "published": "2026-09-24",
+          "url": "https://doi.org/10.17811/rifie.23740",
+          "published": "2026-09-25",
           "summary": "El acoso escolar sigue siendo una problemática relevante en los centros educativos, especialmente para el alumnado con Necesidades Específicas de Apoyo Educativo (NEAE). A pesar de los avances normativos en inclusión, este grupo presenta mayor vulnerabilidad debido a la falta de formación docente es"
         },
         {
-          "title": "Análisis de los Centros Rurales Agrupados (CRA) desde la perspectiva de sus docentes",
-          "url": "https://reunido.uniovi.es/index.php/AA/article/view/23584",
-          "published": "2026-09-24",
-          "summary": "El medio rural configura una realidad educativa con idiosincrasia propia. Este trabajo se centra en el profesorado que trabaja en escuelas rurales, una perspectiva frecuentemente ausente en los debates educativos, para dar visibilidad a sus experiencias. Mediante una metodología cualitativa basada e"
+          "title": "La Didáctica de las Ciencias Sociales ante los discursos hegemónicos. Análisis en Educación Primaria obligatoria desde el marco DigCompEdugatoria con el marco DigiCompEdu",
+          "url": "https://doi.org/10.17811/rifie.23745",
+          "published": "2026-09-25",
+          "summary": "El desarrollo de las competencias digitales discentes en educación primaria con la finalidad de preparar al alumnado para tomar decisiones en la sociedad digital actual, repleta de discursos hegemónicos, debe conllevar el desarrollo y la aplicación del pensamiento crítico. Se presenta una investigac"
         },
         {
-          "title": "Predictores Familiares y Digitales de Ciberacoso en Alumnado de Educación Primaria",
-          "url": "https://reunido.uniovi.es/index.php/AA/article/view/23403",
-          "published": "2026-09-24",
-          "summary": "Este estudio analiza la perpetración de ciberacoso en alumnado de 10 a 12 años, una problemática aun escasamente abordada en comparación con etapas evolutivas posteriores o con la cibervictimización. El objetivo principal es identificar cómo influyen, de manera conjunta, las características sociodem"
+          "title": "Barreras para la inclusión de la diversidad sexo-genérica en las aulas según el profesorado",
+          "url": "https://doi.org/10.17811/rifie.23805",
+          "published": "2026-09-25",
+          "summary": "El objetivo del estudio es analizar las barreras para la inclusión de la diversidad sexo-genérica en las aulas. Siguiendo los principios de la metodología cualitativa, se realizaron entrevistas semiestructuradas a 30 docentes en activo procedentes de cuatro centros educativos de una provincia de la "
+        },
+        {
+          "title": "Conocimientos y actitudes que salvan vidas: Tres métodos de enseñanza sobre Soporte Vital Básico con alumnado de Educación Secundaria",
+          "url": "https://doi.org/10.17811/rifie.24361",
+          "published": "2026-09-25",
+          "summary": "El objetivo de este estudio fue evaluar y comparar la efectividad de tres métodos de enseñanza de soporte vital básico (SVB) en alumnado de Educación Secundaria, así como analizar su impacto en los conocimientos teóricos y en variables actitudinales relacionadas con la conducta de ayuda. Se realizó "
+        },
+        {
+          "title": "Impacto de las rutinas de pensamiento visible sobre la participación activa y el compromiso cognitivo en estudiantes universitarios",
+          "url": "https://doi.org/10.17811/rifie.23361",
+          "published": "2026-09-25",
+          "summary": "Este estudio se desarrolló bajo un enfoque cuantitativo con diseño mixto secuencial explicativo, con el propósito de analizar el impacto de las rutinas de pensamiento visible en la participación activa, el compromiso cognitivo y el desempeño reflexivo de estudiantes universitarios. La muestra estuvo"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S2898580591",
         "openalex_url": "https://openalex.org/S2898580591",
-        "works_count": 1347,
-        "cited_by_count": 16324,
+        "works_count": 1307,
+        "cited_by_count": 16468,
         "h_index": 57,
-        "i10_index": 413,
-        "mean_citations_2yr": 3.22,
+        "i10_index": 414,
+        "mean_citations_2yr": 3.55,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -91,8 +91,8 @@
           "Inclusive Education and Diversity",
           "Teacher Education and Leadership Studies",
           "EFL/ESL Teaching and Learning",
-          "Innovative Teaching and Learning Methods",
           "Education and Digital Technologies",
+          "Innovative Teaching and Learning Methods",
           "Educator Training and Historical Pedagogy"
         ],
         "homepage_url": "https://www.sciencedirect.com/journal/aula-abierta"
@@ -171,11 +171,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S4210207716",
         "openalex_url": "https://openalex.org/S4210207716",
-        "works_count": 245,
-        "cited_by_count": 2793,
-        "h_index": 26,
-        "i10_index": 89,
-        "mean_citations_2yr": 3.77,
+        "works_count": 217,
+        "cited_by_count": 2864,
+        "h_index": 27,
+        "i10_index": 90,
+        "mean_citations_2yr": 4.19,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -228,11 +228,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S4210204244",
         "openalex_url": "https://openalex.org/S4210204244",
-        "works_count": 464,
-        "cited_by_count": 3296,
+        "works_count": 425,
+        "cited_by_count": 3332,
         "h_index": 23,
-        "i10_index": 73,
-        "mean_citations_2yr": 1.51,
+        "i10_index": 75,
+        "mean_citations_2yr": 1.67,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": 1078,
@@ -321,11 +321,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S110346167",
         "openalex_url": "https://openalex.org/S110346167",
-        "works_count": 4829,
-        "cited_by_count": 255445,
-        "h_index": 227,
-        "i10_index": 2579,
-        "mean_citations_2yr": 25.89,
+        "works_count": 4578,
+        "cited_by_count": 258452,
+        "h_index": 228,
+        "i10_index": 2570,
+        "mean_citations_2yr": 27.28,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 4250,
@@ -380,10 +380,10 @@
         "openalex_id": "https://openalex.org/S4306505601",
         "openalex_url": "https://openalex.org/S4306505601",
         "works_count": 254,
-        "cited_by_count": 4080,
+        "cited_by_count": 4133,
         "h_index": 34,
-        "i10_index": 92,
-        "mean_citations_2yr": 2.28,
+        "i10_index": 93,
+        "mean_citations_2yr": 2.3,
         "is_oa": true,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -434,6 +434,12 @@
       "notes": null,
       "recent_entries": [
         {
+          "title": "Augmented reality for education: Ten-month comparison of 20 AR and matched video experiences",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0360131526002563?dgcid=rss_sd_all",
+          "published": null,
+          "summary": "Publication date: April 2027 Source: Computers & Education, Volume 259 Author(s): Andy T. Woods, Maruša Levstek, Polly Dalton"
+        },
+        {
           "title": "Teachers’ TPACK as digital capital and its links to teaching and wellbeing: Cross-country evidence from PISA 2022",
           "url": "https://www.sciencedirect.com/science/article/pii/S0360131526002460?dgcid=rss_sd_all",
           "published": null,
@@ -462,22 +468,16 @@
           "url": "https://www.sciencedirect.com/science/article/pii/S0360131526002411?dgcid=rss_sd_all",
           "published": null,
           "summary": "Publication date: March 2027 Source: Computers & Education, Volume 258 Author(s): Yu Peng, Xuanyu Pan, Han Nan, Yu Qiao, Yan Gao"
-        },
-        {
-          "title": "Synergizing mind and machine: Unlocking the potential of generative AI with metacognitive scaffolding to optimize upper elementary student learning",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0360131526002320?dgcid=rss_sd_all",
-          "published": null,
-          "summary": "Publication date: March 2027 Source: Computers & Education, Volume 258 Author(s): Miao Yue, Morris Siu-Yung Jong, Wenjiao Wang"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S4210172634",
         "openalex_url": "https://openalex.org/S4210172634",
-        "works_count": 7188,
-        "cited_by_count": 736662,
-        "h_index": 393,
-        "i10_index": 4485,
-        "mean_citations_2yr": 22.65,
+        "works_count": 7190,
+        "cited_by_count": 748365,
+        "h_index": 396,
+        "i10_index": 4493,
+        "mean_citations_2yr": 22.93,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 5190,
@@ -536,44 +536,44 @@
           "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Valerie Jones Taylor, Sandra Manfreda, Juan V. Valladares, Jared Cutler"
         },
         {
-          "title": "Knowing about GenAI is not enough: How knowledge type in learning shapes prompt completeness and AI response quality",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003249?dgcid=rss_sd_all",
+          "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003808?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): DongA Jeong, Sang Woo Lee"
+          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Ziyang Li, Jialei Zhang, Yan Wang"
         },
         {
-          "title": "From Augmented Self to Augmented Reality: Perceived self-reference and its consequences for brand responses",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003523?dgcid=rss_sd_all",
+          "title": "Beyond disclosure engagement: Integrating self-distancing into latent profiles of distress disclosure to chatbots",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003833?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Anja Lambrecht, Carsten Baumgarth, Jörg Henseler"
+          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Weixi Zeng, Junyi Chen, Nainan Wen, Li Crystal Jiang"
         },
         {
-          "title": "How metaverse worldview beliefs relate to real-world well-being: The mediating role of meaning in metaverse life",
-          "url": "https://www.sciencedirect.com/science/article/pii/S074756322600364X?dgcid=rss_sd_all",
+          "title": "AI-mediated communication can reduce opinion-based network segregation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003626?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Chun-Yen Tsai, Pei-Jung Lee"
+          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Faria Huq, Elijah L. Claggett, Hirokazu Shirado"
         },
         {
-          "title": "From app open to app close: Function and well-being across TikTok sessions",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003687?dgcid=rss_sd_all",
+          "title": "When online bonds become addictive: A longitudinal study on parasocial relationships and problematic live streaming use",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003791?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Sabrina F. Norwood, Tamás A. Földes, Nick Ballou, David J. Grüning, Malte Elson, Andrew K. Przybylski"
+          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Hengyue Zhang, Haofeng Ling, Hamed Ekhtiari, Christian Montag, Anise M.S. Wu"
         },
         {
-          "title": "Undoing effect in esports: Positive emotions and cardiovascular recovery",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003602?dgcid=rss_sd_all",
+          "title": "Beyond human diversity: AI team member's role in shaping team performance",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003778?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Patrycja Chwiłkowska, Maciej Behnke, Szymon Jęśko-Białek, Maciej Kłoskowski, Wadim Krzyżaniak, Kacper Szymański, Eliza Wessel, Łukasz D. Kaczmarek"
+          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Zihan Xiao, Eleni Georganta, Anna-Sophie Ulfert"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S204030396",
         "openalex_url": "https://openalex.org/S204030396",
-        "works_count": 9162,
-        "cited_by_count": 1100684,
-        "h_index": 429,
-        "i10_index": 7835,
-        "mean_citations_2yr": 16.8,
+        "works_count": 9171,
+        "cited_by_count": 1112985,
+        "h_index": 431,
+        "i10_index": 7843,
+        "mean_citations_2yr": 16.88,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 3780,
@@ -628,11 +628,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S98708256",
         "openalex_url": "https://openalex.org/S98708256",
-        "works_count": 2482,
-        "cited_by_count": 55856,
-        "h_index": 117,
-        "i10_index": 874,
-        "mean_citations_2yr": 13.23,
+        "works_count": 2480,
+        "cited_by_count": 56316,
+        "h_index": 118,
+        "i10_index": 878,
+        "mean_citations_2yr": 13.27,
         "is_oa": true,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -723,10 +723,10 @@
         "openalex_id": "https://openalex.org/S2737239682",
         "openalex_url": "https://openalex.org/S2737239682",
         "works_count": 460,
-        "cited_by_count": 12689,
-        "h_index": 52,
-        "i10_index": 261,
-        "mean_citations_2yr": 9.31,
+        "cited_by_count": 12931,
+        "h_index": 53,
+        "i10_index": 262,
+        "mean_citations_2yr": 9.44,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -820,11 +820,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S2738810609",
         "openalex_url": "https://openalex.org/S2738810609",
-        "works_count": 904,
-        "cited_by_count": 14072,
+        "works_count": 809,
+        "cited_by_count": 14298,
         "h_index": 53,
-        "i10_index": 380,
-        "mean_citations_2yr": 5.94,
+        "i10_index": 381,
+        "mean_citations_2yr": 6.6,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -918,11 +918,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S1018412103",
         "openalex_url": "https://openalex.org/S1018412103",
-        "works_count": 732,
-        "cited_by_count": 24716,
+        "works_count": 707,
+        "cited_by_count": 25000,
         "h_index": 79,
-        "i10_index": 459,
-        "mean_citations_2yr": 8.73,
+        "i10_index": 456,
+        "mean_citations_2yr": 9.32,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -1016,11 +1016,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S4210168775",
         "openalex_url": "https://openalex.org/S4210168775",
-        "works_count": 1234,
-        "cited_by_count": 11495,
+        "works_count": 1223,
+        "cited_by_count": 11638,
         "h_index": 51,
-        "i10_index": 306,
-        "mean_citations_2yr": 4.23,
+        "i10_index": 310,
+        "mean_citations_2yr": 4.49,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -1032,8 +1032,8 @@
           "Teacher Education and Leadership Studies",
           "Inclusive Education and Diversity",
           "Educational Practices and Policies",
-          "Education and Digital Technologies",
           "Education and Teacher Training",
+          "Education and Digital Technologies",
           "Adult and Continuing Education Topics"
         ],
         "homepage_url": "http://educar.uab.cat/"
@@ -1075,10 +1075,10 @@
         "openalex_id": "https://openalex.org/S4210214660",
         "openalex_url": "https://openalex.org/S4210214660",
         "works_count": 1220,
-        "cited_by_count": 16026,
+        "cited_by_count": 16196,
         "h_index": 60,
-        "i10_index": 356,
-        "mean_citations_2yr": 2.66,
+        "i10_index": 357,
+        "mean_citations_2yr": 2.68,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -1129,50 +1129,50 @@
       "notes": "Open Access (Unpaywall).",
       "recent_entries": [
         {
-          "title": "Through the Body and the Artwork: Expressive Channels in Observers’ Evidence of Young Children’s Socioemotional Behaviour During Arts-Based Sequences",
-          "url": "https://doi.org/10.3390/educsci16122033",
-          "published": "2026-11-27",
-          "summary": "Observation records of young children’s socioemotional behaviour rest on written evidence, yet the channels through which observers document that behaviour have rarely been examined. This study analysed 897 evidence entries written by pairs of observers (a pre-service teacher and the classroom tutor"
+          "title": "Parental Digital Guidance and Adolescents’ Reported Information Verification Across Education Systems",
+          "url": "https://doi.org/10.3390/educsci16122082",
+          "published": "2026-12-04",
+          "summary": "Adolescents encounter online claims as both learners and information sharers, making verification an important educational concern. Understanding which family practices are associated with verification can inform the development of targeted support. Guided by parental mediation theory and epistemic "
         },
         {
-          "title": "Pupils’ Out-of-School Literacy Practices in the Greek and Spanish Primary School Language Curricula: A Contrastive Analysis",
-          "url": "https://doi.org/10.3390/educsci16122036",
-          "published": "2026-11-27",
-          "summary": "Out-of-school literacy practices are increasingly recognised as relevant to language education, yet their incorporation into formal education through national Language Curricula remains underexplored. This study examines whether and how the current Primary School Language Curricula in Greece and Spa"
+          "title": "Individual and Family Factors Associated with Physical Literacy in Primary School Children: A Multidomain Analysis",
+          "url": "https://doi.org/10.3390/educsci16122085",
+          "published": "2026-12-04",
+          "summary": "Physical literacy (PL) is increasingly promoted as a holistic educational goal, yet evidence on how individual and family factors relate to its separate domains remains limited. Guided by a socio-ecological perspective, this cross-sectional study examined these associations with Overall PL and the f"
         },
         {
-          "title": "Behavioral Intention and Self-Reported Academic Use of Microsoft Teams at a South African University of Technology: A Cross-Sectional UTAUT-Informed Study",
-          "url": "https://doi.org/10.3390/educsci16122034",
-          "published": "2026-11-27",
-          "summary": "This study examined factors associated with Behavioral Intention (BI) and Self-Reported Academic Use (SU) of Microsoft Teams among students at a South African university of technology, addressing the distinction between willingness to use an educational technology and its reported academic use. A cr"
+          "title": "A Guide to Questionnaire Validation: Applying Kane’s Validity Framework with Rasch Analysis to a Teacher Stress Measure",
+          "url": "https://doi.org/10.3390/educsci16122083",
+          "published": "2026-12-04",
+          "summary": "Instrument validation is often approached as a collection of psychometric analyses, with limited attention to how individual pieces of evidence support the intended interpretation and use of scores. This article presents a practical approach to questionnaire validation by integrating Kane’s argument"
         },
         {
-          "title": "How Physics and Chemistry Is Assessed and Graded in Spanish Secondary Education",
-          "url": "https://doi.org/10.3390/educsci16122035",
-          "published": "2026-11-27",
-          "summary": "Competence-based curricula require assessment to go beyond the reproduction of content, yet little is known about how Physics and Chemistry is actually assessed in secondary classrooms. This study analyses how the subject is assessed and graded in Spanish secondary education, taking the Valencian Co"
+          "title": "Navigating Academic Structures: Resistance and Resilience Among Faculty with Chronic Conditions in Biology and Chemistry",
+          "url": "https://doi.org/10.3390/educsci16122081",
+          "published": "2026-12-04",
+          "summary": "Current research on faculty with disabilities often treats both disability and higher education as monolithic constructs, overlooking the potential for disciplinary differences that shape faculty experiences in research, teaching, and service. In response, we conducted an exploratory qualitative cas"
         },
         {
-          "title": "SELFIEforPre-ServiceTEACHERS: An English-Language Psychometric Validation Study at a Chinese University",
-          "url": "https://doi.org/10.3390/educsci16122032",
-          "published": "2026-11-27",
-          "summary": "Teachers’ digital competence is increasingly important in initial teacher education, but instruments developed for in-service teachers require validation before being applied to pre-service teachers in different educational contexts. This study examined the psychometric properties of SELFIEforPre-Se"
+          "title": "Early Exposure to Robotic Surgery Through Virtual Reality: Medical Students’ Perceptions of Usability, Educational Value and Curricular Integration Support",
+          "url": "https://doi.org/10.3390/educsci16122084",
+          "published": "2026-12-04",
+          "summary": "Virtual reality (VR) may provide an accessible approach to early exposure to robot-assisted surgery, but evidence on its use in regular undergraduate teaching remains limited. This study evaluated students’ perceptions of a standalone VR simulator reproducing selected stages of robot-assisted cholec"
         },
         {
-          "title": "Collective Reflection and Public Inquiry: Organization and Direction in School-Based Lesson Study",
-          "url": "https://doi.org/10.3390/educsci16122026",
-          "published": "2026-11-26",
-          "summary": "Collaborative reflection is central to teacher professional learning, yet discussing a shared lesson does not necessarily make the grounds for teaching decisions available for collective examination. Judgments about students’ learning shape the tasks and support teachers provide, making it important"
+          "title": "Teacher Wellbeing and ‘Divergent Efficacy’: An Instrumental Case Study of Individual and Collective Resources During Organisational Instability",
+          "url": "https://doi.org/10.3390/educsci16122088",
+          "published": "2026-12-04",
+          "summary": "Teacher wellbeing is a policy priority internationally, yet little is known about how individual and collective resources behave when a school’s organisational conditions destabilise. This three-wave repeated cross-sectional mixed methods case study (2022–2024) examined an independent Queensland P–1"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S2738008561",
         "openalex_url": "https://openalex.org/S2738008561",
-        "works_count": 9326,
-        "cited_by_count": 241323,
-        "h_index": 172,
-        "i10_index": 4836,
-        "mean_citations_2yr": 11.26,
+        "works_count": 9380,
+        "cited_by_count": 246882,
+        "h_index": 174,
+        "i10_index": 4893,
+        "mean_citations_2yr": 11.41,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": 2172,
@@ -1223,50 +1223,50 @@
       "notes": null,
       "recent_entries": [
         {
-          "title": "Innovative STEM-AI lesson design using reasoning-based AI and low-cost experimental kits in low-resource high schools: Teachers’ perception study",
-          "url": "https://doi.org/10.1007/s10639-026-14193-9",
-          "published": "2026-11-28",
+          "title": "Effects of socially shared metacognitive intervention on cognitive processes: a multimodal data analysis across prior knowledge levels",
+          "url": "https://doi.org/10.1007/s10639-026-14197-5",
+          "published": "2026-12-07",
           "summary": ""
         },
         {
-          "title": "Researchers’ expectations of higher education teachers’ roles in AI-enhanced education by 2035",
-          "url": "https://doi.org/10.1007/s10639-026-14200-z",
-          "published": "2026-11-28",
-          "summary": "Abstract Background The rapid adoption of artificial intelligence in higher education has outpaced governance, raising uncertainty about how academic teaching roles will change. Objective This study examines researchers’ expectations for how higher education teaching roles may evolve by 2035 amid th"
-        },
-        {
-          "title": "The role of AI-based personalized learning trajectories in shaping sustainable professional skills for future labor markets",
-          "url": "https://doi.org/10.1007/s10639-026-14184-w",
-          "published": "2026-11-28",
+          "title": "Enhancing pre-service teachers’ TPACK, teaching self-efficacy, and teaching presence through an ALACT-based immersive virtual reality approach",
+          "url": "https://doi.org/10.1007/s10639-026-14191-x",
+          "published": "2026-12-04",
           "summary": ""
         },
         {
-          "title": "Emotional intelligence, digital technologies and sustainable value creation readiness within higher education: insights from a SEM–ANN analysis",
-          "url": "https://doi.org/10.1007/s10639-026-14180-0",
-          "published": "2026-11-27",
+          "title": "The impact of subtitle presentation and teacher enthusiasm in online learning environments: A study on learning outcomes and subjective perceptions among primary school students across different grade levels",
+          "url": "https://doi.org/10.1007/s10639-026-14204-9",
+          "published": "2026-12-04",
           "summary": ""
         },
         {
-          "title": "Interactions between POE and NPEM in AR-supported STEM education: evidence from quantitative and behavioral pattern analysis",
-          "url": "https://doi.org/10.1007/s10639-026-14187-7",
-          "published": "2026-11-27",
+          "title": "Questioning patterns of student-generative artificial intelligence chatbot interaction in the teacher-guided virtual inquiry-based learning",
+          "url": "https://doi.org/10.1007/s10639-026-14189-5",
+          "published": "2026-12-03",
           "summary": ""
         },
         {
-          "title": "Beyond technology acceptance: design thinking and teachers’ pedagogical use of generative artificial intelligence",
-          "url": "https://doi.org/10.1007/s10639-026-14190-y",
-          "published": "2026-11-27",
+          "title": "Before they teach - future educators reasoning about GenAI",
+          "url": "https://doi.org/10.1007/s10639-026-14202-x",
+          "published": "2026-12-03",
+          "summary": "Abstract Educators of tomorrow will shape how Generative AI (GenAI) is used in schools and workplaces. Yet, we know little about how future educators reason about GenAI. This study explores how higher education (HE) students who are to become educators, reason about AI-mediated practices. More speci"
+        },
+        {
+          "title": "Excessive internet use in lower primary grades: the role of school in prevention",
+          "url": "https://doi.org/10.1007/s10639-026-14203-w",
+          "published": "2026-12-02",
           "summary": ""
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S166722454",
         "openalex_url": "https://openalex.org/S166722454",
-        "works_count": 5451,
-        "cited_by_count": 275732,
-        "h_index": 212,
-        "i10_index": 3958,
-        "mean_citations_2yr": 16.58,
+        "works_count": 5460,
+        "cited_by_count": 280460,
+        "h_index": 213,
+        "i10_index": 3975,
+        "mean_citations_2yr": 16.73,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 3590,
@@ -1351,11 +1351,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S2736693445",
         "openalex_url": "https://openalex.org/S2736693445",
-        "works_count": 1081,
-        "cited_by_count": 18737,
+        "works_count": 1027,
+        "cited_by_count": 18970,
         "h_index": 60,
         "i10_index": 368,
-        "mean_citations_2yr": 10.74,
+        "mean_citations_2yr": 10.67,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -1405,6 +1405,12 @@
       "notes": null,
       "recent_entries": [
         {
+          "title": "Developing responsible GenAI use through authentic tasks: middle school girls’ role-based prompting in cybersecurity video creation",
+          "url": "https://doi.org/10.1007/s11423-026-10754-4",
+          "published": "2026-12-01",
+          "summary": "Abstract Generative artificial intelligence (GenAI) is rapidly becoming integrated into educational contexts, raising critical questions about ethical use, human agency, and equitable access to AI literacy development. Research has explored GenAI in STEM contexts, yet little empirical work has exami"
+        },
+        {
           "title": "Beyond AI alone: a three-level meta-analysis of AI-supported L2 speaking development",
           "url": "https://doi.org/10.1007/s11423-026-10747-3",
           "published": "2026-11-28",
@@ -1433,22 +1439,16 @@
           "url": "https://doi.org/10.1007/s11423-026-10706-y",
           "published": "2026-11-19",
           "summary": "Abstract Educational inequities between high-income and resource-constrained nations are often reinforced by limited access to information and communication technologies (ICT). This study examined mobile computer supported collaborative learning (mCSCL) as a feasible approach for expanding learning "
-        },
-        {
-          "title": "From information delivery to cognitive co-creation: how generative AI enhances computational thinking education through student-authored visualizations",
-          "url": "https://doi.org/10.1007/s11423-026-10763-3",
-          "published": "2026-11-13",
-          "summary": ""
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S114840262",
         "openalex_url": "https://openalex.org/S114840262",
         "works_count": 2843,
-        "cited_by_count": 211412,
-        "h_index": 204,
-        "i10_index": 1779,
-        "mean_citations_2yr": 13.28,
+        "cited_by_count": 214804,
+        "h_index": 206,
+        "i10_index": 1781,
+        "mean_citations_2yr": 13.41,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 3390,
@@ -1498,6 +1498,12 @@
       "notes": "Open Access. Published by Springer Nature.",
       "recent_entries": [
         {
+          "title": "Changes in career choice competence of adolescents on their way into apprenticeships: latent profiles and developmental trajectories",
+          "url": "https://doi.org/10.1186/s40461-026-00222-x",
+          "published": "2026-12-04",
+          "summary": "Abstract Career choice competence is considered a central prerequisite for successfully managing the transition from school to vocational education and training. While previous latent profile-based research has identified heterogeneous competence profiles and developmental pathways, longitudinal evi"
+        },
+        {
           "title": "Navigating uncertainty: changes in the occupational preferences of swiss apprenticeship seekers in the context of the COVID-19 pandemic",
           "url": "https://doi.org/10.1186/s40461-026-00219-6",
           "published": "2026-11-25",
@@ -1526,22 +1532,16 @@
           "url": "https://doi.org/10.1186/s40461-026-00217-8",
           "published": "2026-10-22",
           "summary": "Abstract Video-based reflection can help learners recognize procedural errors and develop prevention strategies. 360° video-based virtual reality (360°VR) is increasingly used for error analysis, especially in tertiary education, because it can depict authentic professional situations with a high de"
-        },
-        {
-          "title": "Job demands and resources of vocational education teachers: the role of resilience and social support in well-being, job satisfaction, and burnout",
-          "url": "https://doi.org/10.1186/s40461-026-00215-w",
-          "published": "2026-10-15",
-          "summary": "Abstract Background In their daily working lives, teachers are confronted with numerous job demands, including conflicts with individual colleagues or the school management, learners with high heterogeneity or a lack of motivation, and technical issues. Dealing with these job demands can have varied"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S3035624105",
         "openalex_url": "https://openalex.org/S3035624105",
-        "works_count": 291,
-        "cited_by_count": 7443,
-        "h_index": 44,
+        "works_count": 292,
+        "cited_by_count": 7555,
+        "h_index": 45,
         "i10_index": 187,
-        "mean_citations_2yr": 9.14,
+        "mean_citations_2yr": 9.22,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": 0,
@@ -1553,8 +1553,8 @@
           "Vocational and Entrepreneurial Education",
           "Education and Labor Relations",
           "Labor market dynamics and wage inequality",
-          "Psychometric Methodologies and Testing",
           "Career Development and Diversity",
+          "Psychometric Methodologies and Testing",
           "Teacher Education and Leadership Studies"
         ],
         "homepage_url": "https://ervet-journal.springeropen.com"
@@ -1635,10 +1635,10 @@
         "openalex_id": "https://openalex.org/S4210230295",
         "openalex_url": "https://openalex.org/S4210230295",
         "works_count": 1392,
-        "cited_by_count": 36809,
+        "cited_by_count": 37240,
         "h_index": 84,
-        "i10_index": 789,
-        "mean_citations_2yr": 1.95,
+        "i10_index": 794,
+        "mean_citations_2yr": 1.99,
         "is_oa": true,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -1727,11 +1727,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S36385850",
         "openalex_url": "https://openalex.org/S36385850",
-        "works_count": 1795,
-        "cited_by_count": 67918,
-        "h_index": 118,
-        "i10_index": 930,
-        "mean_citations_2yr": 6.03,
+        "works_count": 1796,
+        "cited_by_count": 69425,
+        "h_index": 120,
+        "i10_index": 938,
+        "mean_citations_2yr": 6.22,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -1827,10 +1827,10 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S2737327955",
         "openalex_url": "https://openalex.org/S2737327955",
-        "works_count": 552,
-        "cited_by_count": 6041,
+        "works_count": 546,
+        "cited_by_count": 6109,
         "h_index": 34,
-        "i10_index": 159,
+        "i10_index": 158,
         "mean_citations_2yr": 0.0,
         "is_oa": true,
         "is_in_doaj": false,
@@ -1881,10 +1881,28 @@
       "notes": null,
       "recent_entries": [
         {
+          "title": "Becoming through choosing: anticipatory self-formation in the college choice of a Chinese joint-venture university",
+          "url": "https://doi.org/10.1007/s10734-026-01833-9",
+          "published": "2026-12-07",
+          "summary": ""
+        },
+        {
+          "title": "The mouse, the prisoner, and the lottery winner: emotional governance in the Neoliberal University",
+          "url": "https://doi.org/10.1007/s10734-026-01810-2",
+          "published": "2026-12-01",
+          "summary": ""
+        },
+        {
           "title": "Global networks in higher education: The evolution of international branch campuses",
           "url": "https://doi.org/10.1007/s10734-026-01785-0",
           "published": "2026-11-30",
           "summary": "Abstract International Branch Campuses (IBCs) are one of the most prominent manifestations of globalisation in the Higher Education sector. Their diffusion has grown substantially in recent years, despite concerns about their financial viability and their vulnerability to geopolitical shocks. In a f"
+        },
+        {
+          "title": "A topological comparative approach: studying the influence of new nationalisms across different higher education policy sites",
+          "url": "https://doi.org/10.1007/s10734-026-01814-y",
+          "published": "2026-11-30",
+          "summary": ""
         },
         {
           "title": "Disciplinary patterns of academic freedom infringements - sociologists in an illiberal regime",
@@ -1897,34 +1915,16 @@
           "url": "https://doi.org/10.1007/s10734-026-01822-y",
           "published": "2026-11-27",
           "summary": ""
-        },
-        {
-          "title": "The transition tax: the unequal costs of becoming a university student",
-          "url": "https://doi.org/10.1007/s10734-026-01828-6",
-          "published": "2026-11-26",
-          "summary": "Abstract Although student transition has been conceptualised as an ongoing process of becoming, less is known about the hidden practical work required for students to access and engage with university teaching, resources, systems and support. Drawing on 45 semi-structured student interviews, we intr"
-        },
-        {
-          "title": "The productivity–purpose paradox in academia: hidden costs of the race to publish",
-          "url": "https://doi.org/10.1007/s10734-026-01826-8",
-          "published": "2026-11-24",
-          "summary": ""
-        },
-        {
-          "title": "Behavioural unsustainability in marketised higher education: managerial narrative and the reproduction of adaptive decline in the UK",
-          "url": "https://doi.org/10.1007/s10734-026-01816-w",
-          "published": "2026-11-21",
-          "summary": ""
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S94908168",
         "openalex_url": "https://openalex.org/S94908168",
-        "works_count": 4735,
-        "cited_by_count": 318361,
+        "works_count": 4738,
+        "cited_by_count": 321352,
         "h_index": 247,
-        "i10_index": 3208,
-        "mean_citations_2yr": 7.72,
+        "i10_index": 3221,
+        "mean_citations_2yr": 7.78,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 2290,
@@ -1977,11 +1977,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S17848820",
         "openalex_url": "https://openalex.org/S17848820",
-        "works_count": 923,
-        "cited_by_count": 8430,
+        "works_count": 925,
+        "cited_by_count": 8513,
         "h_index": 41,
         "i10_index": 248,
-        "mean_citations_2yr": 1.96,
+        "mean_citations_2yr": 1.97,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 2645,
@@ -2071,11 +2071,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S2764653341",
         "openalex_url": "https://openalex.org/S2764653341",
-        "works_count": 545,
-        "cited_by_count": 12991,
-        "h_index": 57,
-        "i10_index": 295,
-        "mean_citations_2yr": 5.49,
+        "works_count": 546,
+        "cited_by_count": 13226,
+        "h_index": 58,
+        "i10_index": 298,
+        "mean_citations_2yr": 5.56,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -2124,50 +2124,50 @@
       "notes": null,
       "recent_entries": [
         {
-          "title": "A comparative analysis of the developmental paths of physical and health education integration in higher education in China and abroad",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2451784?af=R",
-          "published": "2025-01-13",
-          "summary": "Volume 63, Issue 6, December 2026, Page 2012-2023 ."
+          "title": "How project-based learning cultivates innovation performance: A configurational analysis of university competitions through the amo framework",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2581300?af=R",
+          "published": "2025-10-27",
+          "summary": "Volume 63, Issue 7, December 2026, Page 2125-2141 ."
         },
         {
-          "title": "Leading change at the programme level: A phenomenographic study",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2561035?af=R",
-          "published": "2025-09-15",
-          "summary": "Volume 63, Issue 6, December 2026, Page 2070-2082 ."
+          "title": "Curriculum co-creation as inclusive professional learning among Malaysian higher educators: A constructivist grounded theory study",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2581304?af=R",
+          "published": "2025-10-27",
+          "summary": "Volume 63, Issue 7, December 2026, Page 2425-2439 ."
         },
         {
-          "title": "The untapped promise of educational data on social media: A machine learning approach to unveiling online learners",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2561038?af=R",
-          "published": "2025-09-15",
-          "summary": "Volume 63, Issue 6, December 2026, Page 1698-1713 ."
+          "title": "‘Expressing inner dialogues of teaching experience: Writing as a path to emancipation and growth’",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2585904?af=R",
+          "published": "2025-11-07",
+          "summary": "Volume 63, Issue 7, December 2026, Page 2440-2454 ."
         },
         {
-          "title": "Medical students’ conceptions of, and approaches to, inquiry-based writing: A phenomenographic perspective",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2574063?af=R",
-          "published": "2025-10-11",
-          "summary": "Volume 63, Issue 6, December 2026, Page 1902-1917 ."
+          "title": "Evaluating the effectiveness of digital midterm assessments in enhancing student learning",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2596972?af=R",
+          "published": "2025-12-01",
+          "summary": "Volume 63, Issue 7, December 2026, Page 2221-2236 ."
         },
         {
-          "title": "Utilising augmented intelligence to design an effective mentorship program",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2586756?af=R",
-          "published": "2025-11-10",
-          "summary": "Volume 63, Issue 6, December 2026, Page 1749-1762 ."
+          "title": "Designing digital escape rooms for formative assessment: A practical case study in human resource management education",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2602651?af=R",
+          "published": "2025-12-11",
+          "summary": "Volume 63, Issue 7, December 2026, Page 2237-2249 ."
         },
         {
-          "title": "The extent and contributing factors of data fabrication among educators in southern Nigeria institutions: Implications for ethical conduct and institutional reforms",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2595240?af=R",
-          "published": "2025-12-02",
-          "summary": "Volume 63, Issue 6, December 2026, Page 1665-1681 ."
+          "title": "A subversive leadership framework for values-led educational development",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14703297.2025.2602693?af=R",
+          "published": "2025-12-10",
+          "summary": "Volume 63, Issue 7, December 2026, Page 2483-2497 ."
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S146713389",
         "openalex_url": "https://openalex.org/S146713389",
-        "works_count": 1859,
-        "cited_by_count": 68469,
-        "h_index": 113,
-        "i10_index": 1007,
-        "mean_citations_2yr": 13.67,
+        "works_count": 1861,
+        "cited_by_count": 69841,
+        "h_index": 115,
+        "i10_index": 1010,
+        "mean_citations_2yr": 13.94,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -2257,10 +2257,10 @@
         "openalex_id": "https://openalex.org/S2736341217",
         "openalex_url": "https://openalex.org/S2736341217",
         "works_count": 259,
-        "cited_by_count": 5772,
+        "cited_by_count": 5832,
         "h_index": 39,
-        "i10_index": 162,
-        "mean_citations_2yr": 6.53,
+        "i10_index": 161,
+        "mean_citations_2yr": 6.59,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -2311,6 +2311,18 @@
       "notes": "Open Access (Unpaywall). Formerly RUSC.",
       "recent_entries": [
         {
+          "title": "Correction: What students ask matters: LLM interaction depth, task quality, and immediate recall in higher education",
+          "url": "https://doi.org/10.1186/s41239-026-00638-1",
+          "published": "2026-12-02",
+          "summary": ""
+        },
+        {
+          "title": "(Vibe) coding a simulated legal client using generative AI",
+          "url": "https://doi.org/10.1186/s41239-026-00635-4",
+          "published": "2026-11-30",
+          "summary": "Abstract This article presents an exploratory design-based action-research case study of a generative AI-powered simulated client in a university constitutional law course. A legal academic without prior programming experience used AI coding tools to develop a web interface through which students co"
+        },
+        {
           "title": "Evolving role of educators in higher education: an interview study on three perspectives",
           "url": "https://doi.org/10.1186/s41239-026-00642-5",
           "published": "2026-11-26",
@@ -2333,28 +2345,16 @@
           "url": "https://doi.org/10.1186/s41239-026-00641-6",
           "published": "2026-11-23",
           "summary": "Abstract Digitalization has become a central topic in higher education, yet its empirical investigation remains fragmented. This study aims to map research patterns and potential gaps reflected in conference abstracts in the German higher education context using the C♭-model as a theoretical framewo"
-        },
-        {
-          "title": "Beyond the tool: a systematic realist synthesis of cognitive agency in human-GenAI interaction in higher education",
-          "url": "https://doi.org/10.1186/s41239-026-00644-3",
-          "published": "2026-11-18",
-          "summary": "Abstract Cognitive agency concerns learners’ effortful, self-directed control over reasoning with generative AI (GenAI). Building on an existing implementation-level classification of generative AI use, this review examines how cognitive work is allocated between learners and AI tools. Following PRI"
-        },
-        {
-          "title": "Curriculum-aligned analysis of assessment feedback: a retrieval-augmented large language model approach for revealing fine-grained student error patterns in higher education",
-          "url": "https://doi.org/10.1186/s41239-026-00640-7",
-          "published": "2026-11-16",
-          "summary": "Abstract Assessment feedback in higher education provides fine-grained evidence about students’ specific errors but remains underutilized as a data source for teaching improvement. This study proposes a method based on a large language model (LLM) that transforms unstructured feedback into curriculu"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S4210201537",
         "openalex_url": "https://openalex.org/S4210201537",
-        "works_count": 713,
-        "cited_by_count": 123033,
+        "works_count": 715,
+        "cited_by_count": 125462,
         "h_index": 150,
-        "i10_index": 576,
-        "mean_citations_2yr": 98.88,
+        "i10_index": 579,
+        "mean_citations_2yr": 99.42,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": 0,
@@ -2408,10 +2408,10 @@
         "openalex_id": "https://openalex.org/S2764421862",
         "openalex_url": "https://openalex.org/S2764421862",
         "works_count": 2745,
-        "cited_by_count": 36770,
+        "cited_by_count": 37383,
         "h_index": 77,
-        "i10_index": 945,
-        "mean_citations_2yr": 6.27,
+        "i10_index": 949,
+        "mean_citations_2yr": 6.32,
         "is_oa": true,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -2461,50 +2461,50 @@
       "notes": null,
       "recent_entries": [
         {
-          "title": "Examining the Effects of Motivating Language and Personalization in AI Voice‐Over Educational Videos: From a Social‐Psychological Perspective",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70375?af=R",
-          "published": "2026-11-10",
-          "summary": "Journal of Computer Assisted Learning, Volume 42, Issue 6, December 2026."
+          "title": "Revisiting Two‐Decade Innovation of Personalised Mobile‐Assisted Language Learning in the Era of Artificial Intelligence: A Comparative Survey",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70397?af=R",
+          "published": "2026-12-05",
+          "summary": "Journal of Computer Assisted Learning, Volume 43, Issue 1, February 2027."
         },
         {
-          "title": "Social Participatory Role Enactment in Asynchronous Discussion and Mobile Instant Messaging",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70376?af=R",
-          "published": "2026-11-09",
-          "summary": "Journal of Computer Assisted Learning, Volume 42, Issue 6, December 2026."
+          "title": "Empowering STEAM Education Through Artificial Intelligence: A Systematic Literature Review on Research Characteristics, Reported Learning Outcomes, and Limitations",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70387?af=R",
+          "published": "2026-12-02",
+          "summary": "Journal of Computer Assisted Learning, Volume 43, Issue 1, February 2027."
         },
         {
-          "title": "Research Trends of Artificial Intelligence‐Facilitated Computational Thinking in K‐12 STEM: A Systematic Review Through the Lens of Activity Theory",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70365?af=R",
-          "published": "2026-11-08",
-          "summary": "Journal of Computer Assisted Learning, Volume 42, Issue 6, December 2026."
+          "title": "Encouraging or Constraining? An Examination of Undergraduates' High‐Quality Questioning While Using GAI‐Based Scaffolds in Knowledge Building",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70386?af=R",
+          "published": "2026-12-02",
+          "summary": "Journal of Computer Assisted Learning, Volume 43, Issue 1, February 2027."
         },
         {
-          "title": "Enhancing Learning Performance in Primary School Students Through Real‐Time Versus Delayed Rewards During Pair Inquiry‐Based Visual Programming",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70372?af=R",
-          "published": "2026-11-08",
-          "summary": "Journal of Computer Assisted Learning, Volume 42, Issue 6, December 2026."
+          "title": "Perceived Expertise in Educational Videos: Implications for Learning and Self‐Regulation",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70389?af=R",
+          "published": "2026-12-02",
+          "summary": "Journal of Computer Assisted Learning, Volume 43, Issue 1, February 2027."
         },
         {
-          "title": "Student Responses to Cognitive Conflicts in GenAI‐Assisted Learning: A Covariate‐Dependent Markov Chain Analysis on Human‐AI Interactions",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70366?af=R",
-          "published": "2026-11-06",
-          "summary": "Journal of Computer Assisted Learning, Volume 42, Issue 6, December 2026."
+          "title": "Effects of Teacher–Student–Intelligent Agent Collaboration in MOOCs on Learners' Engagement, Satisfaction and Learning Investment",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70385?af=R",
+          "published": "2026-12-02",
+          "summary": "Journal of Computer Assisted Learning, Volume 43, Issue 1, February 2027."
         },
         {
-          "title": "Impacts of AI‐Generated Learning Videos on Learning Outcomes: The Mediating Roles of Perceived Desirability and Perceived Feasibility",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70374?af=R",
-          "published": "2026-11-06",
-          "summary": "Journal of Computer Assisted Learning, Volume 42, Issue 6, December 2026."
+          "title": "Scaffolding or Offloading? A Meta‐Analysis of AI‐Supported Learning and Students' Cognitive Load, Achievement, and Affective Outcomes",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70388?af=R",
+          "published": "2026-12-02",
+          "summary": "Journal of Computer Assisted Learning, Volume 43, Issue 1, February 2027."
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S5743915",
         "openalex_url": "https://openalex.org/S5743915",
-        "works_count": 2870,
-        "cited_by_count": 158717,
-        "h_index": 186,
-        "i10_index": 1770,
-        "mean_citations_2yr": 11.91,
+        "works_count": 2668,
+        "cited_by_count": 160887,
+        "h_index": 189,
+        "i10_index": 1777,
+        "mean_citations_2yr": 12.45,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 4150,
@@ -2595,10 +2595,10 @@
         "openalex_id": "https://openalex.org/S2764657001",
         "openalex_url": "https://openalex.org/S2764657001",
         "works_count": 350,
-        "cited_by_count": 15183,
-        "h_index": 60,
+        "cited_by_count": 15587,
+        "h_index": 61,
         "i10_index": 197,
-        "mean_citations_2yr": 16.37,
+        "mean_citations_2yr": 16.97,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -2652,13 +2652,13 @@
         "openalex_id": "https://openalex.org/S2738710002",
         "openalex_url": "https://openalex.org/S2738710002",
         "works_count": 296,
-        "cited_by_count": 13884,
-        "h_index": 59,
-        "i10_index": 221,
-        "mean_citations_2yr": 21.73,
+        "cited_by_count": 14047,
+        "h_index": 60,
+        "i10_index": 222,
+        "mean_citations_2yr": 21.62,
         "is_oa": true,
         "is_in_doaj": true,
-        "apc_usd": 2590,
+        "apc_usd": 2690,
         "country_code": "ES",
         "type": "journal",
         "topics": [
@@ -2744,11 +2744,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S4210171403",
         "openalex_url": "https://openalex.org/S4210171403",
-        "works_count": 1341,
-        "cited_by_count": 35270,
+        "works_count": 1342,
+        "cited_by_count": 35677,
         "h_index": 81,
-        "i10_index": 789,
-        "mean_citations_2yr": 3.85,
+        "i10_index": 797,
+        "mean_citations_2yr": 3.92,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -2798,6 +2798,24 @@
       "notes": null,
       "recent_entries": [
         {
+          "title": "Peer Tutoring in Preschool Problem-Solving: Process Insights",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0959475226002045?dgcid=rss_sd_all",
+          "published": null,
+          "summary": "Publication date: April 2027 Source: Learning and Instruction, Volume 108 Author(s): Zuzana Jančík Petrová, Marek Urban, Kamila Urban"
+        },
+        {
+          "title": "An imputation approach to estimating grade inflation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0959475226001891?dgcid=rss_sd_all",
+          "published": null,
+          "summary": "Publication date: April 2027 Source: Learning and Instruction, Volume 108 Author(s): Tony C.A. Tan, Tim Fütterer, Trude Nilsen, Steffen Zitzmann"
+        },
+        {
+          "title": "Interrelations among metacognitive control, working memory, and learning",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0959475226001921?dgcid=rss_sd_all",
+          "published": null,
+          "summary": "Publication date: April 2027 Source: Learning and Instruction, Volume 108 Author(s): Eileen Rüegg, Katharina Zimmermann, Mariëtte van Loon"
+        },
+        {
           "title": "Introduction to the special issue on hybridity in learning and instruction: Challenges and opportunities of here and there instruction",
           "url": "https://www.sciencedirect.com/science/article/pii/S0959475226001787?dgcid=rss_sd_all",
           "published": null,
@@ -2814,34 +2832,16 @@
           "url": "https://www.sciencedirect.com/science/article/pii/S0959475226001854?dgcid=rss_sd_all",
           "published": null,
           "summary": "Publication date: February 2027 Source: Learning and Instruction, Volume 107 Author(s): Faming Wang, Ronnel B. King"
-        },
-        {
-          "title": "Benefits and challenges of an urban foraging program: A situated learning theory lens",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0959475226001842?dgcid=rss_sd_all",
-          "published": null,
-          "summary": "Publication date: February 2027 Source: Learning and Instruction, Volume 107 Author(s): Dafna Gan"
-        },
-        {
-          "title": "Development of preservice teachers’ competence in lesson planning: Analyzing learning opportunities, pedagogical content knowledge, and lesson-planning skills",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0959475226001829?dgcid=rss_sd_all",
-          "published": null,
-          "summary": "Publication date: February 2027 Source: Learning and Instruction, Volume 107 Author(s): Johannes König, Jonas Weyers, Petra Hanke, Jörg Jost"
-        },
-        {
-          "title": "Unveiling gendered participation dynamics in collaborative group work through transition network analysis",
-          "url": "https://www.sciencedirect.com/science/article/pii/S095947522600188X?dgcid=rss_sd_all",
-          "published": null,
-          "summary": "Publication date: February 2027 Source: Learning and Instruction, Volume 107 Author(s): Jingoo Kang, Stephen Adofo, Jori Manner, Mohammed Saqr"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S78398831",
         "openalex_url": "https://openalex.org/S78398831",
-        "works_count": 2441,
-        "cited_by_count": 236948,
-        "h_index": 238,
-        "i10_index": 1676,
-        "mean_citations_2yr": 10.27,
+        "works_count": 2444,
+        "cited_by_count": 240305,
+        "h_index": 239,
+        "i10_index": 1684,
+        "mean_citations_2yr": 10.39,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 4580,
@@ -2896,10 +2896,28 @@
       "notes": "Indexada en SCOPUS.",
       "recent_entries": [
         {
-          "title": "Agenda actual de la educación superior latinoamericana",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61768",
+          "title": "Cuando la experiencia extraescolar resignifica la construcción del conocimiento en el aula",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61746",
+          "published": "2026-05-05",
+          "summary": "Este artículo surge de un proyecto de investigación de corte cualitativo que se propuso analizar cómo el conocimiento extraescolar ingresa y se resignifica en la construcción del conocimiento escolar en la educación secundaria. Para ello, se configuró un estudio de caso a partir del registro discurs"
+        },
+        {
+          "title": "Ausentismo escolar y vulnerabilidad social",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61975",
           "published": "2026-07-03",
-          "summary": "Este trabajo se enmarca en el análisis de las políticas y agendas de la educación superior, particularmente en Latinoamérica, la región más desigual del planeta, que tiene una fuerte matriz de universidades públicas estatales. Nos proponemos analizar cuál es la agenda de las universidades y las rede"
+          "summary": "El artículo presenta los resultados de una investigación de enfoque cualitativo que exploró la relación entre vulnerabilidad social y ausentismo escolar desde la perspectiva de 55 profesionales que trabajan en escuelas públicas chilenas. Este grupo fue entrevistado individualmente, incluyendo a dire"
+        },
+        {
+          "title": "Significados atribuidos al plagio y prácticas asociadas en estudiantes de pregrado de una universidad chilena",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61942",
+          "published": "2026-07-03",
+          "summary": "Este estudio analizó la relación entre los significados atribuidos al plagio y sus prácticas asociadas en estudiantes de una universidad chilena, junto con sus características sociodemográficas y académicas, así como con las diferentes dimensiones del fenómeno, surgidas de una primera fase de la inv"
+        },
+        {
+          "title": "Desarrollo infantil postpandemia",
+          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62093",
+          "published": "2026-05-05",
+          "summary": "Cuatro años después de la pandemia y dos desde que se retomó la presencialidad en las escuelas, el desarrollo infantil se ha visto afectado por el confinamiento, clases virtuales y otros factores socioeconómicos. El objetivo de la investigación es evaluar el desarrollo de las funciones básicas en ni"
         },
         {
           "title": "Bienestar desde el conocimiento mapuche",
@@ -2912,34 +2930,16 @@
           "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61950",
           "published": "2026-05-05",
           "summary": "El objetivo de este estudio es valorar el nivel de pensamiento crítico del estudiantado universitario español con el fin de identificar sus principales áreas de mejora y facilitar el diseño de propuestas educativas. Para ello, se diseñó un instrumento tipo Likert con alta fiabilidad (α=0.86) y valid"
-        },
-        {
-          "title": "Entre la deportivización de las subjetividades y la pedagogización del deporte",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61925",
-          "published": "2026-07-03",
-          "summary": "Partiendo de una investigación en una escuela secundaria de un club deportivo, se analizan la pedagogización del deporte y la deportivización de las subjetividades como procesos sociales interdependientes. Metodológicamente se utilizó un enfoque socio-antropológico, empleando herramientas como entre"
-        },
-        {
-          "title": "Experiencias de los participantes en el concurso de ingreso a la educación media superior Comipems",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/62016",
-          "published": "2026-05-05",
-          "summary": "En este artículo se analizan las experiencias de estudiantes que, tras su participación en el concurso de ingreso a la educación media superior de la Comisión Metropolitana de Instituciones Públicas de Educación Media Superior (Comipems), eligieron continuar sus estudios a través de distintos mecani"
-        },
-        {
-          "title": "Cuando la experiencia extraescolar resignifica la construcción del conocimiento en el aula",
-          "url": "https://perfileseducativos.unam.mx/iisue_pe/index.php/perfiles/article/view/61746",
-          "published": "2026-05-05",
-          "summary": "Este artículo surge de un proyecto de investigación de corte cualitativo que se propuso analizar cómo el conocimiento extraescolar ingresa y se resignifica en la construcción del conocimiento escolar en la educación secundaria. Para ello, se configuró un estudio de caso a partir del registro discurs"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S2898244632",
         "openalex_url": "https://openalex.org/S2898244632",
-        "works_count": 1894,
-        "cited_by_count": 27704,
+        "works_count": 1798,
+        "cited_by_count": 27957,
         "h_index": 70,
-        "i10_index": 628,
-        "mean_citations_2yr": 3.42,
+        "i10_index": 627,
+        "mean_citations_2yr": 3.79,
         "is_oa": true,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -3036,10 +3036,10 @@
         "openalex_id": "https://openalex.org/S4210205217",
         "openalex_url": "https://openalex.org/S4210205217",
         "works_count": 532,
-        "cited_by_count": 11286,
+        "cited_by_count": 11456,
         "h_index": 50,
-        "i10_index": 276,
-        "mean_citations_2yr": 7.56,
+        "i10_index": 278,
+        "mean_citations_2yr": 7.64,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -3128,11 +3128,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S169659577",
         "openalex_url": "https://openalex.org/S169659577",
-        "works_count": 1328,
-        "cited_by_count": 48291,
-        "h_index": 104,
-        "i10_index": 830,
-        "mean_citations_2yr": 6.61,
+        "works_count": 1329,
+        "cited_by_count": 49210,
+        "h_index": 105,
+        "i10_index": 834,
+        "mean_citations_2yr": 6.77,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -3226,11 +3226,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S2738267768",
         "openalex_url": "https://openalex.org/S2738267768",
-        "works_count": 955,
-        "cited_by_count": 23839,
+        "works_count": 935,
+        "cited_by_count": 24195,
         "h_index": 75,
-        "i10_index": 377,
-        "mean_citations_2yr": 16.18,
+        "i10_index": 378,
+        "mean_citations_2yr": 17.57,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -3324,11 +3324,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S2738706804",
         "openalex_url": "https://openalex.org/S2738706804",
-        "works_count": 1005,
-        "cited_by_count": 16816,
+        "works_count": 1004,
+        "cited_by_count": 16996,
         "h_index": 58,
-        "i10_index": 427,
-        "mean_citations_2yr": 6.47,
+        "i10_index": 431,
+        "mean_citations_2yr": 6.56,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -3423,10 +3423,10 @@
         "openalex_id": "https://openalex.org/S2737823951",
         "openalex_url": "https://openalex.org/S2737823951",
         "works_count": 435,
-        "cited_by_count": 10916,
+        "cited_by_count": 11065,
         "h_index": 50,
-        "i10_index": 227,
-        "mean_citations_2yr": 10.97,
+        "i10_index": 229,
+        "mean_citations_2yr": 11.07,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -3521,11 +3521,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S2738267768",
         "openalex_url": "https://openalex.org/S2738267768",
-        "works_count": 955,
-        "cited_by_count": 23839,
+        "works_count": 935,
+        "cited_by_count": 24195,
         "h_index": 75,
-        "i10_index": 377,
-        "mean_citations_2yr": 16.18,
+        "i10_index": 378,
+        "mean_citations_2yr": 17.57,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -3581,6 +3581,12 @@
           "summary": "This article critically examines the integration of digital resources (DR) in university foreign language teaching through a meta-aggregative systematic review of 60 peer-reviewed studies published between 2001 and 2025. Adopting a complex, situated, and posthuman epistemological perspective, the st"
         },
         {
+          "title": "From textbooks to touchscreens: a cross-sectional study exploring student experiences in healthcare education",
+          "url": "https://journal.alt.ac.uk/index.php/rlt/article/view/3854",
+          "published": "2026-11-30",
+          "summary": "This study examined undergraduate students’ experiences using Apple iPads as learning tools in digitally enhanced healthcare courses at a UK university. Under the university-wide Future Facing Learning initiative, iPads were provided to ensure equitable access and foster digital literacy. A cross-se"
+        },
+        {
           "title": "Virtual reality, video, and artificial intelligence-generated podcasts: comparative effects on learning outcomes",
           "url": "https://journal.alt.ac.uk/index.php/rlt/article/view/3915",
           "published": "2026-11-19",
@@ -3603,19 +3609,13 @@
           "url": "https://journal.alt.ac.uk/index.php/rlt/article/view/3887",
           "published": "2026-10-29",
           "summary": "This exploratory cross-sectional study examined undergraduate public health students’ perceptions and attitudes of supplemental interactive books created with H5P Smart Import, a generative artificial intelligence (GenAI) tool designed to accelerate the development of learning materials. Guided by t"
-        },
-        {
-          "title": "Bridging the trust gap: a mixed-methods study of United Kingdom educators’ perceptions of generative artificial intelligence in higher education assessment",
-          "url": "https://journal.alt.ac.uk/index.php/rlt/article/view/3971",
-          "published": "2026-10-07",
-          "summary": "Situated against the backdrop of an evolving regulatory landscape, this study investigates the perceptions of United Kingdom university educators regarding the use of generative artificial intelligence in summative assessment. Through a mixed-methods survey of 330 academic staff, the research identi"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S148039198",
         "openalex_url": "https://openalex.org/S148039198",
-        "works_count": 930,
-        "cited_by_count": 25677,
+        "works_count": 931,
+        "cited_by_count": 25849,
         "h_index": 76,
         "i10_index": 474,
         "mean_citations_2yr": 6.38,
@@ -3716,10 +3716,10 @@
         "openalex_id": "https://openalex.org/S2737944971",
         "openalex_url": "https://openalex.org/S2737944971",
         "works_count": 312,
-        "cited_by_count": 2983,
-        "h_index": 24,
-        "i10_index": 116,
-        "mean_citations_2yr": 3.23,
+        "cited_by_count": 3030,
+        "h_index": 25,
+        "i10_index": 115,
+        "mean_citations_2yr": 3.35,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -3774,50 +3774,50 @@
       "notes": "Open Access (Unpaywall).",
       "recent_entries": [
         {
-          "title": "Escuelas en transformación: estudio cuantitativo sobre Entornos Innovadores de Aprendizaje",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/110134",
+          "title": "El prácticum como espacio de formación ética: hacia una identidad docente crítica en contextos reales",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117999",
           "published": "2025-12-26",
-          "summary": "Las escuelas están inmersas en procesos de transformación constante para adaptarse a las necesidades de la sociedad. La difusión de los Entornos Innovadores de Aprendizaje ha promovido transformaciones en términos de metodologías implementadas, espacios diseñados y tecnologías digitales utilizadas. "
+          "summary": "Este artículo analiza los dilemas éticos vividos por el estudiantado del Grado en Educación Primaria de la Universitat Oberta de Catalunya (UOC) durante el Prácticum, así como las formas de afrontamiento y acompañamiento recibidas, con el objetivo de comprender su impacto en la construcción de una i"
         },
         {
-          "title": "Factores que influyen en la mejora de la competencia narrativa: la competencia digital de partida y el papel mediador de la calibración de desempeño",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/110190",
+          "title": "Aprender desde el Sur Global: narrativas del prácticum en Ghana como experiencia transformadora en la formación inicial del profesorado",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117991",
           "published": "2025-12-26",
-          "summary": "Diseñar y proponer estrategias eficaces es fundamental para la adquisición de competencias. La integración de narraciones gamificadas es una estrategia que puede ser utilizada para promover y potenciar aprendizajes. Si bien, su desarrollo puede estar condicionado por diferentes factores. El objetivo"
+          "summary": "Las prácticas internacionales en contextos del Sur Global, marcados por la escasez de recursos, las elevadas ratios escolares y profundas desigualdades sociales, brindan a los futuros y futuras docentes una experiencia formativa única que trasciende lo académico y favorece aprendizajes transformador"
         },
         {
-          "title": "Actitudes y percepciones de estudiantes y docentes en torno a los museos: revisión sistemática de la literatura científica",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/103898",
+          "title": "Universidad y centro de prácticas: análisis de la satisfacción del estudiantado en los Grados en Educación Infantil y Primaria",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/116884",
           "published": "2025-12-26",
-          "summary": "Actualmente, escuelas y museos comparten un buen número de objetivos y metas educativas. En relación con esto, los grupos de investigación desarrollan una labor fundamental en la mejora tanto de la calidad docente como de la relación entre escuelas, jóvenes y museos. Por ello, tanto la investigación"
+          "summary": "El Prácticum en los Grados en Educación Infantil y Primaria constituye un componente esencial en la formación inicial del profesorado, al permitir que el estudiantado desarrolle competencias académicas y profesionales. Este estudio examina la satisfacción de los futuros docentes desde dos dimensione"
         },
         {
-          "title": "Un modelo explicativo del efecto de las variables psicosociales sobre los factores comunicativos no verbales en profesores universitarios de grados de educación",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/111079",
+          "title": "Percepción del estudiantado de los Grados de Educación sobre las prácticas académicas externas: un estudio cualitativo",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117848",
           "published": "2025-12-26",
-          "summary": "Diversos estudios han puesto de manifiesto la alarmante situación laboral de los docentes universitarios. El ámbito docente junto con la labor investigadora incrementa los niveles de estrés y burnout. Es fundamental estudiar cómo algunos factores psicosociales pueden incidir sobre el lenguaje no ver"
+          "summary": "Las prácticas académicas externas son un periodo fundamental en la formación del futuro profesorado. Los objetivos de esta investigación son: (1) Analizar la percepción del estudiantado sobre su grado de preparación inicial para afrontar el período de prácticas académicas externas y las competencias"
         },
         {
-          "title": "Sensibilización y formación en igualdad de género del alumnado de grado en Magisterio en Castilla-La Mancha (España)",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/115097",
+          "title": "El prácticum y los ODS en la formación docente: competencias, percepciones y desafíos",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/117502",
           "published": "2025-12-26",
-          "summary": "La incorporación de la perspectiva de género en la formación docente es esencial para garantizar un sistema educativo equitativo, pero su inclusión en los programas formativos presenta deficiencias que perpetúan desigualdades estructurales y limitan la capacidad del profesorado para actuar como agen"
+          "summary": "La relevancia de los Objetivos de Desarrollo Sostenible (ODS) subraya la necesidad de analizar su integración en la formación inicial del profesorado como herramienta para contribuir a la transformación socioeducativa. Este estudio analiza el impacto del Prácticum en Educación Infantil y Primaria en"
         },
         {
-          "title": "¿Hacia la virtualización del Máster de Formación del Profesorado en España? Percepciones del alumnado y variables implicadas",
-          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/115239",
+          "title": "Elección de los centros educativos para prácticas según el perfil del estudiante de la ULE",
+          "url": "https://recyt.fecyt.es/index.php/RIFOP/article/view/118450",
           "published": "2025-12-26",
-          "summary": "La virtualización de la educación superior ha cobrado protagonismo en España, impulsada por factores como el desarrollo tecnológico y la creciente demanda de flexibilidad formativa. En este contexto, se analiza el impacto de la virtualización en el Máster de Formación del Profesorado (MESOB) en el p"
+          "summary": "La formación de los futuros maestros, ya sea en Educación Infantil o Primaria, exige la necesidad de una fase de prácticas de carácter presencial en centros reconocidos como centros de formación en prácticas. Los centros educativos donde pueden realizar estas prácticas tienen características propias"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S2738609645",
         "openalex_url": "https://openalex.org/S2738609645",
-        "works_count": 1455,
-        "cited_by_count": 16125,
+        "works_count": 1437,
+        "cited_by_count": 16342,
         "h_index": 54,
-        "i10_index": 375,
-        "mean_citations_2yr": 1.9,
+        "i10_index": 384,
+        "mean_citations_2yr": 2.05,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -3874,11 +3874,11 @@
       "openalex": {
         "openalex_id": "https://openalex.org/S4210172987",
         "openalex_url": "https://openalex.org/S4210172987",
-        "works_count": 969,
-        "cited_by_count": 31296,
+        "works_count": 967,
+        "cited_by_count": 31624,
         "h_index": 82,
-        "i10_index": 551,
-        "mean_citations_2yr": 6.09,
+        "i10_index": 553,
+        "mean_citations_2yr": 6.17,
         "is_oa": true,
         "is_in_doaj": true,
         "apc_usd": null,
@@ -3928,50 +3928,50 @@
       "notes": null,
       "recent_entries": [
         {
-          "title": "Magnificent political budget cycle? How elections of higher education institutions’ authorities in Poland shaped their expenditures in 1999–2024",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2571639?af=R",
-          "published": "2025-10-11",
-          "summary": "Volume 51, Issue 11, November 2026, Page 2663-2687 ."
+          "title": "Women academic leaders in the process of transition: a study of institutional heads in Germany and the USA",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2582567?af=R",
+          "published": "2025-11-06",
+          "summary": "Volume 51, Issue 12, December 2026, Page 2910-2925 ."
         },
         {
-          "title": "Triangulating excellence: the RITE framework for governing teaching enhancement in higher education",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2574554?af=R",
-          "published": "2025-10-22",
-          "summary": "Volume 51, Issue 11, November 2026, Page 2750-2763 ."
+          "title": "‘Check it again’: the cultural politics of mentoring in an engineering lab at a research university",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2588278?af=R",
+          "published": "2025-11-14",
+          "summary": "Volume 51, Issue 12, December 2026, Page 2816-2830 ."
         },
         {
-          "title": "The experiences of Iranian humanities PhD graduates with unemployment and its challenges: a qualitative study",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2566157?af=R",
-          "published": "2025-10-08",
-          "summary": "Volume 51, Issue 11, November 2026, Page 2493-2509 ."
+          "title": "An overnight success? Ireland as the ‘golden girl’ of gender equality in higher education",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2592110?af=R",
+          "published": "2025-12-10",
+          "summary": "Volume 51, Issue 12, December 2026, Page 2941-2956 ."
         },
         {
-          "title": "ECTS credits and quality: evidence for public policy reform",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2571640?af=R",
-          "published": "2025-10-13",
-          "summary": "Volume 51, Issue 11, November 2026, Page 2688-2719 ."
+          "title": "Universities as arenas of oppression: a student-centered perspective on higher education in Bangladesh",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2594064?af=R",
+          "published": "2025-11-27",
+          "summary": "Volume 51, Issue 12, December 2026, Page 2989-3004 ."
         },
         {
-          "title": "Understanding the experiences of neurodivergent research students: a mixed methods systematic review",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2573209?af=R",
-          "published": "2025-10-18",
-          "summary": "Volume 51, Issue 11, November 2026, Page 2563-2579 ."
+          "title": "Christofascism in higher education: creative disobedience against authoritarian moral order",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2583373?af=R",
+          "published": "2025-11-03",
+          "summary": "Volume 51, Issue 12, December 2026, Page 2974-2988 ."
         },
         {
-          "title": "Experiences and recommendations for disability offices: a qualitative study in Italian and Spanish universities",
-          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2573214?af=R",
-          "published": "2025-10-21",
-          "summary": "Volume 51, Issue 11, November 2026, Page 2614-2631 ."
+          "title": "Making hay in the desert: a Bourdieuian lens on Western academics’ capital mobilisation in higher education in Saudi Arabia, Qatar, and the United Arab Emirates",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2025.2585678?af=R",
+          "published": "2025-11-15",
+          "summary": "Volume 51, Issue 12, December 2026, Page 3005-3018 ."
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S162196882",
         "openalex_url": "https://openalex.org/S162196882",
-        "works_count": 3754,
-        "cited_by_count": 280102,
-        "h_index": 232,
-        "i10_index": 2602,
-        "mean_citations_2yr": 9.92,
+        "works_count": 3757,
+        "cited_by_count": 283543,
+        "h_index": 234,
+        "i10_index": 2616,
+        "mean_citations_2yr": 10.07,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": null,
@@ -4020,50 +4020,50 @@
       "notes": null,
       "recent_entries": [
         {
-          "title": "Professional Learning is Social: Longitudinal Network Change Among Rural Science Teachers Participating in Technology-Mediated Lesson Study",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005597?dgcid=rss_sd_all",
+          "title": "Compassion-Based Interventions for Early Childhood Professionals: A Scoping Review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005573?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Syahrul Amin, Rebecca L. Sansom, Peter Bjorklund Jr"
+          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Julie Kaas Seerup, Maiken Pontoppidan"
         },
         {
-          "title": "Rethinking Belief–Practice Relations in Mandarin Immersion Classrooms: A Case Study of Content–Language Integration",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X2600555X?dgcid=rss_sd_all",
+          "title": "What Shapes Teachers’ Development of Digital Skills? Teacher-Level and School-Level Correlates of Professional Development Patterns: A Multilevel Latent Class Analysis",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005731?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Yidan Shao, Binyu Yang"
+          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Irina V. Dvoretskaya, Tatiana A. Mertsalova"
         },
         {
-          "title": "‘A Slow Scholarship’: Teacher Educators Collaborative Autoethnography on Culturally Responsive Pedagogies and Decolonial Practices",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X2600541X?dgcid=rss_sd_all",
+          "title": "Academic Reading, Cultural and Linguistic Diversity, and Equity in Teacher Education: A Speculative Pedagogies of Qualitative Inquiry Project",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005743?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 186 Author(s): Nish Belford, Renée Crawford"
+          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Zheng Zhang, Rachel Heydon, Liz Akiwenzie, Emma Cooper, Guofang Li, Lori McKee, Sandra Poczobut, Fred Seabrook, Samia Zayed"
         },
         {
-          "title": "A Narrative Inquiry into Novice School EFL Teachers’ Professional Commitment Under Demand-Autonomy Clashes: Language Teacher Immunity as a Personal Resource",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005548?dgcid=rss_sd_all",
+          "title": "The Symbiosis and Struggle: Artificial Intelligence and University Teachers’ Knowledge Hiding Behavior in Pervasive Human-Machine Environments",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005615?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 186 Author(s): Gongwei Guo, Shulin Yu"
+          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Daiqiao Lan, Shu Zhang"
         },
         {
-          "title": "University Teacher Orientations toward GenAI in Assessment, Program Design, and Graduate Attributes",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005561?dgcid=rss_sd_all",
+          "title": "Mapping Teachers’ Innovation Involvement as a Relational Phenomenon Based on Survey and Social Network Data",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X2600572X?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 186 Author(s): Robert A. Ellis, Henry Cook, Feifei Han"
+          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Beat Rechsteiner, Andrea Wullschleger, Urs Grob, Hannah Bolten, Katharina Maag Merki"
         },
         {
-          "title": "Supporting Early Career Teachers: A Multi-Layered School Ecosystem",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005536?dgcid=rss_sd_all",
+          "title": "Preschool Teachers’ Evaluation of the Social Validity of a Professional Development Program in Drama-Based Early Literacy Instruction",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005585?dgcid=rss_sd_all",
           "published": null,
-          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 186 Author(s): Rinat Arviv Elyashiv, Smadar Donitsa-Schmidt, Ruth Zuzovsky"
+          "summary": "Publication date: February 2027 Source: Teaching and Teacher Education, Volume 187 Author(s): Katie A. Bernstein, Yuchan Blanche Gao, Theresa Moen, Michael F. Kelley, Scott Marley, M. Adelaida Restrepo, Jenny Millinger, Lauren van Huisstede, Erin Rotheram-Fuller"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S94618750",
         "openalex_url": "https://openalex.org/S94618750",
-        "works_count": 5790,
-        "cited_by_count": 543873,
-        "h_index": 317,
-        "i10_index": 4369,
-        "mean_citations_2yr": 9.99,
+        "works_count": 5801,
+        "cited_by_count": 552019,
+        "h_index": 320,
+        "i10_index": 4387,
+        "mean_citations_2yr": 10.12,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 3380,
@@ -4114,6 +4114,18 @@
       "notes": null,
       "recent_entries": [
         {
+          "title": "Self-management of cognitive load in learner-controlled digital environments",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1096751626000515?dgcid=rss_sd_all",
+          "published": null,
+          "summary": "Publication date: January 2027 Source: The Internet and Higher Education, Volume 72 Author(s): Tzu-Chien Liu, Yi-Chun Lin, Fred Paas"
+        },
+        {
+          "title": "Transforming EFL learning through digital storytelling: Human-GAI collaboration and multiliteracies development",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1096751626000503?dgcid=rss_sd_all",
+          "published": null,
+          "summary": "Publication date: January 2027 Source: The Internet and Higher Education, Volume 72 Author(s): Hui-Chin Yeh, Sheng-Shiang Tseng, Cheng Yueh Jao"
+        },
+        {
           "title": "Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education",
           "url": "https://www.sciencedirect.com/science/article/pii/S1096751626000527?dgcid=rss_sd_all",
           "published": null,
@@ -4136,28 +4148,16 @@
           "url": "https://www.sciencedirect.com/science/article/pii/S1096751626000461?dgcid=rss_sd_all",
           "published": null,
           "summary": "Publication date: January 2027 Source: The Internet and Higher Education, Volume 72 Author(s): Rivan Gestiardi, Yuniawatika"
-        },
-        {
-          "title": "Structural inertia and conceptual restructuring: An epistemic network analysis (ENA) of online graduate discourse",
-          "url": "https://www.sciencedirect.com/science/article/pii/S1096751626000485?dgcid=rss_sd_all",
-          "published": null,
-          "summary": "Publication date: January 2027 Source: The Internet and Higher Education, Volume 72 Author(s): Eunsung Park, Hyangeun Ji, Feliza Mercado"
-        },
-        {
-          "title": "The effects of depth and placement of Prequestions on video learning",
-          "url": "https://www.sciencedirect.com/science/article/pii/S109675162600045X?dgcid=rss_sd_all",
-          "published": null,
-          "summary": "Publication date: January 2027 Source: The Internet and Higher Education, Volume 72 Author(s): Ziyi Kuang, Xiaoxue Leng"
         }
       ],
       "openalex": {
         "openalex_id": "https://openalex.org/S166850901",
         "openalex_url": "https://openalex.org/S166850901",
         "works_count": 1038,
-        "cited_by_count": 151040,
-        "h_index": 183,
-        "i10_index": 714,
-        "mean_citations_2yr": 15.49,
+        "cited_by_count": 153156,
+        "h_index": 184,
+        "i10_index": 715,
+        "mean_citations_2yr": 15.56,
         "is_oa": false,
         "is_in_doaj": false,
         "apc_usd": 4120,
@@ -4214,9 +4214,9 @@
         "openalex_id": "https://openalex.org/S2739290193",
         "openalex_url": "https://openalex.org/S2739290193",
         "works_count": 467,
-        "cited_by_count": 7505,
-        "h_index": 44,
-        "i10_index": 186,
+        "cited_by_count": 7602,
+        "h_index": 45,
+        "i10_index": 190,
         "mean_citations_2yr": 2.02,
         "is_oa": true,
         "is_in_doaj": true,
