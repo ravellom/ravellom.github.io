@@ -11,6 +11,8 @@ export function getDomElements() {
         workspaceModeSelect: document.getElementById('workspace-mode-select'),
         apiKeyInput: document.getElementById('api-key-input'),
         modelSelect: document.getElementById('model-select'),
+        checkModelSelect: document.getElementById('check-model-select'),
+        btnBlindCheckAll: document.getElementById('btn-blind-check-all'),
         providerMode: document.getElementById('provider-mode'),
         manualAiPanel: document.getElementById('manual-ai-panel'),
         manualAiPrompt: document.getElementById('manual-ai-prompt'),

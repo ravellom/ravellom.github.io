@@ -1,4 +1,5 @@
 import { EXERCISE_TYPES } from './exercise-types.js';
+import { blindStatusOf } from '../services/blind-check.js';
 
 export const BLOOM_LEVELS = ['remember', 'understand', 'apply', 'analyze', 'evaluate', 'create'];
 export const DIFFICULTY_LEVELS = ['low', 'medium', 'high'];
@@ -211,9 +212,16 @@ export function validateXaiBundle(bundle, t) {
             addError(errors, criticalErrors, requiredFieldError(t, `exercises[${pos}].xai.design_rationale.cognitive_load (low|medium|high)`));
         }
 
+        // La confianza es autodeclarada por el modelo: no es evidencia, así que
+        // un valor ausente o fuera de rango solo genera una advertencia.
         const confidence = xai?.uncertainty?.confidence;
-        if (typeof confidence !== 'number' || confidence < 0 || confidence > 1) {
-            addError(errors, criticalErrors, t('validation.confidenceRange', { index: pos }));
+        if (confidence !== undefined && confidence !== null
+            && (typeof confidence !== 'number' || confidence < 0 || confidence > 1)) {
+            warnings.push(t('validation.confidenceRange', { index: pos }));
+        }
+
+        if (blindStatusOf(exercise) === 'mismatch') {
+            warnings.push(t('validation.blindMismatch', { index: pos }));
         }
 
         const limitations = xai?.uncertainty?.limitations;

@@ -1787,3 +1787,176 @@ html[data-workspace-mode="basic"] .technical-trace {
         padding: 8px 10px;
     }
 }
+
+/* v0.13: comprobaciones externas frente a autoexplicaciones */
+html[data-workspace-mode="basic"] .research-only {
+    display: none !important;
+}
+
+.btn-blind-all {
+    width: 100%;
+    justify-content: center;
+    padding: 5px 8px;
+    font-size: 0.78rem;
+    margin: 6px 0 8px;
+}
+
+.blind-badge {
+    display: inline-block;
+    margin-top: 3px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border: 1px solid transparent;
+    white-space: nowrap;
+}
+
+.blind-badge.blind-match {
+    color: #166534;
+    background: #dcfce7;
+    border-color: #86efac;
+}
+
+.blind-badge.blind-mismatch {
+    color: #991b1b;
+    background: #fee2e2;
+    border-color: #fca5a5;
+}
+
+.blind-badge.blind-error {
+    color: #92400e;
+    background: #fef3c7;
+    border-color: #fcd34d;
+}
+
+.blind-badge.blind-unchecked,
+.blind-badge.blind-stale {
+    color: #475569;
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+.exercise-nav-item.blind-mismatch,
+.exercise-nav-item.blind-mismatch.active {
+    border-color: #ef4444;
+    box-shadow: inset 4px 0 0 #ef4444;
+}
+
+.blind-check-card .blind-check-status {
+    margin: 6px 0;
+    line-height: 1.45;
+}
+
+.blind-card-mismatch {
+    border-color: #fca5a5;
+    background: #fff5f5;
+}
+
+.blind-card-match {
+    border-color: #86efac;
+    background: #f6fef9;
+}
+
+.external-title {
+    color: #166534;
+}
+
+.declared-by-ai {
+    margin-top: 14px;
+    padding: 12px;
+    border: 1px dashed #f59e0b;
+    border-radius: var(--xai-radius-sm);
+    background: #fffbeb;
+}
+
+.declared-by-ai .declared-title {
+    margin-top: 0;
+    color: #92400e;
+}
+
+.declared-note {
+    margin: 4px 0 10px;
+    font-size: var(--xai-font-sm);
+    color: #78350f;
+}
+
+.checklist-status-list {
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 0;
+    font-size: var(--xai-font-sm);
+}
+
+.checklist-status-list li {
+    display: flex;
+    gap: 6px;
+    align-items: flex-start;
+    margin: 3px 0;
+}
+
+.checklist-status-list li.done {
+    color: #166534;
+}
+
+.checklist-status-list li.todo {
+    color: var(--xai-muted);
+}
+
+.review-checklist-panel,
+.blind-manual-panel {
+    flex-basis: 100%;
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border: 1px solid #93c5fd;
+    border-radius: var(--xai-radius-sm);
+    background: #eff6ff;
+}
+
+.review-checklist-title,
+.blind-manual-title {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.review-checklist-item {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    margin: 6px 0;
+    font-size: 0.86rem;
+    cursor: pointer;
+}
+
+.review-checklist-item input {
+    margin-top: 3px;
+}
+
+.review-checklist-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.review-checklist-actions .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.review-checklist-alert {
+    margin: 6px 0;
+    padding: 6px 8px;
+    border-radius: 8px;
+    color: #991b1b;
+    background: #fee2e2;
+    font-size: var(--xai-font-sm);
+}
+
+.blind-manual-panel textarea {
+    min-height: 120px;
+}
+
+.blind-check-card .blind-check-status {
+    font-size: var(--xai-font-sm);
+}

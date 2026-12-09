@@ -236,7 +236,7 @@ export function parseJsonSafe(text) {
     throw lastError || new Error('Invalid JSON response');
 }
 
-export async function generateWithGemini({ apiKey, model, prompt, maxOutputTokens = 12288, timeoutMs = 90000 }) {
+export async function generateWithGemini({ apiKey, model, prompt, maxOutputTokens = 12288, timeoutMs = 90000, temperature = 0.4 }) {
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), Math.max(10000, Number(timeoutMs) || 90000));
     let response;
@@ -252,7 +252,7 @@ export async function generateWithGemini({ apiKey, model, prompt, maxOutputToken
                         parts: [{ text: prompt }]
                     }],
                     generationConfig: {
-                        temperature: 0.4,
+                        temperature,
                         maxOutputTokens,
                         responseMimeType: 'application/json'
                     }

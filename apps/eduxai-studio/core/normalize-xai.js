@@ -65,6 +65,40 @@ function normalizeProjectMeta(meta) {
     };
 }
 
+// Comprobaciones externas (resolución a ciegas) y lista de revisión docente.
+function normalizeChecks(checks) {
+    const source = asObject(checks);
+    const blind = asObject(source.blind_solve);
+    const status = asString(blind.status, '');
+    if (!['match', 'mismatch', 'error'].includes(status)) {
+        return {};
+    }
+    return {
+        blind_solve: {
+            status,
+            model: asString(blind.model, ''),
+            answer: asString(blind.answer, ''),
+            checked_at: asString(blind.checked_at, ''),
+            signature: asString(blind.signature, '')
+        }
+    };
+}
+
+function normalizeReview(review) {
+    const checklist = asObject(asObject(review).checklist);
+    if (!Object.keys(checklist).length) {
+        return {};
+    }
+    return {
+        checklist: {
+            solved: checklist.solved === true,
+            distractors: checklist.distractors === true,
+            alignment: checklist.alignment === true,
+            checked_at: asString(checklist.checked_at, '')
+        }
+    };
+}
+
 function normalizeChoiceOptions(interaction, forceBoolean = false) {
     const source = asObject(interaction);
     const candidates = [
@@ -488,6 +522,8 @@ function normalizeExercise(exercise, index) {
             reviewed_at: asNullableString(ex?.review_audit?.reviewed_at),
             review_notes: asNullableString(ex?.review_audit?.review_notes)
         },
+        review: normalizeReview(ex.review),
+        checks: normalizeChecks(ex.checks),
         type,
         content: {
             prompt_text: promptText

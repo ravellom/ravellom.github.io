@@ -78,8 +78,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <h2><i class="fa-solid fa-wand-magic-sparkles"></i> Step 2. Generate and review</h2>
                 <ol>
                     <li>Paste or upload source content and click <strong>Generate with AI</strong>.</li>
-                    <li>Review in <strong>Exercise Explorer</strong>: design, preview, pedagogical summary, technical XAI detail, validation.</li>
-                    <li>Mark exercises as reviewed once pedagogically approved.</li>
+                    <li>Review in <strong>Exercise Explorer</strong>: design, preview, pedagogical summary, why and limits (XAI), validation.</li>
+                    <li>For closed types (multiple choice, true/false, ordering, matching, grouping), click <strong>Check answer</strong> or <strong>Check all</strong>: another model solves the exercise without seeing the key and the app compares its answer. A “Does not match” does not block anything, but the key should be reviewed. In manual mode the app generates the prompt to paste into another chat.</li>
+                    <li>What appears under <strong>Declared by the AI</strong> is the model's self-explanation: use it as a hint, not as proof that the exercise is correct.</li>
+                    <li>To mark an exercise as reviewed, complete the <strong>checklist</strong>: you solved it, the distractors are wrong and plausible, and it fits the objective, level and difficulty.</li>
                 </ol>
                 <p class="ok">Tip: if the model output is incomplete, Studio applies local minimum XAI auto-repair before final validation.</p>
             </article>
@@ -88,7 +90,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <h2><i class="fa-solid fa-shield-check"></i> Step 3. Validate before export</h2>
                 <ul>
                     <li>Check <strong>Validation Results</strong> and resolve critical errors first.</li>
-                    <li>Check that every exercise is marked as reviewed.</li>
+                    <li>Check that every exercise is marked as reviewed. Student export is blocked until then.</li>
                     <li>Use <strong>XAI Insights</strong> for a quick transparency summary.</li>
                 </ul>
             </article>

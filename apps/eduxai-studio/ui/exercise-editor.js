@@ -1,9 +1,91 @@
 import { t } from '../i18n/index.js';
 import { validateXaiBundle } from '../core/validators.js';
 import { buildFillGapsAnswerMapping, normalizeOrderingEntries } from '../core/interaction-utils.js';
+import { parseJsonSafe } from '../services/gemini.js';
+import {
+    isBlindCheckable,
+    buildBlindSpec,
+    buildBlindPrompt,
+    buildBlindResult,
+    pickAnswer,
+    blindStatusOf,
+    readableKey
+} from '../services/blind-check.js';
 
 let selectedExerciseId = null;
 let searchTerm = '';
+let checklistOpenFor = null;
+let manualBlind = null;
+let blindHandlers = {
+    isManual: () => true,
+    getLocale: () => 'es',
+    runDirect: async () => {},
+    notify: () => {}
+};
+
+const REVIEW_CHECKLIST_KEYS = ['solved', 'distractors', 'alignment'];
+
+export function configureBlindCheck(handlers) {
+    blindHandlers = { ...blindHandlers, ...(handlers || {}) };
+}
+
+function typeLabel(type) {
+    const key = String(type || '').trim();
+    if (!key) {
+        return '-';
+    }
+    const label = t(`types.${key}`);
+    return label === `types.${key}` ? key : label;
+}
+
+function blindBadgeHtml(exercise) {
+    const status = blindStatusOf(exercise);
+    if (status === 'not_applicable') {
+        return '';
+    }
+    return `<span class="blind-badge blind-${status}">${t(`blind.status_${status}`)}</span>`;
+}
+
+// Lanza la resolución a ciegas: en modo directo llama al modelo; en modo
+// manual abre el panel con la instrucción para pegar en otro chat.
+export async function requestBlindCheck(exercises, rerender) {
+    const checkable = (Array.isArray(exercises) ? exercises : []).filter(isBlindCheckable);
+    if (checkable.length === 0) {
+        blindHandlers.notify(t('blind.noneCheckable'), 'warning');
+        return;
+    }
+    if (blindHandlers.isManual()) {
+        const specs = checkable.map((exercise) => buildBlindSpec(exercise)).filter(Boolean);
+        manualBlind = {
+            ids: checkable.map((exercise) => exercise.id),
+            prompt: buildBlindPrompt(specs, blindHandlers.getLocale())
+        };
+        if (typeof rerender === 'function') {
+            rerender();
+        }
+        blindHandlers.notify(t('blind.manualReady'), 'info');
+        return;
+    }
+    await blindHandlers.runDirect(checkable);
+}
+
+function applyManualBlindAnswer(exercises, rawText) {
+    const parsed = parseJsonSafe(rawText);
+    const ids = manualBlind?.ids || [];
+    const counts = { match: 0, mismatch: 0, error: 0 };
+    ids.forEach((id) => {
+        const exercise = exercises.find((item) => item.id === id);
+        if (!exercise) {
+            return;
+        }
+        const spec = buildBlindSpec(exercise);
+        const answer = pickAnswer(parsed, spec, ids.length === 1);
+        const result = buildBlindResult(exercise, spec, answer, 'manual');
+        exercise.checks = { ...(exercise.checks || {}), blind_solve: result };
+        counts[result.status] += 1;
+    });
+    return counts;
+}
 
 function safeGet(obj, path, fallback = '') {
     return path.split('.').reduce((acc, key) => {
@@ -200,13 +282,15 @@ function renderExerciseNav(elements, exercises, activeId, onSelect) {
     exercises.forEach((exercise, index) => {
         const li = document.createElement('li');
         const reviewClass = isReviewed(exercise) ? 'reviewed' : 'pending';
-        li.className = `exercise-nav-item ${exercise.id === activeId ? 'active' : ''} ${reviewClass}`.trim();
+        const blindClass = blindStatusOf(exercise) === 'mismatch' ? 'blind-mismatch' : '';
+        li.className = `exercise-nav-item ${exercise.id === activeId ? 'active' : ''} ${reviewClass} ${blindClass}`.replace(/\s+/g, ' ').trim();
         li.innerHTML = `
             <i class="ph ${iconByType(exercise.type)}"></i>
             <div>
                 <div>${t('editor.exercise')} ${index + 1}</div>
-                <div class="type">${exercise.type || '-'}</div>
+                <div class="type">${typeLabel(exercise.type)}</div>
                 <div class="review-badge">${isReviewed(exercise) ? t('editor.reviewed') : t('editor.pendingReview')}</div>
+                ${blindBadgeHtml(exercise)}
             </div>
         `;
         li.addEventListener('click', () => onSelect(exercise.id));
@@ -226,7 +310,7 @@ function renderDetailHeader(container, exercise, index) {
 
     const type = document.createElement('span');
     type.className = 'exercise-type';
-    type.textContent = exercise.type || '-';
+    type.textContent = typeLabel(exercise.type);
 
     const nav = document.createElement('div');
     nav.style.display = 'inline-flex';
@@ -236,6 +320,7 @@ function renderDetailHeader(container, exercise, index) {
     nav.innerHTML = `
         <button type="button" id="btn-prev-ex" class="btn btn-outline" style="padding:4px 8px; font-size:0.78rem;">◀ ${t('editor.previous')}</button>
         <button type="button" id="btn-next-ex" class="btn btn-outline" style="padding:4px 8px; font-size:0.78rem;">${t('editor.next')} ▶</button>
+        ${isBlindCheckable(exercise) ? `<button type="button" id="btn-blind-check" class="btn btn-outline" style="padding:4px 8px; font-size:0.78rem;"><i class="ph ph-detective"></i> ${t('blind.checkOne')}</button>` : ''}
         <button type="button" id="btn-toggle-reviewed" class="btn btn-outline" style="padding:4px 8px; font-size:0.78rem;">${reviewed ? t('editor.markPending') : t('editor.markReviewed')}</button>
         <button type="button" id="btn-delete-ex" class="btn btn-outline btn-danger-soft" style="padding:4px 8px; font-size:0.78rem;">${t('editor.deleteExercise')}</button>
     `;
@@ -889,15 +974,16 @@ function createExecutiveLayer(exercise) {
     grid.innerHTML = `
         <div class="executive-item"><span>${t('editor.executiveAlignment')}</span><strong>${data.alignmentStatus}</strong></div>
         <div class="executive-item"><span>${t('editor.executiveBloom')}</span><strong>${data.bloom || '-'}</strong></div>
-        <div class="executive-item"><span>${t('editor.executiveType')}</span><strong>${data.type || '-'}</strong></div>
+        <div class="executive-item"><span>${t('editor.executiveType')}</span><strong>${typeLabel(data.type)}</strong></div>
         <div class="executive-item"><span>${t('editor.executiveDifficulty')}</span><strong>${data.difficulty || '-'}</strong></div>
         <div class="executive-item"><span>${t('editor.executiveRisks')}</span><strong>${data.risksText}</strong></div>
         <div class="executive-item"><span>${t('editor.executiveCompliance')}</span><strong>${data.complianceStatus}</strong></div>
         <div class="executive-item"><span>${t('editor.executiveHumanReview')}</span><strong>${data.humanReviewRequired}</strong></div>
     `;
 
+    // Confianza autodeclarada por el modelo: solo en el perfil investigador.
     const confidence = document.createElement('div');
-    confidence.className = 'confidence-widget';
+    confidence.className = 'confidence-widget research-only';
     confidence.innerHTML = `
         <span>${t('editor.executiveConfidence')}</span>
         <div class="confidence-track"><div class="confidence-fill" style="width:${Math.round(data.confidence * 100)}%"></div></div>
@@ -961,8 +1047,8 @@ function createNarrativeLayer(exercise) {
         ${t('editor.narrativeLine1', { prompt: prompt || '-', bloom: bloom || '-' })}<br>
         ${t('editor.narrativeLine2', { risk: risk || t('editor.notReported') })}<br>
         ${t('editor.narrativeLine3', { mitigation: mitigation || t('editor.notReported') })}<br>
-        ${t('editor.narrativeLine4', { explanation: explanation || t('editor.notAvailable') })}<br>
-        ${t('editor.narrativeLine5', { confidence: confidenceLabel })}
+        ${t('editor.narrativeLine4', { explanation: explanation || t('editor.notAvailable') })}
+        <span class="research-only"><br>${t('editor.narrativeLine5', { confidence: confidenceLabel })}</span>
     `;
     section.appendChild(narrative);
     return section;
@@ -972,7 +1058,9 @@ function createReadableLine(label, value) {
     const p = document.createElement('p');
     p.className = 'technical-readable-line';
     const clean = String(value ?? '').trim();
-    p.innerHTML = `<strong>${label}:</strong> ${clean || t('editor.notAvailable')}`;
+    // En la vista de lectura sobra la indicación de edición «(separadas por ;)».
+    const readableLabel = String(label || '').replace(/\s*\((separad[oa]s por ;|separated by ;)\)/i, '');
+    p.innerHTML = `<strong>${readableLabel}:</strong> ${clean || t('editor.notAvailable')}`;
     return p;
 }
 
@@ -997,63 +1085,151 @@ function createReadableCard(title, hint, lines) {
     return card;
 }
 
+function joinList(value) {
+    return Array.isArray(value) ? value.filter(Boolean).join('; ') : String(value || '');
+}
+
+function formatDateTime(value) {
+    const time = Date.parse(String(value || ''));
+    if (!Number.isFinite(time)) {
+        return '';
+    }
+    return new Date(time).toLocaleString(undefined, { dateStyle: 'short', timeStyle: 'short' });
+}
+
+// Resultado de la resolución a ciegas, con su explicación para el docente.
+function createBlindCheckCard(exercise) {
+    const card = document.createElement('article');
+    const status = blindStatusOf(exercise);
+    card.className = `summary-card blind-check-card blind-card-${status}`;
+    const check = exercise?.checks?.blind_solve || {};
+
+    const heading = document.createElement('h5');
+    heading.className = 'technical-group-title';
+    heading.innerHTML = `<i class="ph ph-detective"></i> ${t('blind.cardTitle')}`;
+    card.appendChild(heading);
+
+    const hint = document.createElement('p');
+    hint.className = 'technical-group-hint';
+    hint.textContent = status === 'not_applicable' ? t('blind.notApplicableHint') : t('blind.cardHint');
+    card.appendChild(hint);
+
+    if (status !== 'not_applicable') {
+        const line = document.createElement('p');
+        line.className = 'blind-check-status';
+        line.innerHTML = `<span class="blind-badge blind-${status}">${t(`blind.status_${status}`)}</span> ${t(`blind.explain_${status}`)}`;
+        card.appendChild(line);
+        if (check.status && status !== 'unchecked') {
+            const box = document.createElement('div');
+            box.className = 'technical-readable-box';
+            box.appendChild(createReadableLine(t('blind.modelAnswer'), check.answer || '-'));
+            box.appendChild(createReadableLine(t('blind.keyAnswer'), readableKey(exercise) || '-'));
+            box.appendChild(createReadableLine(t('blind.checkedWith'), `${check.model || '-'} · ${formatDateTime(check.checked_at) || '-'}`));
+            card.appendChild(box);
+        }
+    }
+    return card;
+}
+
+function createChecklistStatusCard(exercise) {
+    const checklist = exercise?.review?.checklist;
+    const lines = REVIEW_CHECKLIST_KEYS.map((key) => {
+        const done = checklist?.[key] === true;
+        return `<li class="${done ? 'done' : 'todo'}"><i class="ph ${done ? 'ph-check-square' : 'ph-square'}"></i> ${t(`review.check_${key}`)}</li>`;
+    }).join('');
+    const card = document.createElement('article');
+    card.className = 'summary-card technical-readable-card checklist-status-card';
+    const when = checklist?.checked_at ? formatDateTime(checklist.checked_at) : '';
+    card.innerHTML = `
+        <h5 class="technical-group-title"><i class="ph ph-user-check"></i> ${t('review.cardTitle')}</h5>
+        <p class="technical-group-hint">${isReviewed(exercise) && when ? t('review.cardDoneAt', { date: when }) : t('review.cardPending')}</p>
+        <ul class="checklist-status-list">${lines}</ul>
+    `;
+    return card;
+}
+
 function createTechnicalLayer(exercise) {
     const wrapper = document.createElement('section');
     wrapper.className = 'technical-details';
 
-    const title = document.createElement('h4');
-    title.className = 'technical-title';
-    title.innerHTML = `<i class="ph ph-file-code"></i> ${t('editor.technicalLayerTitle')}`;
-    wrapper.appendChild(title);
+    // 1) Comprobaciones externas: lo que no depende de lo que el modelo dice de sí mismo.
+    const externalTitle = document.createElement('h4');
+    externalTitle.className = 'technical-title external-title';
+    externalTitle.innerHTML = `<i class="ph ph-seal-check"></i> ${t('editor.externalChecksTitle')}`;
+    wrapper.appendChild(externalTitle);
+    const externalGroups = document.createElement('div');
+    externalGroups.className = 'technical-groups';
+    externalGroups.appendChild(createBlindCheckCard(exercise));
+    externalGroups.appendChild(createChecklistStatusCard(exercise));
+    wrapper.appendChild(externalGroups);
+
+    // 2) Declarado por la IA: autoexplicación, que no prueba que el ejercicio sea correcto.
+    const declared = document.createElement('section');
+    declared.className = 'declared-by-ai';
+    declared.innerHTML = `
+        <h4 class="technical-title declared-title"><i class="ph ph-robot"></i> ${t('editor.declaredTitle')}</h4>
+        <p class="declared-note"><i class="ph ph-warning-circle"></i> ${t('editor.declaredNote')}</p>
+    `;
 
     const groups = document.createElement('div');
     groups.className = 'technical-groups';
 
-    const sourceRefs = Array.isArray(safeGet(exercise, 'xai.content_selection.source_refs', []))
-        ? safeGet(exercise, 'xai.content_selection.source_refs', []).join('; ')
-        : '';
-    const risks = Array.isArray(safeGet(exercise, 'xai.fairness_and_risk.potential_biases', []))
-        ? safeGet(exercise, 'xai.fairness_and_risk.potential_biases', []).join('; ')
-        : '';
-    const mitigations = Array.isArray(safeGet(exercise, 'xai.fairness_and_risk.mitigations', []))
-        ? safeGet(exercise, 'xai.fairness_and_risk.mitigations', []).join('; ')
-        : '';
-
     groups.appendChild(createReadableCard(
-        t('editor.technicalGroupRationaleTitle'),
-        t('editor.technicalGroupRationaleHint'),
+        t('editor.declaredJustificationTitle'),
+        t('editor.declaredJustificationHint'),
         [
             createReadableLine(t('editor.whyExercise'), safeGet(exercise, 'xai.why_this_exercise', '')),
             createReadableLine(t('editor.whyContent'), safeGet(exercise, 'xai.content_selection.why_this_content', '')),
-            createReadableLine(t('editor.sourceRefs'), sourceRefs),
-            createReadableLine(t('editor.risks'), risks),
-            createReadableLine(t('editor.mitigations'), mitigations),
-            createReadableLine(t('editor.qualityTargetAudience'), safeGet(exercise, 'xai.quality_of_explanation.target_audience', '')),
-            createReadableLine(t('editor.qualityClarityLevel'), safeGet(exercise, 'xai.quality_of_explanation.clarity_level', '')),
+            createReadableLine(t('editor.whyType'), safeGet(exercise, 'xai.design_rationale.why_this_type', '')),
+            createReadableLine(t('editor.whyDistractors'), safeGet(exercise, 'xai.design_rationale.why_this_distractors', '')),
+            createReadableLine(t('editor.sourceRefs'), joinList(safeGet(exercise, 'xai.content_selection.source_refs', [])))
+        ]
+    ));
+
+    groups.appendChild(createReadableCard(
+        t('editor.declaredCounterfactualTitle'),
+        t('editor.declaredCounterfactualHint'),
+        [
+            createReadableLine(t('editor.counterfactualCondition'), safeGet(exercise, 'xai.counterfactual.condition', '')),
+            createReadableLine(t('editor.counterfactualChange'), safeGet(exercise, 'xai.counterfactual.expected_change', ''))
+        ]
+    ));
+
+    groups.appendChild(createReadableCard(
+        t('editor.declaredRisksTitle'),
+        t('editor.declaredRisksHint'),
+        [
+            createReadableLine(t('editor.risks'), joinList(safeGet(exercise, 'xai.fairness_and_risk.potential_biases', []))),
+            createReadableLine(t('editor.mitigations'), joinList(safeGet(exercise, 'xai.fairness_and_risk.mitigations', [])))
+        ]
+    ));
+
+    const limitationsLines = [
+        createReadableLine(t('editor.limitations'), joinList(safeGet(exercise, 'xai.uncertainty.limitations', [])))
+    ];
+    const confidenceLine = createReadableLine(t('editor.confidence'), safeGet(exercise, 'xai.uncertainty.confidence', ''));
+    confidenceLine.classList.add('research-only');
+    limitationsLines.push(confidenceLine);
+    groups.appendChild(createReadableCard(
+        t('editor.declaredLimitationsTitle'),
+        t('editor.declaredLimitationsHint'),
+        limitationsLines
+    ));
+
+    groups.appendChild(createReadableCard(
+        t('editor.declaredOversightTitle'),
+        t('editor.declaredOversightHint'),
+        [
+            createReadableLine(t('editor.reviewProtocol'), safeGet(exercise, 'xai.human_oversight.review_protocol', '')),
+            createReadableLine(t('editor.teacherActionOnRisk'), safeGet(exercise, 'xai.human_oversight.teacher_action_on_risk', '')),
+            createReadableLine(t('editor.overridePolicy'), safeGet(exercise, 'xai.human_oversight.override_policy', '')),
             createReadableLine(t('editor.qualityActionableFeedback'), safeGet(exercise, 'xai.quality_of_explanation.actionable_feedback', '')),
             createReadableLine(t('editor.qualityAdaptationNotes'), safeGet(exercise, 'xai.quality_of_explanation.adaptation_notes', ''))
         ]
     ));
 
-    const limitations = Array.isArray(safeGet(exercise, 'xai.uncertainty.limitations', []))
-        ? safeGet(exercise, 'xai.uncertainty.limitations', []).join('; ')
-        : '';
-
-    groups.appendChild(createReadableCard(
-        t('editor.technicalGroupControlTitle'),
-        t('editor.technicalGroupControlHint'),
-        [
-            createReadableLine(t('editor.counterfactualCondition'), safeGet(exercise, 'xai.counterfactual.condition', '')),
-            createReadableLine(t('editor.counterfactualChange'), safeGet(exercise, 'xai.counterfactual.expected_change', '')),
-            createReadableLine(t('editor.reviewProtocol'), safeGet(exercise, 'xai.human_oversight.review_protocol', '')),
-            createReadableLine(t('editor.teacherActionOnRisk'), safeGet(exercise, 'xai.human_oversight.teacher_action_on_risk', '')),
-            createReadableLine(t('editor.overridePolicy'), safeGet(exercise, 'xai.human_oversight.override_policy', '')),
-            createReadableLine(t('editor.confidence'), safeGet(exercise, 'xai.uncertainty.confidence', '')),
-            createReadableLine(t('editor.limitations'), limitations)
-        ]
-    ));
-
-    wrapper.appendChild(groups);
+    declared.appendChild(groups);
+    wrapper.appendChild(declared);
 
     const traceBox = document.createElement('div');
     traceBox.className = 'technical-trace';
@@ -1067,6 +1243,86 @@ function createTechnicalLayer(exercise) {
     wrapper.appendChild(traceBox);
 
     return wrapper;
+}
+
+function createReviewChecklistPanel(exercise, onConfirm, onCancel) {
+    const panel = document.createElement('div');
+    panel.className = 'review-checklist-panel';
+    panel.id = 'review-checklist-panel';
+    const mismatch = blindStatusOf(exercise) === 'mismatch';
+    panel.innerHTML = `
+        <strong class="review-checklist-title"><i class="ph ph-list-checks"></i> ${t('review.panelTitle')}</strong>
+        <p class="hint">${t('review.panelHint')}</p>
+        ${mismatch ? `<p class="review-checklist-alert"><i class="ph ph-warning"></i> ${t('review.mismatchAlert')}</p>` : ''}
+        ${REVIEW_CHECKLIST_KEYS.map((key) => `
+            <label class="review-checklist-item">
+                <input type="checkbox" data-check="${key}">
+                <span>${t(`review.check_${key}`)}</span>
+            </label>`).join('')}
+        <div class="review-checklist-actions">
+            <button type="button" class="btn btn-primary" id="btn-confirm-review" disabled>${t('review.confirm')}</button>
+            <button type="button" class="btn btn-outline" id="btn-cancel-review">${t('review.cancel')}</button>
+        </div>
+    `;
+    const boxes = Array.from(panel.querySelectorAll('input[data-check]'));
+    const confirm = panel.querySelector('#btn-confirm-review');
+    const sync = () => {
+        confirm.disabled = !boxes.every((box) => box.checked);
+    };
+    boxes.forEach((box) => box.addEventListener('change', sync));
+    confirm.addEventListener('click', () => {
+        if (!boxes.every((box) => box.checked)) {
+            return;
+        }
+        onConfirm(Object.fromEntries(boxes.map((box) => [box.dataset.check, box.checked])));
+    });
+    panel.querySelector('#btn-cancel-review').addEventListener('click', onCancel);
+    return panel;
+}
+
+function createManualBlindPanel(exercises, onApplied, onClose) {
+    const panel = document.createElement('div');
+    panel.className = 'blind-manual-panel';
+    panel.id = 'blind-manual-panel';
+    panel.innerHTML = `
+        <strong class="blind-manual-title"><i class="ph ph-detective"></i> ${t('blind.manualTitle', { count: manualBlind.ids.length })}</strong>
+        <p class="hint">${t('blind.manualHint')}</p>
+        <textarea class="json-input blind-manual-prompt" readonly spellcheck="false"></textarea>
+        <div class="panel-actions">
+            <button type="button" class="btn btn-outline" id="btn-blind-copy"><i class="ph ph-copy"></i> ${t('actions.copyPrompt')}</button>
+        </div>
+        <label class="field-label">${t('blind.manualPasteLabel')}</label>
+        <textarea class="json-input blind-manual-response" spellcheck="false" placeholder='{"answers": {...}}'></textarea>
+        <div class="panel-actions">
+            <button type="button" class="btn btn-primary" id="btn-blind-compare">${t('blind.compare')}</button>
+            <button type="button" class="btn btn-outline" id="btn-blind-close">${t('review.cancel')}</button>
+        </div>
+    `;
+    panel.querySelector('.blind-manual-prompt').value = manualBlind.prompt;
+    panel.querySelector('#btn-blind-copy').addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(manualBlind.prompt);
+            blindHandlers.notify(t('status.promptCopied'), 'success');
+        } catch {
+            blindHandlers.notify(t('status.promptCopyFailed'), 'warning');
+        }
+    });
+    panel.querySelector('#btn-blind-compare').addEventListener('click', () => {
+        const raw = String(panel.querySelector('.blind-manual-response').value || '').trim();
+        if (!raw) {
+            blindHandlers.notify(t('blind.manualEmpty'), 'warning');
+            return;
+        }
+        try {
+            const counts = applyManualBlindAnswer(exercises, raw);
+            manualBlind = null;
+            onApplied(counts);
+        } catch {
+            blindHandlers.notify(t('status.manualJsonParseError'), 'error');
+        }
+    });
+    panel.querySelector('#btn-blind-close').addEventListener('click', onClose);
+    return panel;
 }
 
 function createValidationSection(dataBundle, selectedIndex) {
@@ -1262,18 +1518,66 @@ export function renderExerciseEditor(elements, dataBundle, onDataChange) {
 
     if (toggleReviewedBtn) {
         toggleReviewedBtn.addEventListener('click', () => {
-            const nextReviewed = !isReviewed(selectedExercise);
-            selectedExercise.reviewed = nextReviewed;
-            if (nextReviewed) {
+            if (isReviewed(selectedExercise)) {
+                // Volver a pendiente borra la lista: habrá que repetirla.
+                selectedExercise.reviewed = false;
+                selectedExercise.review = {};
+                checklistOpenFor = null;
+                onDataChange(false);
+                return;
+            }
+            checklistOpenFor = checklistOpenFor === selectedExercise.id ? null : selectedExercise.id;
+            onDataChange(true);
+        });
+    }
+
+    const blindCheckBtn = elements.exerciseDetailHeader.querySelector('#btn-blind-check');
+    if (blindCheckBtn) {
+        blindCheckBtn.addEventListener('click', async () => {
+            blindCheckBtn.disabled = true;
+            try {
+                await requestBlindCheck([selectedExercise], () => onDataChange(true));
+            } finally {
+                blindCheckBtn.disabled = false;
+            }
+        });
+    }
+
+    if (checklistOpenFor === selectedExercise?.id && !isReviewed(selectedExercise)) {
+        elements.exerciseDetailHeader.appendChild(createReviewChecklistPanel(
+            selectedExercise,
+            (answers) => {
+                const now = new Date().toISOString();
+                selectedExercise.reviewed = true;
+                selectedExercise.review = { checklist: { ...answers, checked_at: now } };
                 if (!selectedExercise.review_audit || typeof selectedExercise.review_audit !== 'object' || Array.isArray(selectedExercise.review_audit)) {
                     selectedExercise.review_audit = {};
                 }
                 if (!String(selectedExercise.review_audit.reviewed_at || '').trim()) {
-                    selectedExercise.review_audit.reviewed_at = new Date().toISOString();
+                    selectedExercise.review_audit.reviewed_at = now;
                 }
+                checklistOpenFor = null;
+                onDataChange(false);
+            },
+            () => {
+                checklistOpenFor = null;
+                onDataChange(true);
             }
-            onDataChange(false);
-        });
+        ));
+    }
+
+    if (manualBlind && manualBlind.ids.some((id) => exercises.some((exercise) => exercise.id === id))) {
+        elements.exerciseDetailHeader.appendChild(createManualBlindPanel(
+            exercises,
+            (counts) => {
+                blindHandlers.notify(t('blind.summary', counts), counts.mismatch > 0 ? 'warning' : 'success');
+                onDataChange(false);
+            },
+            () => {
+                manualBlind = null;
+                onDataChange(true);
+            }
+        ));
     }
 
     if (deleteExerciseBtn) {
@@ -1331,6 +1635,9 @@ export function renderExerciseEditor(elements, dataBundle, onDataChange) {
     const exerciseDesignSection = createSection(t('editor.sectionExerciseDesign'), 'ph-pencil-ruler', 'section-exercise-design');
     const exerciseDesignStack = document.createElement('div');
     exerciseDesignStack.className = 'exercise-design-stack';
+    if (isBlindCheckable(selectedExercise)) {
+        exerciseDesignStack.appendChild(createBlindCheckCard(selectedExercise));
+    }
     exerciseDesignStack.appendChild(coreSection);
     exerciseDesignStack.appendChild(interactionSection);
     exerciseDesignStack.appendChild(reviewAuditSection);

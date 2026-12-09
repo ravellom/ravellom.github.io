@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="../../assets/css/recuedu.css">
     <link rel="stylesheet" href="../../assets/css/recuedu-topbar.css">
     <link rel="stylesheet" href="../../assets/css/app-trust-bar.css">
-    <link rel="stylesheet" href="style.css?v=20261209-02">
+    <link rel="stylesheet" href="style.css?v=20261210-01">
 </head>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -98,11 +98,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <label class="field-label" for="model-select" data-i18n="ui.model">Modelo</label>
             <select id="model-select" class="control-select" aria-label="Seleccionar modelo">
+                <option value="gemini-2.5-flash">Gemini 2.5 Flash (Rápido)</option>
                 <option value="gemini-2.5-flash-lite">Gemini 2.5 Flash-Lite</option>
                 <option value="gemini-2.5-pro">Gemini 2.5 Pro</option>
+                <option value="gemini-3.8-flash">Gemini 3.8 Flash</option>
+                <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite</option>
+                <option value="gemini-3.1-pro-preview">Gemini 3.1 Pro Preview (Más potente)</option>
+            </select>
+            <label class="field-label" for="check-model-select" data-i18n="ui.checkModel">Modelo para comprobar respuestas</label>
+            <select id="check-model-select" class="control-select" aria-label="Modelo para comprobar respuestas">
+                <option value="" data-i18n="ui.checkModelSame">El mismo que para generar</option>
                 <option value="gemini-2.5-flash">Gemini 2.5 Flash (Rápido)</option>
-                <option value="gemini-3-flash-preview">Gemini 3 Flash Preview</option>
-                <option value="gemini-3-pro-preview">Gemini 3 Pro Preview (Más potente)</option>
+                <option value="gemini-2.5-flash-lite">Gemini 2.5 Flash-Lite</option>
+                <option value="gemini-2.5-pro">Gemini 2.5 Pro</option>
+                <option value="gemini-3.8-flash">Gemini 3.8 Flash</option>
+                <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite</option>
+                <option value="gemini-3.1-pro-preview">Gemini 3.1 Pro Preview (Más potente)</option>
             </select>
             <label class="field-label" for="provider-mode" data-i18n="ui.providerMode">Provider mode</label>
             <select id="provider-mode" class="control-select" aria-label="Provider mode">
@@ -237,6 +248,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <span id="exercise-count-badge" class="exercise-count-badge">0</span>
                             </div>
                             <input id="exercise-search" class="mini-input" type="text" data-i18n-placeholder="ui.searchExercise" placeholder="Buscar ejercicio...">
+                            <button id="btn-blind-check-all" type="button" class="btn btn-outline btn-blind-all"><i class="ph ph-detective"></i> <span data-i18n="actions.blindCheckAll">Comprobar todos</span></button>
                             <ul id="exercise-nav-list" class="exercise-nav-list"></ul>
                         </aside>
 
@@ -322,7 +334,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </main>
 
     <script src="../eje-shared/exercise-engine.js?v=20260221-01"></script>
-    <script type="module" src="app.js?v=20261209-02"></script>
+    <script type="module" src="app.js?v=20261210-01"></script>
     <script src="../../assets/js/app-version.js"></script>
     <script src="../../assets/js/app-trust-bar.js"></script>
     <script>
@@ -330,7 +342,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         const sharedMeta = (window.RecuEduAppMeta && window.RecuEduAppMeta.shared) || {};
         window.initAppTrustBar({
             appName: "EduXAI Studio",
-            version: appMeta.version || "v0.12.0-beta",
+            version: appMeta.version || "v0.13.0-beta",
             updated: appMeta.updated || "2026-12-09",
             locale: document.documentElement.lang || "en",
             termsUrl: "../../assets/legal/terms-short.html",

@@ -2,6 +2,20 @@
 
 This changelog tracks key milestones for **EduXAI Studio** and **EduXAI-Visor**.
 
+## v0.13.0-beta (2026-12-10) - External checks instead of self-explanations
+
+A model's self-explanation does not prove its output is correct, so trust should rest on external checks that cost less than redoing the task.
+
+1. **Declared by the AI:** in the "Why and limits (XAI)" tab, rationale, counterfactual, risks, limitations and proposed oversight are grouped under "Declared by the AI (for teacher review)", with a note that this is self-reported. A new "External checks" block above it shows the blind-solve result and the teacher checklist.
+2. The numeric confidence (`xai.uncertainty.confidence`) is no longer shown in the Teacher profile (summary widget, narrative and XAI tab). It stays in the JSON and in the Teacher researcher profile. The validator no longer treats it as critical: a missing value is accepted and an out-of-range value is a warning.
+3. **Blind solve** for closed types (multiple_choice, true_false, ordering, matching, grouping): "Check answer" per exercise and "Check all" in the list. A separate call sends only the statement and shuffled options (no key, no `xai`, no scaffolding) at temperature 0 and asks for a JSON answer. The result is compared with the key and stored in `exercise.checks.blind_solve` (`status` match/mismatch/error, `model`, `answer`, `checked_at`, `signature`). The list and the exercise show "Matches", "Does not match, review the key" or "Not checked"; a mismatch is highlighted and raises a validation warning but does not block export. Editing the statement or options marks the check as stale.
+4. Optional **check model** selector, so the blind solve can use a different model from generation.
+5. **Manual mode** for blind solve: the app builds the prompt to paste into any AI chat and compares the pasted JSON answer.
+6. **Review checklist** required before "Mark reviewed": solved and key correct; distractors wrong and plausible; statement fits objective, level and difficulty. Stored in `exercise.review.checklist` with a timestamp; marking pending again clears it. Student export stays blocked while any exercise is pending.
+7. Spanish example project, loaded when the interface is in Spanish. The interface language now follows the browser on first visit and is remembered; the exercise output language follows the interface unless the teacher changes it.
+8. Translated leftovers: exercise type names in the list, header and summary; status messages are re-translated when the language changes.
+9. Model selector updated: Gemini 3 Pro Preview removed (shut down by Google); Gemini 3.8 Flash, 3.5 Flash-Lite and 3.1 Pro Preview added. Gemini 2.5 Flash remains the default.
+
 ## v0.12.0-beta (2026-12-09) - EduXAI Studio without UDL/DUA
 
 Simplified, teacher-centred version for the CIETEC 2026 keynote.

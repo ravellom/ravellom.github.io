@@ -3,11 +3,13 @@ import { normalizeXaiBundle } from './core/normalize-xai.js';
 import { validateXaiBundle } from './core/validators.js';
 import { EXERCISE_TYPES } from './core/exercise-types.js';
 import { exportTeacherProject, exportVisorPackage, exportScorm12Package } from './core/exporters.js';
-import { setLocale, t } from './i18n/index.js';
+import { setLocale, getLocale, t, retranslateText } from './i18n/index.js';
 import { getDomElements } from './ui/dom.js';
 import { applyI18n, renderValidationResult } from './ui/renderer.js';
-import { renderExerciseEditor } from './ui/exercise-editor.js';
+import { renderExerciseEditor, configureBlindCheck, requestBlindCheck } from './ui/exercise-editor.js';
 import exampleXaiBundle from './examples/example-xai.js';
+import exampleXaiBundleEs from './examples/example-xai-es.js';
+import { buildBlindSpec, buildBlindPrompt, buildBlindResult, pickAnswer } from './services/blind-check.js';
 import { buildXaiPrompt } from './services/prompt-builder.js';
 import { generateWithGemini, parseJsonSafe } from './services/gemini.js';
 import { importSummaryFile } from './services/file-import.js';
@@ -22,6 +24,10 @@ const EXERCISE_MEMORY_STORAGE_KEY = 'exe_builder_xai_exercise_memory';
 const INSIGHTS_DRAWER_OPEN_STORAGE_KEY = 'eduxai_studio_insights_drawer_open';
 const WORKSPACE_MODE_STORAGE_KEY = 'eduxai_studio_workspace_mode';
 const AUTOSAVE_DRAFT_STORAGE_KEY = 'eduxai_studio_autosave_draft_v1';
+const UI_LOCALE_STORAGE_KEY = 'eduxai_studio_ui_locale';
+const CHECK_MODEL_STORAGE_KEY = 'eduxai_studio_check_model';
+const EXERCISE_LANGUAGE_MANUAL_KEY = 'eduxai_studio_exercise_language_manual';
+const DEFAULT_MODEL = 'gemini-2.5-flash';
 const FEEDBACK_FORM_URL = 'https://forms.gle/NqZWPNXopq6YHJK7A';
 const MAX_EXERCISES = 10;
 const EXERCISE_MEMORY_MAX = 24;
@@ -514,7 +520,7 @@ function ensureRequiredRootFields(bundle, { locale, content, exerciseCount }) {
 function getDefaultTeacherConfig() {
     return {
         learning_objective: '',
-        exercise_language: 'en',
+        exercise_language: getLocale() === 'es' ? 'es' : 'en',
         bloom_level: 'understand',
         difficulty_level: 'medium',
         type_policy: 'locked'
@@ -1466,6 +1472,9 @@ function setupLeftPanelSections(elements) {
     secAi.body.appendChild(apiKeyHelp);
     if (labelModel) secAi.body.appendChild(labelModel);
     if (elements.modelSelect) secAi.body.appendChild(elements.modelSelect);
+    const labelCheckModel = panel.querySelector('label[for="check-model-select"]');
+    if (labelCheckModel) secAi.body.appendChild(labelCheckModel);
+    if (elements.checkModelSelect) secAi.body.appendChild(elements.checkModelSelect);
     if (labelProviderMode) secAi.body.appendChild(labelProviderMode);
     if (elements.providerMode) secAi.body.appendChild(elements.providerMode);
     if (manualAiPanel) secAi.body.appendChild(manualAiPanel);
@@ -2367,6 +2376,65 @@ async function handleGenerate(elements) {
     }
 }
 
+// Resolución a ciegas en modo directo: una llamada por ejercicio, sin clave ni bloque xai.
+async function runBlindCheckDirect(elements, exercises) {
+    const apiKey = elements.apiKeyInput.value.trim();
+    if (!apiKey) {
+        setStatus(elements, t('blind.needApiKey'), 'error');
+        return;
+    }
+    const model = String(elements.checkModelSelect?.value || '').trim() || elements.modelSelect.value || DEFAULT_MODEL;
+    const counts = { match: 0, mismatch: 0, error: 0 };
+    const locale = getLocale();
+    if (elements.btnBlindCheckAll) elements.btnBlindCheckAll.disabled = true;
+    try {
+        for (let index = 0; index < exercises.length; index += 1) {
+            const exercise = exercises[index];
+            setStatus(elements, t('blind.running', { current: index + 1, total: exercises.length, model }), 'info');
+            const spec = buildBlindSpec(exercise);
+            let result;
+            if (!spec) {
+                result = buildBlindResult(exercise, null, undefined, model);
+            } else {
+                try {
+                    const response = await generateWithGemini({
+                        apiKey,
+                        model,
+                        prompt: buildBlindPrompt([spec], locale),
+                        maxOutputTokens: 8192,
+                        timeoutMs: 60000,
+                        temperature: 0
+                    });
+                    result = buildBlindResult(exercise, spec, pickAnswer(response.parsed, spec, true), model);
+                } catch (error) {
+                    console.warn('Blind check failed:', error);
+                    result = { ...buildBlindResult(exercise, spec, undefined, model), answer: String(error?.message || '').slice(0, 160) };
+                }
+            }
+            exercise.checks = { ...(exercise.checks || {}), blind_solve: result };
+            counts[result.status] += 1;
+        }
+    } finally {
+        if (elements.btnBlindCheckAll) elements.btnBlindCheckAll.disabled = false;
+    }
+    const data = appState.data;
+    setState({ data, validation: validateXaiBundle(data, t) });
+    setStatus(elements, t('blind.summary', counts), counts.mismatch > 0 || counts.error > 0 ? 'warning' : 'success');
+}
+
+function detectInitialLocale() {
+    try {
+        const saved = localStorage.getItem(UI_LOCALE_STORAGE_KEY);
+        if (saved === 'es' || saved === 'en') {
+            return saved;
+        }
+    } catch {
+        // ignore storage failures
+    }
+    const browser = String(navigator.language || '').toLowerCase();
+    return browser.startsWith('es') ? 'es' : 'en';
+}
+
 function initializeApp() {
     try {
         LEGACY_STORAGE_KEYS.forEach((key) => localStorage.removeItem(key));
@@ -2374,7 +2442,7 @@ function initializeApp() {
         // ignore storage failures
     }
     const elements = getDomElements();
-    const initialLocale = setLocale('en');
+    const initialLocale = setLocale(detectInitialLocale());
     const initialWorkspaceMode = loadWorkspaceModeFromStorage();
     const promptTrace = '';
     const exerciseMemory = loadExerciseMemoryFromStorage();
@@ -2427,10 +2495,35 @@ function initializeApp() {
     if (savedApiKey) {
         elements.apiKeyInput.value = savedApiKey;
     }
-    if (savedModel) {
-        elements.modelSelect.value = savedModel;
-    } else {
-        elements.modelSelect.value = 'gemini-2.5-flash';
+    elements.modelSelect.value = savedModel || DEFAULT_MODEL;
+    if (!elements.modelSelect.value) {
+        // Modelo guardado ya retirado del selector: volver al predeterminado.
+        elements.modelSelect.value = DEFAULT_MODEL;
+    }
+    if (elements.checkModelSelect) {
+        elements.checkModelSelect.value = localStorage.getItem(CHECK_MODEL_STORAGE_KEY) || '';
+        if (elements.checkModelSelect.selectedIndex < 0) {
+            elements.checkModelSelect.value = '';
+        }
+        elements.checkModelSelect.addEventListener('change', () => {
+            localStorage.setItem(CHECK_MODEL_STORAGE_KEY, elements.checkModelSelect.value || '');
+        });
+    }
+    configureBlindCheck({
+        isManual: () => normalizeProviderMode(elements.providerMode?.value) === 'manual',
+        getLocale: () => getLocale(),
+        runDirect: (exercises) => runBlindCheckDirect(elements, exercises),
+        notify: (message, type = 'info') => setStatus(elements, message, type)
+    });
+    if (elements.btnBlindCheckAll) {
+        elements.btnBlindCheckAll.addEventListener('click', async () => {
+            const exercises = Array.isArray(appState.data?.exercises) ? appState.data.exercises : [];
+            if (exercises.length === 0) {
+                setStatus(elements, t('status.nothingToExport'), 'warning');
+                return;
+            }
+            await requestBlindCheck(exercises, () => setState({ data: appState.data }));
+        });
     }
     setProviderMode(elements, loadProviderModeFromStorage());
 
@@ -2444,7 +2537,18 @@ function initializeApp() {
     if (elements.singleExerciseType) {
         elements.singleExerciseType.value = EXERCISE_TYPES.includes(savedSingleType) ? savedSingleType : '';
     }
-    setTeacherConfigToDom(loadTeacherConfigFromStorage());
+    const startupConfig = loadTeacherConfigFromStorage();
+    let exerciseLanguageManual = false;
+    try {
+        exerciseLanguageManual = localStorage.getItem(EXERCISE_LANGUAGE_MANUAL_KEY) === '1';
+    } catch {
+        exerciseLanguageManual = false;
+    }
+    if (!exerciseLanguageManual) {
+        // Sin elección explícita del docente, el idioma de salida sigue al de la interfaz.
+        startupConfig.exercise_language = initialLocale;
+    }
+    setTeacherConfigToDom(startupConfig);
     if (elements.singleExerciseType) {
         elements.singleExerciseType.addEventListener('change', () => {
             const selectedType = String(elements.singleExerciseType.value || '').trim();
@@ -2501,9 +2605,25 @@ function initializeApp() {
             persistTeacherConfigFromDom();
         });
     }
+    if (elements.teacherExerciseLanguage) {
+        elements.teacherExerciseLanguage.addEventListener('change', () => {
+            try {
+                localStorage.setItem(EXERCISE_LANGUAGE_MANUAL_KEY, '1');
+            } catch {
+                // ignore storage failures
+            }
+            persistTeacherConfigFromDom();
+        });
+    }
 
     elements.languageSelect.addEventListener('change', () => {
+        const previousLocale = getLocale();
         const locale = setLocale(elements.languageSelect.value);
+        try {
+            localStorage.setItem(UI_LOCALE_STORAGE_KEY, locale);
+        } catch {
+            // ignore storage failures
+        }
         const currentMode = normalizeWorkspaceMode(appState.workspaceMode || loadWorkspaceModeFromStorage());
         const previousStatus = elements.statusMsg.textContent;
         const previousStatusClass = elements.statusMsg.className;
@@ -2533,12 +2653,23 @@ function initializeApp() {
             elements.singleExerciseType.value = EXERCISE_TYPES.includes(savedType) ? savedType : '';
         }
         setProviderMode(elements, loadProviderModeFromStorage());
-        setTeacherConfigToDom(loadTeacherConfigFromStorage());
+        // El idioma de salida de los ejercicios sigue al de la interfaz (se puede cambiar después).
+        const storedConfig = loadTeacherConfigFromStorage();
+        if ((locale === 'es' || locale === 'en') && storedConfig.exercise_language !== locale) {
+            storedConfig.exercise_language = locale;
+            try {
+                localStorage.setItem(TEACHER_CONFIG_STORAGE_KEY, JSON.stringify(storedConfig));
+                localStorage.removeItem(EXERCISE_LANGUAGE_MANUAL_KEY);
+            } catch {
+                // ignore storage failures
+            }
+        }
+        setTeacherConfigToDom(storedConfig);
         refreshRecoverDraftUi(elements);
         updateDerivedViews(elements, appState.data, appState.validation, appState.promptTrace);
         applyWorkspaceMode(elements, currentMode);
         elements.statusMsg.className = previousStatusClass;
-        elements.statusMsg.textContent = previousStatus || t('ui.noItems');
+        elements.statusMsg.textContent = retranslateText(previousStatus, previousLocale) || t('ui.noItems');
     });
 
     elements.workspaceModeSelect?.addEventListener('change', () => {
@@ -2678,8 +2809,8 @@ function initializeApp() {
     });
 
     elements.btnLoadExample.addEventListener('click', () => {
-        applyBundle(elements, exampleXaiBundle);
-        setStatus(elements, t('status.fileLoaded'), 'success');
+        applyBundle(elements, getLocale() === 'es' ? exampleXaiBundleEs : exampleXaiBundle);
+        setStatus(elements, t('status.exampleLoaded'), 'success');
     });
 
     elements.btnExportProject.addEventListener('click', () => {

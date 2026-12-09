@@ -68,6 +68,37 @@
               "review_notes": { "type": "string" }
             }
           },
+          "review": {
+            "type": "object",
+            "description": "Lista de comprobación del docente antes de marcar como revisado (v0.13).",
+            "properties": {
+              "checklist": {
+                "type": "object",
+                "properties": {
+                  "solved": { "type": "boolean" },
+                  "distractors": { "type": "boolean" },
+                  "alignment": { "type": "boolean" },
+                  "checked_at": { "type": "string", "format": "date-time" }
+                }
+              }
+            }
+          },
+          "checks": {
+            "type": "object",
+            "description": "Comprobaciones externas (v0.13). blind_solve: resolución a ciegas por un modelo sin ver la clave.",
+            "properties": {
+              "blind_solve": {
+                "type": "object",
+                "properties": {
+                  "status": { "type": "string", "enum": ["match", "mismatch", "error"] },
+                  "model": { "type": "string" },
+                  "answer": { "type": "string" },
+                  "checked_at": { "type": "string", "format": "date-time" },
+                  "signature": { "type": "string" }
+                }
+              }
+            }
+          },
           "type": {
             "type": "string",
             "enum": [
@@ -201,7 +232,7 @@
               },
               "uncertainty": {
                 "type": "object",
-                "required": ["confidence", "limitations"],
+                "required": ["limitations"],
                 "properties": {
                   "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
                   "limitations": {
