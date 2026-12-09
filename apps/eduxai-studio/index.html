@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="../../assets/css/recuedu.css">
     <link rel="stylesheet" href="../../assets/css/recuedu-topbar.css">
     <link rel="stylesheet" href="../../assets/css/app-trust-bar.css">
-    <link rel="stylesheet" href="style.css?v=20260222-06">
+    <link rel="stylesheet" href="style.css?v=20261209-02">
 </head>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -139,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <div class="type-plan-box">
                 <label class="field-label" for="single-exercise-type" data-i18n="ui.singleTypeTitle">Exercise type (required)</label>
-                <p class="type-plan-help" data-i18n="ui.singleTypeHelp">Generate one exercise core per request. UDL can add up to 3 variants of this same type.</p>
+                <p class="type-plan-help" data-i18n="ui.singleTypeHelp">Generates one exercise per request. Repeat to add more to the project.</p>
                 <select id="single-exercise-type" class="control-select" aria-label="Exercise type">
                     <option value="" data-i18n="ui.singleTypePlaceholder">Select one type...</option>
                     <option value="multiple_choice" data-i18n="types.multiple_choice">Multiple choice</option>
@@ -184,12 +184,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </select>
                     </div>
                 </div>
-                <label class="field-label" for="teacher-type-policy" data-i18n="ui.typePolicyLabel">UDL type policy</label>
-                <select id="teacher-type-policy" class="control-select">
-                    <option value="locked" selected data-i18n="ui.typePolicyLocked">Locked: all variants keep the same type</option>
-                    <option value="equivalent" data-i18n="ui.typePolicyEquivalent">Equivalent: allow pedagogically equivalent types</option>
-                </select>
-                <p class="type-plan-help" data-i18n="ui.teacherLockedHelp">Objective, Bloom and difficulty are teacher-locked invariants across UDL variants.</p>
+                <p class="type-plan-help" data-i18n="ui.teacherLockedHelp">Objective, Bloom and difficulty are teacher-locked invariants: the AI cannot change them.</p>
             </div>
 
             <label class="field-label" for="content-input" data-i18n="ui.content">Content or summary</label>
@@ -327,7 +322,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </main>
 
     <script src="../eje-shared/exercise-engine.js?v=20260221-01"></script>
-    <script type="module" src="app.js?v=20260227-44"></script>
+    <script type="module" src="app.js?v=20261209-02"></script>
     <script src="../../assets/js/app-version.js"></script>
     <script src="../../assets/js/app-trust-bar.js"></script>
     <script>
@@ -335,8 +330,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         const sharedMeta = (window.RecuEduAppMeta && window.RecuEduAppMeta.shared) || {};
         window.initAppTrustBar({
             appName: "EduXAI Studio",
-            version: appMeta.version || "v0.11.1-beta",
-            updated: appMeta.updated || "2026-02-27",
+            version: appMeta.version || "v0.12.0-beta",
+            updated: appMeta.updated || "2026-12-09",
             locale: document.documentElement.lang || "en",
             termsUrl: "../../assets/legal/terms-short.html",
             dataUrl: "../../assets/legal/data-policy-short.html",

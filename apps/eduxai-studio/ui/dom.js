@@ -24,7 +24,6 @@ export function getDomElements() {
         teacherExerciseLanguage: document.getElementById('teacher-exercise-language'),
         teacherBloomLevel: document.getElementById('teacher-bloom-level'),
         teacherDifficultyLevel: document.getElementById('teacher-difficulty-level'),
-        teacherTypePolicy: document.getElementById('teacher-type-policy'),
         contentInput: document.getElementById('content-input'),
         summaryFile: document.getElementById('summary-file'),
         projectFile: document.getElementById('project-file'),

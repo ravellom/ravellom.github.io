@@ -2,6 +2,21 @@
 
 This changelog tracks key milestones for **EduXAI Studio** and **EduXAI-Visor**.
 
+## v0.12.0-beta (2026-12-09) - EduXAI Studio without UDL/DUA
+
+Simplified, teacher-centred version for the CIETEC 2026 keynote.
+
+1. **UDL/DUA removed** from EduXAI Studio: no DUA section in the left panel, no UDL type policy, no variant delivery mode, no DUA insights block, no variant pills or core grouping in the exercise list.
+2. AI prompts (generation and repair) no longer mention DUA/UDL or request `dua` fields. One exercise is generated per request, always with the teacher-selected type.
+3. Schema and validators no longer define or require `dua`, `generation_context.dua_enabled` or `generation_context.dua_profile`. Older projects that still contain them load normally: the fields are dropped when the project is normalized.
+4. Student package (Visor/SCORM) exports every exercise with `delivery.variant_policy = "single_fixed"` and no `udl_cores` (package schema 1.2.0). EduXAI-Visor still reads older packages.
+5. Teacher invariants kept and made more visible: learning objective, Bloom level and difficulty are locked by the teacher; the pedagogical summary shows a 3-row invariants table across the whole project.
+6. Student results insights now group by exercise type and by exercise instead of UDL label/core.
+7. Example project rewritten without UDL variants; help pages updated.
+8. **Mandatory human review**: student export (Visor and SCORM) is blocked while any exercise is still pending review. The validation summary and the status bar now say how many exercises still need review.
+9. The XAI "why and limits" tab (rationale, risks, counterfactual, uncertainty, human oversight) is now visible in the Teacher profile; the generation trace (model, prompt_id, timestamp) stays in the Teacher researcher profile.
+10. Spanish interface texts and help now use proper accents; validation "no issues" panel shown in green.
+
 ## v0.11.1-beta (2026-02-27)
 
 1. Workspace profiles simplified to two roles: **Teacher** and **Teacher researcher** (with legacy mode compatibility mapping).

@@ -127,54 +127,30 @@ function uniqueNormalized(values) {
     return [...new Set(normalized)];
 }
 
+// Invariantes fijados por el docente (objetivo, Bloom, dificultad): deben ser
+// iguales en todos los ejercicios del proyecto.
 function createInvariantsMatrix(selectedExercise, allExercises) {
-    const coreId = getCoreId(selectedExercise);
-    const variants = (Array.isArray(allExercises) ? allExercises : [])
-        .filter((exercise) => getCoreId(exercise) === coreId);
-    const sample = variants[0] || selectedExercise || {};
+    const exercises = Array.isArray(allExercises) && allExercises.length > 0 ? allExercises : [selectedExercise || {}];
 
-    const objectiveValues = uniqueNormalized(variants.map((exercise) => safeGet(exercise, 'xai.pedagogical_alignment.learning_objective', '')));
-    const bloomValues = uniqueNormalized(variants.map((exercise) => safeGet(exercise, 'xai.pedagogical_alignment.bloom_level', '')));
-    const difficultyValues = uniqueNormalized(variants.map((exercise) => safeGet(exercise, 'xai.pedagogical_alignment.difficulty_level', '')));
-    const coreStatementValues = uniqueNormalized(variants.map((exercise) => safeGet(exercise, 'dua.core_statement', '')));
-
-    const baseType = String(sample?.type || '').trim();
-    const representationOrEngagement = variants.filter((exercise) => {
-        const label = String(safeGet(exercise, 'dua.label', '')).trim();
-        return label === 'DUA-Representacion' || label === 'DUA-Implicacion' || !label;
-    });
-    const repImpTypes = uniqueNormalized(representationOrEngagement.map((exercise) => exercise?.type));
+    const objectiveValues = uniqueNormalized(exercises.map((exercise) => safeGet(exercise, 'xai.pedagogical_alignment.learning_objective', '')));
+    const bloomValues = uniqueNormalized(exercises.map((exercise) => safeGet(exercise, 'xai.pedagogical_alignment.bloom_level', '')));
+    const difficultyValues = uniqueNormalized(exercises.map((exercise) => safeGet(exercise, 'xai.pedagogical_alignment.difficulty_level', '')));
 
     const rows = [
         {
             name: t('editor.matrixObjective'),
             locked: objectiveValues[0] || '-',
-            allowed: t('editor.matrixAllowedNone'),
             stable: objectiveValues.length <= 1
         },
         {
             name: t('editor.matrixBloom'),
             locked: labelBloom(bloomValues[0] || '-'),
-            allowed: t('editor.matrixAllowedNone'),
             stable: bloomValues.length <= 1
         },
         {
             name: t('editor.matrixDifficulty'),
             locked: labelDifficulty(difficultyValues[0] || '-'),
-            allowed: t('editor.matrixAllowedNone'),
             stable: difficultyValues.length <= 1
-        },
-        {
-            name: t('editor.matrixCoreStatement'),
-            locked: coreStatementValues[0] || '-',
-            allowed: t('editor.matrixAllowedNone'),
-            stable: coreStatementValues.length <= 1
-        },
-        {
-            name: t('editor.matrixType'),
-            locked: baseType || '-',
-            allowed: t('editor.matrixTypeAllowed'),
-            stable: repImpTypes.length <= 1 && (!repImpTypes[0] || repImpTypes[0] === baseType)
         }
     ];
 
@@ -188,7 +164,6 @@ function createInvariantsMatrix(selectedExercise, allExercises) {
             <tr>
                 <th>${t('editor.matrixColumnInvariant')}</th>
                 <th>${t('editor.matrixColumnLocked')}</th>
-                <th>${t('editor.matrixColumnAllowed')}</th>
                 <th>${t('editor.matrixColumnStatus')}</th>
             </tr>
         </thead>
@@ -201,7 +176,6 @@ function createInvariantsMatrix(selectedExercise, allExercises) {
         tr.innerHTML = `
             <td>${row.name}</td>
             <td>${row.locked}</td>
-            <td>${row.allowed}</td>
             <td><span class="matrix-status ${statusClass}">${row.stable ? t('editor.matrixStable') : t('editor.matrixDrift')}</span></td>
         `;
         tbody.appendChild(tr);
@@ -209,25 +183,6 @@ function createInvariantsMatrix(selectedExercise, allExercises) {
     tableWrap.appendChild(table);
     section.appendChild(tableWrap);
     return section;
-}
-
-function getCoreId(exercise) {
-    const coreId = String(safeGet(exercise, 'dua.core_id', '')).trim();
-    return coreId || String(exercise?.id || '').trim();
-}
-
-function getVariantLabel(exercise) {
-    const duaLabel = String(safeGet(exercise, 'dua.label', '')).trim();
-    if (duaLabel) {
-        const labelMap = {
-            'DUA-Representacion': t('editor.variantRepresentation'),
-            'DUA-Accion/Expresion': t('editor.variantActionExpression'),
-            'DUA-Implicacion': t('editor.variantEngagement')
-        };
-        return labelMap[duaLabel] || duaLabel.replace('DUA-', '');
-    }
-    const variantIndex = Number(safeGet(exercise, 'dua.variant_index', 0));
-    return Number.isInteger(variantIndex) && variantIndex > 0 ? `V${variantIndex}` : '';
 }
 
 function renderExerciseNav(elements, exercises, activeId, onSelect) {
@@ -242,78 +197,21 @@ function renderExerciseNav(elements, exercises, activeId, onSelect) {
         return;
     }
 
-    const indexed = exercises.map((exercise, index) => ({ exercise, index }));
-    const groups = [];
-    const groupMap = new Map();
-    indexed.forEach((item) => {
-        const coreId = getCoreId(item.exercise) || `core_${item.index + 1}`;
-        if (!groupMap.has(coreId)) {
-            const group = { coreId, items: [] };
-            groupMap.set(coreId, group);
-            groups.push(group);
-        }
-        groupMap.get(coreId).items.push(item);
-    });
-
-    groups.forEach((group, groupIndex) => {
-        const coreHeader = document.createElement('li');
-        coreHeader.className = 'exercise-core-header';
-        coreHeader.innerHTML = `
-            <span>${t('editor.coreLabel')} ${groupIndex + 1} (${group.items.length})</span>
-            <button type="button" class="core-insights-link">${t('insights.tabLabel')}</button>
+    exercises.forEach((exercise, index) => {
+        const li = document.createElement('li');
+        const reviewClass = isReviewed(exercise) ? 'reviewed' : 'pending';
+        li.className = `exercise-nav-item ${exercise.id === activeId ? 'active' : ''} ${reviewClass}`.trim();
+        li.innerHTML = `
+            <i class="ph ${iconByType(exercise.type)}"></i>
+            <div>
+                <div>${t('editor.exercise')} ${index + 1}</div>
+                <div class="type">${exercise.type || '-'}</div>
+                <div class="review-badge">${isReviewed(exercise) ? t('editor.reviewed') : t('editor.pendingReview')}</div>
+            </div>
         `;
-        const insightsLink = coreHeader.querySelector('.core-insights-link');
-        insightsLink?.addEventListener('click', (event) => {
-            event.preventDefault();
-            event.stopPropagation();
-            const details = document.getElementById('core-insights-details');
-            if (!details) {
-                return;
-            }
-            details.open = true;
-            details.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
-        elements.exerciseNavList.appendChild(coreHeader);
-
-        group.items.forEach(({ exercise, index }) => {
-            const li = document.createElement('li');
-            const reviewClass = isReviewed(exercise) ? 'reviewed' : 'pending';
-            const variant = getVariantLabel(exercise);
-            li.className = `exercise-nav-item ${exercise.id === activeId ? 'active' : ''} ${reviewClass}`.trim();
-            li.innerHTML = `
-                <i class="ph ${iconByType(exercise.type)}"></i>
-                <div>
-                    <div>${t('editor.exercise')} ${index + 1}</div>
-                    <div class="type">${exercise.type || '-'}</div>
-                    <div class="review-badge">${isReviewed(exercise) ? t('editor.reviewed') : t('editor.pendingReview')}</div>
-                </div>
-                ${variant ? `<span class="variant-pill">${variant}</span>` : ''}
-            `;
-            li.addEventListener('click', () => onSelect(exercise.id));
-            elements.exerciseNavList.appendChild(li);
-        });
+        li.addEventListener('click', () => onSelect(exercise.id));
+        elements.exerciseNavList.appendChild(li);
     });
-}
-
-function renderVariantSwitcher(container, exercises, selectedExercise, onSelect) {
-    const selectedCoreId = getCoreId(selectedExercise);
-    const variants = (Array.isArray(exercises) ? exercises : []).filter((exercise) => getCoreId(exercise) === selectedCoreId);
-    if (variants.length <= 1) {
-        return;
-    }
-
-    const switcher = document.createElement('div');
-    switcher.className = 'variant-switcher';
-    variants.forEach((exercise, index) => {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = `variant-chip ${exercise.id === selectedExercise.id ? 'active' : ''}`.trim();
-        const variantLabel = getVariantLabel(exercise) || `V${index + 1}`;
-        button.textContent = variantLabel;
-        button.addEventListener('click', () => onSelect(exercise.id));
-        switcher.appendChild(button);
-    });
-    container.appendChild(switcher);
 }
 
 function renderDetailHeader(container, exercise, index) {
@@ -1188,6 +1086,7 @@ function createValidationSection(dataBundle, selectedIndex) {
     panel.className = 'exercise-validation-panel';
 
     if (localErrors.length === 0 && localWarnings.length === 0) {
+        panel.classList.add('is-ok');
         const ok = document.createElement('p');
         ok.className = 'exercise-validation-ok';
         ok.textContent = t('editor.validationNoIssues');
@@ -1338,10 +1237,6 @@ export function renderExerciseEditor(elements, dataBundle, onDataChange) {
     const selectedIndex = exercises.findIndex((exercise) => exercise.id === selectedExercise?.id);
 
     renderDetailHeader(elements.exerciseDetailHeader, selectedExercise, selectedIndex);
-    renderVariantSwitcher(elements.exerciseDetailHeader, filtered, selectedExercise, (id) => {
-        selectedExerciseId = id;
-        onDataChange(true);
-    });
 
     const filteredIndex = filtered.findIndex((ex) => ex.id === selectedExerciseId);
     const prevBtn = elements.exerciseDetailHeader.querySelector('#btn-prev-ex');

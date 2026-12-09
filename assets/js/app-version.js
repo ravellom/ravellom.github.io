@@ -6,8 +6,8 @@
             roadmapUrl: "../../docs/ROADMAP.md"
         },
         eduxaiStudio: {
-            version: "v0.11.1-beta",
-            updated: "2026-02-27",
+            version: "v0.12.0-beta",
+            updated: "2026-12-09",
             changelogUrl: "./CHANGELOG.md",
             roadmapUrl: "./ROADMAP.md"
         },

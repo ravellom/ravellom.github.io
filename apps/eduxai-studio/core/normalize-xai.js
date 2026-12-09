@@ -54,82 +54,6 @@ function normalizeEnum(value, aliases, fallback) {
     return aliases[key] || fallback;
 }
 
-function normalizeDuaProfileValue(group, value, fallback = '') {
-    const raw = asString(value, '').toLowerCase();
-    if (!raw) {
-        return fallback;
-    }
-    const aliasesByGroup = {
-        profile_level: {
-            inicial: 'initial',
-            intermedio: 'intermediate',
-            avanzado: 'advanced',
-            heterogeneo: 'heterogeneous',
-            initial: 'initial',
-            intermediate: 'intermediate',
-            advanced: 'advanced',
-            heterogeneous: 'heterogeneous'
-        },
-        barrier: {
-            dificultad_lectora: 'reading_difficulty',
-            sobrecarga_sintactica: 'syntactic_overload',
-            atencion_limitada: 'limited_sustained_attention',
-            ansiedad_evaluativa: 'assessment_anxiety',
-            ninguna_relevante: 'none_relevant',
-            reading_difficulty: 'reading_difficulty',
-            syntactic_overload: 'syntactic_overload',
-            limited_sustained_attention: 'limited_sustained_attention',
-            assessment_anxiety: 'assessment_anxiety',
-            none_relevant: 'none_relevant'
-        },
-        modality: {
-            individual: 'individual',
-            pareja: 'pair',
-            grupo: 'group',
-            autonomo_online: 'autonomous_online',
-            pair: 'pair',
-            group: 'group',
-            autonomous_online: 'autonomous_online'
-        },
-        purpose: {
-            diagnostica: 'diagnostic',
-            formativa: 'formative',
-            sumativa: 'summative',
-            practica_autonoma: 'autonomous_practice',
-            diagnostic: 'diagnostic',
-            formative: 'formative',
-            summative: 'summative',
-            autonomous_practice: 'autonomous_practice'
-        },
-        variation_type: {
-            none: 'none',
-            representacion: 'representation',
-            accion_expresion: 'action_expression',
-            implicacion: 'engagement',
-            equilibradas: 'balanced',
-            representation: 'representation',
-            action_expression: 'action_expression',
-            engagement: 'engagement',
-            balanced: 'balanced'
-        }
-    };
-    const aliases = aliasesByGroup[group] || {};
-    return aliases[raw] || raw || fallback;
-}
-
-function normalizeDuaProfile(profile) {
-    const source = asObject(profile);
-    const rawCount = Number(source.variant_count);
-    return {
-        profile_level: normalizeDuaProfileValue('profile_level', source.profile_level, 'heterogeneous'),
-        barriers: asArray(source.barriers).map((item) => normalizeDuaProfileValue('barrier', item)).filter(Boolean),
-        modality: normalizeDuaProfileValue('modality', source.modality, 'individual'),
-        purpose: normalizeDuaProfileValue('purpose', source.purpose, 'formative'),
-        variation_type: normalizeDuaProfileValue('variation_type', source.variation_type, 'none'),
-        variant_count: Number.isFinite(rawCount) ? Math.max(1, Math.min(3, Math.floor(rawCount))) : 1
-    };
-}
-
 function normalizeProjectMeta(meta) {
     const source = asObject(meta);
     return {
@@ -574,15 +498,6 @@ function normalizeExercise(exercise, index) {
             explanation: asString(ex?.scaffolding?.explanation, ''),
             learn_more: asString(ex?.scaffolding?.learn_more, '')
         },
-        dua: {
-            label: asString(ex?.dua?.label, ''),
-            adaptation_focus: asString(ex?.dua?.adaptation_focus, ''),
-            xai_summary: asString(ex?.dua?.xai_summary, ''),
-            core_statement: asString(ex?.dua?.core_statement, asString(pedagogical.learning_objective, '')),
-            core_id: asString(ex?.dua?.core_id, `core_${index + 1}`),
-            variant_index: Math.max(1, Math.min(3, Number(ex?.dua?.variant_index) || 1)),
-            variant_total: Math.max(1, Math.min(3, Number(ex?.dua?.variant_total) || 1))
-        },
         xai: {
             why_this_exercise: ensureMinText(xaiObj.why_this_exercise, 40, genericWhyExercise),
             pedagogical_alignment: {
@@ -664,9 +579,7 @@ export function normalizeXaiBundle(bundle) {
             constraints: asArray(root?.generation_context?.constraints),
             source_material_refs: sourceRefs.length > 0
                 ? sourceRefs
-                : [normalizedLanguage === 'en' ? 'Teacher summary' : 'Resumen docente'],
-            dua_enabled: Boolean(root?.generation_context?.dua_enabled),
-            dua_profile: normalizeDuaProfile(root?.generation_context?.dua_profile)
+                : [normalizedLanguage === 'en' ? 'Teacher summary' : 'Resumen docente']
         },
         exercises: exercises.map((exercise, index) => normalizeExercise(exercise, index))
     };

@@ -1,7 +1,7 @@
 const exampleXaiBundle = {
     schema_version: 'xai-exercises/2.0.0',
     resource_metadata: {
-        title: 'Python Functions: UDL Core Example',
+        title: 'Python Functions: Return Values',
         topic: 'Python functions and return values',
         grade_level: 'Undergraduate introductory programming',
         language: 'en'
@@ -10,7 +10,7 @@ const exampleXaiBundle = {
         audience: 'First-year computer science students',
         pedagogical_goal: 'Understand how return values travel from a function back to the caller.',
         constraints: [
-            'Single conceptual core with 3 UDL variants',
+            'Three exercises on the same learning objective',
             'Bloom level fixed to understand',
             'Difficulty fixed to medium',
             'Type fixed to multiple_choice'
@@ -18,23 +18,14 @@ const exampleXaiBundle = {
         source_material_refs: [
             'Python 3.12 docs: Defining Functions',
             'Course module: Intro to procedural abstraction'
-        ],
-        dua_enabled: true,
-        dua_profile: {
-            profile_level: 'heterogeneo',
-            barriers: ['ninguna_relevante'],
-            modality: 'individual',
-            purpose: 'formativa',
-            variation_type: 'equilibradas',
-            variant_count: 3
-        }
+        ]
     },
     exercises: [
         {
             id: 'ex_core_return_repr_01',
             type: 'multiple_choice',
             content: {
-                prompt_text: 'Representation variant: In the function below, what value is stored in result after the call?\n\ndef add_tax(price):\n    total = price * 1.1\n    return total\n\nresult = add_tax(50)'
+                prompt_text: 'In the function below, what value is stored in result after the call?\n\ndef add_tax(price):\n    total = price * 1.1\n    return total\n\nresult = add_tax(50)'
             },
             interaction: {
                 options: [
@@ -48,15 +39,6 @@ const exampleXaiBundle = {
                 hint_1: 'Track the value that is explicitly sent back by the return line.',
                 explanation: 'The expression price * 1.1 gives 55.0, and return sends that exact value to the caller.',
                 learn_more: 'Python docs: return statement and function outputs.'
-            },
-            dua: {
-                label: 'DUA-Representacion',
-                adaptation_focus: 'Code and value flow are presented with explicit variable naming to reduce ambiguity.',
-                xai_summary: 'This variant increases representational clarity by making the output path from function to caller explicit.',
-                core_statement: 'Interpret how a return statement sends a computed value from a function to the caller.',
-                core_id: 'core_return_value_flow',
-                variant_index: 1,
-                variant_total: 3
             },
             xai: {
                 why_this_exercise: 'This exercise targets the exact moment where beginners confuse local computation with returned output, which is central to understanding function behavior.',
@@ -102,7 +84,7 @@ const exampleXaiBundle = {
                 },
                 trace: {
                     model: 'example-authoring-v1',
-                    prompt_id: 'paper_example_udl_core',
+                    prompt_id: 'paper_example_core',
                     timestamp_utc: '2026-02-20T23:30:00Z'
                 }
             }
@@ -111,7 +93,7 @@ const exampleXaiBundle = {
             id: 'ex_core_return_action_02',
             type: 'multiple_choice',
             content: {
-                prompt_text: 'Action/Expression variant: A student says, "The function already calculates the value, so return is optional." Which response is most accurate?\n\ndef add_tax(price):\n    total = price * 1.1\n    return total'
+                prompt_text: 'A student says, "The function already calculates the value, so return is optional." Which response is most accurate?\n\ndef add_tax(price):\n    total = price * 1.1\n    return total'
             },
             interaction: {
                 options: [
@@ -125,15 +107,6 @@ const exampleXaiBundle = {
                 hint_1: 'Separate what happens inside the function from what the caller can access after the function ends.',
                 explanation: 'Computation and output transfer are different steps. return is the mechanism that transfers the result to the caller.',
                 learn_more: 'Python tutorial: local scope and function outputs.'
-            },
-            dua: {
-                label: 'DUA-Accion/Expresion',
-                adaptation_focus: 'Learner expresses conceptual understanding by evaluating a claim and selecting the best rebuttal.',
-                xai_summary: 'This variant shifts expression demand to argument evaluation while preserving the same return-value concept.',
-                core_statement: 'Interpret how a return statement sends a computed value from a function to the caller.',
-                core_id: 'core_return_value_flow',
-                variant_index: 2,
-                variant_total: 3
             },
             xai: {
                 why_this_exercise: 'It preserves the same conceptual target but changes response expression to claim analysis, helping detect deeper reasoning rather than pattern matching.',
@@ -179,7 +152,7 @@ const exampleXaiBundle = {
                 },
                 trace: {
                     model: 'example-authoring-v1',
-                    prompt_id: 'paper_example_udl_core',
+                    prompt_id: 'paper_example_core',
                     timestamp_utc: '2026-02-20T23:30:00Z'
                 }
             }
@@ -188,7 +161,7 @@ const exampleXaiBundle = {
             id: 'ex_core_return_engage_03',
             type: 'multiple_choice',
             content: {
-                prompt_text: 'Engagement variant: You are building a checkout app. A helper function computes the final price, and another part of the program must use that value. Why is return essential?'
+                prompt_text: 'You are building a checkout app. A helper function computes the final price, and another part of the program must use that value. Why is return essential?'
             },
             interaction: {
                 options: [
@@ -202,15 +175,6 @@ const exampleXaiBundle = {
                 hint_1: 'Think of return as the handoff point between one function and the next step of the workflow.',
                 explanation: 'In real applications, computed values must be handed to other components. return provides that explicit handoff.',
                 learn_more: 'Software design basics: function interfaces and data flow.'
-            },
-            dua: {
-                label: 'DUA-Implicacion',
-                adaptation_focus: 'Concept is embedded in an authentic app context to increase relevance and sustained attention.',
-                xai_summary: 'This variant keeps the same concept but increases motivation through a realistic development scenario.',
-                core_statement: 'Interpret how a return statement sends a computed value from a function to the caller.',
-                core_id: 'core_return_value_flow',
-                variant_index: 3,
-                variant_total: 3
             },
             xai: {
                 why_this_exercise: 'Contextual relevance helps retention while preserving the same conceptual invariant about how returned data moves across program components.',
@@ -226,7 +190,7 @@ const exampleXaiBundle = {
                     alternatives_considered: ['Game score update context', 'Sensor data context']
                 },
                 design_rationale: {
-                    why_this_type: 'Multiple choice maintains comparability across variants while allowing context-based engagement differences.',
+                    why_this_type: 'Multiple choice keeps the three exercises comparable while the realistic scenario adds motivation.',
                     why_this_distractors: 'Distractors reflect overclaims about what return does, helping separate data handoff from unrelated system behaviors.',
                     expected_time_sec: 70,
                     cognitive_load: 'medium'
@@ -256,7 +220,7 @@ const exampleXaiBundle = {
                 },
                 trace: {
                     model: 'example-authoring-v1',
-                    prompt_id: 'paper_example_udl_core',
+                    prompt_id: 'paper_example_core',
                     timestamp_utc: '2026-02-20T23:30:00Z'
                 }
             }

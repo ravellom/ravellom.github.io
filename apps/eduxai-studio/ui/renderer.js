@@ -39,9 +39,13 @@ export function renderValidationResult(elements, validation) {
     }
 
     const isValid = validation.valid;
-    elements.summaryCard.className = `summary-card ${isValid ? 'summary-ok' : 'summary-fail'}`;
+    const pending = Number(validation.summary?.unreviewedCount) || 0;
+    const pendingReview = isValid && pending > 0;
+    elements.summaryCard.className = `summary-card ${isValid ? (pendingReview ? 'summary-warn' : 'summary-ok') : 'summary-fail'}`;
     elements.summaryCard.textContent = isValid
-        ? t('results.validSummary', { count: validation.summary.exerciseCount })
+        ? (pendingReview
+            ? t('results.validSummaryPendingReview', { count: validation.summary.exerciseCount, pending })
+            : t('results.validSummary', { count: validation.summary.exerciseCount }))
         : t('results.invalidSummary', { critical: validation.summary.criticalCount });
 
     renderList(elements.errorsList, validation.errors, 'item-error');

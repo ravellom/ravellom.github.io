@@ -50,7 +50,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <main>
         <section class="hero">
             <h1>EduXAI Studio - Manual docente paso a paso</h1>
-            <p>Usa este flujo para generar un nucleo de ejercicio por solicitud, revisar la calidad XAI y exportar un paquete final para estudiantes con variantes UDL controladas.</p>
+            <p>Usa este flujo para generar un ejercicio por solicitud, revisar su explicación XAI, validarlo y exportar un paquete final para estudiantes.</p>
         </section>
 
         <section class="grid">
@@ -61,35 +61,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <li>Elige <strong>tipo de ejercicio</strong> (obligatorio).</li>
                     <li>Define invariantes docentes: <strong>objetivo</strong>, <strong>Bloom</strong> y <strong>dificultad</strong>.</li>
                     <li>Define <strong>idioma de salida</strong> del ejercicio.</li>
-                    <li>Opcional: activa variacion UDL (maximo 3 variantes).</li>
                 </ol>
             </article>
 
             <article class="card">
                 <h2><i class="fa-solid fa-key"></i> API key de Gemini (free tier)</h2>
-                <p>Si usas <strong>API directa</strong>, crea una API key en Google AI Studio. Google ofrece un free tier con limites de uso que puede servir para pilotos docentes.</p>
+                <p>Si usas <strong>API directa</strong>, crea una API key en Google AI Studio. Google ofrece un free tier con límites de uso que puede servir para pilotos docentes.</p>
                 <ul>
-                    <li>Crear y gestionar claves: <a href="https://ai.google.dev/gemini-api/docs/api-key" target="_blank" rel="noopener noreferrer">Guia de API key de Gemini</a></li>
-                    <li>Consultar limites/precios vigentes: <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Precios y limites de Gemini API</a></li>
+                    <li>Crear y gestionar claves: <a href="https://ai.google.dev/gemini-api/docs/api-key" target="_blank" rel="noopener noreferrer">Guía de API key de Gemini</a></li>
+                    <li>Consultar límites/precios vigentes: <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Precios y límites de Gemini API</a></li>
                 </ul>
-                <p><small>Recomendacion: si se agota la cuota, usa temporalmente el modo <strong>prompt manual</strong>.</small></p>
+                <p><small>Recomendación: si se agota la cuota, usa temporalmente el modo <strong>prompt manual</strong>.</small></p>
             </article>
 
             <article class="card">
                 <h2><i class="fa-solid fa-wand-magic-sparkles"></i> Paso 2. Genera y revisa</h2>
                 <ol>
                     <li>Pega o sube contenido fuente y pulsa <strong>Generar con IA</strong>.</li>
-                    <li>Revisa en <strong>Explorador de ejercicios</strong>: diseno, vista previa, resumen pedagogico, detalle XAI tecnico y validacion.</li>
-                    <li>Marca como revisados los ejercicios aprobados pedagogicamente.</li>
+                    <li>Revisa en <strong>Explorador de ejercicios</strong>: diseño, vista previa, resumen pedagógico, detalle XAI técnico y validación.</li>
+                    <li>Marca como revisados los ejercicios aprobados pedagógicamente.</li>
                 </ol>
-                <p class="ok">Nota: si la salida llega incompleta, Studio aplica auto-reparacion local minima de campos XAI antes de la validacion final.</p>
+                <p class="ok">Nota: si la salida llega incompleta, Studio aplica auto-reparación local mínima de campos XAI antes de la validación final.</p>
             </article>
 
             <article class="card">
                 <h2><i class="fa-solid fa-shield-check"></i> Paso 3. Valida antes de exportar</h2>
                 <ul>
-                    <li>Consulta <strong>Resultados de validacion</strong> y corrige primero los errores criticos.</li>
-                    <li>Revisa advertencias de deriva semantica entre variantes UDL.</li>
+                    <li>Consulta <strong>Resultados de validación</strong> y corrige primero los errores críticos.</li>
+                    <li>Comprueba que todos los ejercicios estan marcados como revisados.</li>
                     <li>Usa <strong>XAI Insights</strong> para el resumen de transparencia.</li>
                 </ul>
             </article>
@@ -97,14 +96,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <article class="card">
                 <h2><i class="fa-solid fa-file-export"></i> Paso 4. Exporta</h2>
                 <ul>
-                    <li><strong>Exportar proyecto docente</strong>: JSON completo con XAI y metadatos de edicion.</li>
+                    <li><strong>Exportar proyecto docente</strong>: JSON completo con XAI y metadatos de edición.</li>
                     <li><strong>Exportar para estudiantes</strong>: paquete optimizado para EduXAI-Visor.</li>
-                    <li>En modo manual UDL, selecciona estrategia de variantes antes de exportar.</li>
                 </ul>
             </article>
 
             <article class="card">
-                <h2><i class="fa-solid fa-brain"></i> Que campos XAI debe incluir cada ejercicio?</h2>
+                <h2><i class="fa-solid fa-brain"></i> ¿Qué campos XAI debe incluir cada ejercicio?</h2>
                 <p>Cada ejercicio debe incluir un bloque <code>xai</code> completo:</p>
                 <div>
                     <span class="tag">why_this_exercise</span><span class="tag">pedagogical_alignment</span><span class="tag">content_selection</span><span class="tag">design_rationale</span><span class="tag">fairness_and_risk</span><span class="tag">human_oversight</span><span class="tag">quality_of_explanation</span><span class="tag">uncertainty</span><span class="tag">counterfactual</span><span class="tag">trace</span>

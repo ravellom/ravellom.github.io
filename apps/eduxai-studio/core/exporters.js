@@ -36,83 +36,6 @@ function downloadBlobFile(fileName, blob, mimeType = 'application/octet-stream')
     }, 120);
 }
 
-function groupExercisesByCore(exercises) {
-    const groups = new Map();
-    (Array.isArray(exercises) ? exercises : []).forEach((exercise, index) => {
-        const coreId = String(exercise?.dua?.core_id || `core_${index + 1}`).trim();
-        if (!groups.has(coreId)) {
-            groups.set(coreId, []);
-        }
-        groups.get(coreId).push(exercise);
-    });
-    return groups;
-}
-
-function filterExercisesByManualSelection(exercises, manualSelection) {
-    const groups = groupExercisesByCore(exercises);
-    const result = [];
-    groups.forEach((variants, coreId) => {
-        const ordered = variants
-            .slice()
-            .sort((left, right) => (Number(left?.dua?.variant_index) || 999) - (Number(right?.dua?.variant_index) || 999));
-        if (ordered.length <= 1) {
-            result.push(ordered[0]);
-            return;
-        }
-
-        let selected = null;
-        if (manualSelection?.mode === 'label_all') {
-            const label = String(manualSelection?.label || '').trim();
-            selected = ordered.find((exercise) => String(exercise?.dua?.label || '').trim() === label) || null;
-        } else if (manualSelection?.mode === 'core_map') {
-            const wantedId = String(manualSelection?.byCore?.[coreId] || '').trim();
-            selected = ordered.find((exercise) => String(exercise?.id || '').trim() === wantedId) || null;
-        }
-
-        result.push(selected || ordered[0]);
-    });
-    return result.filter(Boolean);
-}
-
-function pickExercisesForPolicy(exercises, variantPolicy, manualSelection) {
-    const source = Array.isArray(exercises) ? exercises : [];
-    const groups = groupExercisesByCore(source);
-    const hasRealVariants = Array.from(groups.values()).some((variants) => Array.isArray(variants) && variants.length > 1);
-    if (!hasRealVariants) {
-        return source;
-    }
-
-    if (variantPolicy === 'manual_select') {
-        return filterExercisesByManualSelection(source, manualSelection);
-    }
-
-    if (variantPolicy === 'random_per_core') {
-        const selected = [];
-        groups.forEach((variants) => {
-            const ordered = variants
-                .slice()
-                .sort((left, right) => (Number(left?.dua?.variant_index) || 999) - (Number(right?.dua?.variant_index) || 999));
-            if (ordered.length === 0) {
-                return;
-            }
-            const pick = Math.floor(Math.random() * ordered.length);
-            selected.push(ordered[pick]);
-        });
-        return selected;
-    }
-
-    const selected = [];
-    groups.forEach((variants) => {
-        const ordered = variants
-            .slice()
-            .sort((left, right) => (Number(left?.dua?.variant_index) || 999) - (Number(right?.dua?.variant_index) || 999));
-        if (ordered[0]) {
-            selected.push(ordered[0]);
-        }
-    });
-    return selected;
-}
-
 function xmlEscape(value) {
     return String(value ?? '')
         .replace(/&/g, '&amp;')
@@ -216,9 +139,6 @@ export function exportTeacherProject(bundle) {
 
 export function toVisorBundle(bundle) {
     const exercises = Array.isArray(bundle?.exercises) ? bundle.exercises : [];
-    const grouped = groupExercisesByCore(exercises);
-    const hasRealVariants = Array.from(grouped.values()).some((variants) => Array.isArray(variants) && variants.length > 1);
-    const variantPolicy = hasRealVariants ? 'first_per_core' : 'single_fixed';
 
     const toVisorExercise = (exercise) => ({
         id: exercise.id,
@@ -232,64 +152,15 @@ export function toVisorBundle(bundle) {
         }
     });
 
-    const groupedByCore = new Map();
-    exercises.forEach((exercise, index) => {
-        const coreId = String(exercise?.dua?.core_id || `core_${index + 1}`).trim();
-        const coreStatement = String(exercise?.dua?.core_statement || '').trim();
-        if (!groupedByCore.has(coreId)) {
-            groupedByCore.set(coreId, {
-                core_id: coreId,
-                core_statement: coreStatement,
-                variants: []
-            });
-        }
-        const group = groupedByCore.get(coreId);
-        group.variants.push({
-            ...toVisorExercise(exercise),
-            dua: exercise?.dua && typeof exercise.dua === 'object'
-                ? {
-                    label: String(exercise.dua.label || '').trim(),
-                    adaptation_focus: String(exercise.dua.adaptation_focus || '').trim(),
-                    xai_summary: String(exercise.dua.xai_summary || '').trim(),
-                    core_id: coreId,
-                    core_statement: String(exercise.dua.core_statement || coreStatement).trim(),
-                    variant_index: Number(exercise.dua.variant_index) || group.variants.length + 1,
-                    variant_total: Number(exercise.dua.variant_total) || 1
-                }
-                : null
-        });
-    });
-    const udlCores = Array.from(groupedByCore.values()).map((core) => ({
-        ...core,
-        variants: core.variants
-            .slice()
-            .sort((left, right) => {
-                const l = Number(left?.dua?.variant_index) || 999;
-                const r = Number(right?.dua?.variant_index) || 999;
-                return l - r;
-            })
-            .map((variant, idx, all) => ({
-                ...variant,
-                dua: variant?.dua
-                    ? {
-                        ...variant.dua,
-                        variant_index: Number(variant.dua.variant_index) || idx + 1,
-                        variant_total: Number(variant.dua.variant_total) || all.length
-                    }
-                    : null
-            }))
-    }));
-
     return {
         package_meta: {
             kind: 'ejevisor_package',
-            schema_version: '1.1.0',
+            schema_version: '1.2.0',
             source_schema_version: String(bundle?.schema_version || 'xai-exercises/2.0.0'),
             exported_at: new Date().toISOString()
         },
         delivery: {
-            udl_enabled: Boolean(bundle?.generation_context?.dua_enabled),
-            variant_policy: variantPolicy
+            variant_policy: 'single_fixed'
         },
         resource_metadata: {
             title: bundle?.resource_metadata?.title || 'Recurso XAI',
@@ -297,46 +168,20 @@ export function toVisorBundle(bundle) {
             grade_level: bundle?.resource_metadata?.grade_level || '',
             language: bundle?.resource_metadata?.language || 'es'
         },
-        udl_cores: udlCores,
         exercises: exercises.map((exercise) => toVisorExercise(exercise))
     };
 }
 
-export function exportVisorPackage(bundle, options = {}) {
+export function exportVisorPackage(bundle) {
     const titlePart = sanitizeFilePart(bundle?.resource_metadata?.title, 'paquete_visor');
-    const policy = String(options?.variantPolicy || 'first_per_core').trim();
-    const sourceExercises = Array.isArray(bundle?.exercises) ? bundle.exercises : [];
-    const grouped = groupExercisesByCore(sourceExercises);
-    const hasRealVariants = Array.from(grouped.values()).some((variants) => Array.isArray(variants) && variants.length > 1);
-    const effectivePolicy = hasRealVariants ? policy : 'single_fixed';
-
-    const effectiveExercises = pickExercisesForPolicy(sourceExercises, effectivePolicy, options?.manualSelection);
-
-    const visorBundle = toVisorBundle({
-        ...bundle,
-        exercises: effectiveExercises
-    });
-    visorBundle.delivery = {
-        ...(visorBundle.delivery || {}),
-        variant_policy: effectivePolicy || 'single_fixed'
-    };
+    const visorBundle = toVisorBundle(bundle);
     downloadJsonFile(`xai_paquete_visor_${titlePart}.json`, visorBundle);
 }
 
-export async function exportScorm12Package(bundle, options = {}) {
+export async function exportScorm12Package(bundle) {
     const JSZipRef = await ensureJsZip();
     const titlePart = sanitizeFilePart(bundle?.resource_metadata?.title, 'eduxai_scorm12');
-    const policy = String(options?.variantPolicy || 'first_per_core').trim() || 'first_per_core';
-    const sourceExercises = Array.isArray(bundle?.exercises) ? bundle.exercises : [];
-    const selectedExercises = pickExercisesForPolicy(sourceExercises, policy, options?.manualSelection);
-    const visorBundle = toVisorBundle({
-        ...bundle,
-        exercises: selectedExercises
-    });
-    visorBundle.delivery = {
-        ...(visorBundle.delivery || {}),
-        variant_policy: policy
-    };
+    const visorBundle = toVisorBundle(bundle);
 
     const [
         visorIndexHtml,

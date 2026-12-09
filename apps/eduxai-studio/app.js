@@ -13,89 +13,19 @@ import { generateWithGemini, parseJsonSafe } from './services/gemini.js';
 import { importSummaryFile } from './services/file-import.js';
 
 const PROMPT_TRACE_SESSION_KEY = 'exe_builder_xai_prompt_trace';
-const DUA_CONFIG_STORAGE_KEY = 'exe_builder_xai_dua_config';
+// Claves de versiones anteriores (DUA y política de variantes): se limpian al arrancar.
+const LEGACY_STORAGE_KEYS = ['exe_builder_xai_dua_config', 'exe_builder_xai_export_variant_policy'];
 const SINGLE_EXERCISE_TYPE_STORAGE_KEY = 'exe_builder_xai_single_exercise_type';
 const TEACHER_CONFIG_STORAGE_KEY = 'exe_builder_xai_teacher_config';
 const PROVIDER_MODE_STORAGE_KEY = 'exe_builder_xai_provider_mode';
 const EXERCISE_MEMORY_STORAGE_KEY = 'exe_builder_xai_exercise_memory';
-const EXPORT_VARIANT_POLICY_STORAGE_KEY = 'exe_builder_xai_export_variant_policy';
 const INSIGHTS_DRAWER_OPEN_STORAGE_KEY = 'eduxai_studio_insights_drawer_open';
 const WORKSPACE_MODE_STORAGE_KEY = 'eduxai_studio_workspace_mode';
 const AUTOSAVE_DRAFT_STORAGE_KEY = 'eduxai_studio_autosave_draft_v1';
 const FEEDBACK_FORM_URL = 'https://forms.gle/NqZWPNXopq6YHJK7A';
 const MAX_EXERCISES = 10;
-const HIGH_COMPLEXITY_COUNT = 8;
-const DUA_RECOMMENDED_MIN = 3;
-const DUA_RECOMMENDED_MAX = 6;
 const EXERCISE_MEMORY_MAX = 24;
 const AUTOSAVE_DEBOUNCE_MS = 1200;
-const DUA_LABEL_SEQUENCE = ['DUA-Representacion', 'DUA-Accion/Expresion', 'DUA-Implicacion'];
-const EQUIVALENT_TYPE_MAP = {
-    multiple_choice: ['multiple_choice', 'true_false', 'matching', 'short_answer'],
-    true_false: ['true_false', 'multiple_choice'],
-    fill_gaps: ['fill_gaps', 'short_answer', 'multiple_choice'],
-    ordering: ['ordering', 'matching', 'grouping'],
-    matching: ['matching', 'grouping', 'multiple_choice'],
-    grouping: ['grouping', 'matching', 'multiple_choice'],
-    short_answer: ['short_answer', 'fill_gaps', 'multiple_choice'],
-    hotspot: ['hotspot', 'multiple_choice', 'short_answer'],
-    slider: ['slider', 'multiple_choice', 'true_false']
-};
-const DUA_PROFILE_ALIASES = {
-    profile_level: {
-        inicial: 'initial',
-        intermedio: 'intermediate',
-        avanzado: 'advanced',
-        heterogeneo: 'heterogeneous',
-        initial: 'initial',
-        intermediate: 'intermediate',
-        advanced: 'advanced',
-        heterogeneous: 'heterogeneous'
-    },
-    barrier: {
-        dificultad_lectora: 'reading_difficulty',
-        sobrecarga_sintactica: 'syntactic_overload',
-        atencion_limitada: 'limited_sustained_attention',
-        ansiedad_evaluativa: 'assessment_anxiety',
-        ninguna_relevante: 'none_relevant',
-        reading_difficulty: 'reading_difficulty',
-        syntactic_overload: 'syntactic_overload',
-        limited_sustained_attention: 'limited_sustained_attention',
-        assessment_anxiety: 'assessment_anxiety',
-        none_relevant: 'none_relevant'
-    },
-    modality: {
-        individual: 'individual',
-        pareja: 'pair',
-        grupo: 'group',
-        autonomo_online: 'autonomous_online',
-        pair: 'pair',
-        group: 'group',
-        autonomous_online: 'autonomous_online'
-    },
-    purpose: {
-        diagnostica: 'diagnostic',
-        formativa: 'formative',
-        sumativa: 'summative',
-        practica_autonoma: 'autonomous_practice',
-        diagnostic: 'diagnostic',
-        formative: 'formative',
-        summative: 'summative',
-        autonomous_practice: 'autonomous_practice'
-    },
-    variation_type: {
-        none: 'none',
-        representacion: 'representation',
-        accion_expresion: 'action_expression',
-        implicacion: 'engagement',
-        equilibradas: 'balanced',
-        representation: 'representation',
-        action_expression: 'action_expression',
-        engagement: 'engagement',
-        balanced: 'balanced'
-    }
-};
-
 let autosaveTimerId = null;
 let generationLockActive = false;
 
@@ -409,42 +339,6 @@ function firstSentence(text, fallback) {
     return toNonEmptyString(parts[0], fallback);
 }
 
-function normalizeDuaProfileValue(group, value, fallback = '') {
-    const aliases = DUA_PROFILE_ALIASES[group] || {};
-    const raw = String(value || '').trim().toLowerCase();
-    if (!raw) {
-        return fallback;
-    }
-    return aliases[raw] || raw || fallback;
-}
-
-function normalizeDuaProfileCanonical(profile) {
-    const source = profile && typeof profile === 'object' && !Array.isArray(profile) ? profile : {};
-    const rawCount = Number(source.variant_count);
-    const normalizedCount = Number.isFinite(rawCount) ? Math.max(1, Math.min(3, Math.floor(rawCount))) : 1;
-    const barriers = Array.isArray(source.barriers)
-        ? source.barriers
-            .map((item) => normalizeDuaProfileValue('barrier', item))
-            .filter(Boolean)
-        : [];
-    const dedupedBarriers = [];
-    const seen = new Set();
-    barriers.forEach((item) => {
-        if (!seen.has(item)) {
-            seen.add(item);
-            dedupedBarriers.push(item);
-        }
-    });
-    return {
-        profile_level: normalizeDuaProfileValue('profile_level', source.profile_level, 'heterogeneous'),
-        barriers: dedupedBarriers,
-        modality: normalizeDuaProfileValue('modality', source.modality, 'individual'),
-        purpose: normalizeDuaProfileValue('purpose', source.purpose, 'formative'),
-        variation_type: normalizeDuaProfileValue('variation_type', source.variation_type, 'none'),
-        variant_count: normalizedCount
-    };
-}
-
 function normalizeMemoryKeyPart(value) {
     return String(value || '')
         .toLowerCase()
@@ -617,127 +511,6 @@ function ensureRequiredRootFields(bundle, { locale, content, exerciseCount }) {
     return bundle;
 }
 
-function enforceCanonicalDuaProfile(bundle, duaConfig) {
-    if (!bundle || typeof bundle !== 'object') {
-        return bundle;
-    }
-    const context = bundle.generation_context && typeof bundle.generation_context === 'object' && !Array.isArray(bundle.generation_context)
-        ? bundle.generation_context
-        : {};
-    const enabled = Boolean(context.dua_enabled ?? duaConfig?.enabled);
-    bundle.generation_context = {
-        ...context,
-        dua_enabled: enabled,
-        dua_profile: enabled
-            ? normalizeDuaProfileCanonical(context.dua_profile || duaConfig || getDefaultDuaConfig())
-            : null
-    };
-    return bundle;
-}
-
-function getDefaultDuaConfig() {
-    return {
-        enabled: false,
-        profile_level: 'heterogeneous',
-        barriers: [],
-        modality: 'individual',
-        purpose: 'formative',
-        variation_type: 'none',
-        variant_count: 1
-    };
-}
-
-function normalizeDuaConfig(input) {
-    const source = input && typeof input === 'object' && !Array.isArray(input) ? input : {};
-    const normalizedProfile = normalizeDuaProfileCanonical(source);
-    const variationType = normalizedProfile.variation_type;
-
-    return {
-        enabled: Boolean(source.enabled) && variationType !== 'none',
-        profile_level: normalizedProfile.profile_level,
-        barriers: normalizedProfile.barriers,
-        modality: normalizedProfile.modality,
-        purpose: normalizedProfile.purpose,
-        variation_type: variationType,
-        variant_count: variationType === 'none' ? 1 : normalizedProfile.variant_count
-    };
-}
-
-function readDuaConfigFromDom() {
-    const profileLevel = document.getElementById('dua-profile-level');
-    const modality = document.getElementById('dua-modality');
-    const purpose = document.getElementById('dua-purpose');
-    const variationType = document.getElementById('dua-variation-type');
-    const variantCount = document.getElementById('dua-variant-count');
-    const barrierInputs = Array.from(document.querySelectorAll('.dua-barrier-input'));
-
-    if (!profileLevel || !modality || !purpose || !variationType || !variantCount) {
-        return getDefaultDuaConfig();
-    }
-
-    const selectedBarriers = barrierInputs
-        .filter((input) => input.checked)
-        .map((input) => String(input.value || '').trim())
-        .filter(Boolean);
-
-    return normalizeDuaConfig({
-        enabled: variationType.value !== 'none',
-        profile_level: profileLevel.value,
-        barriers: selectedBarriers,
-        modality: modality.value,
-        purpose: purpose.value,
-        variation_type: variationType.value,
-        variant_count: variantCount.value
-    });
-}
-
-function setDuaConfigToDom(config) {
-    const normalized = normalizeDuaConfig(config);
-    const profileLevel = document.getElementById('dua-profile-level');
-    const modality = document.getElementById('dua-modality');
-    const purpose = document.getElementById('dua-purpose');
-    const variationType = document.getElementById('dua-variation-type');
-    const variantCount = document.getElementById('dua-variant-count');
-    const barrierInputs = Array.from(document.querySelectorAll('.dua-barrier-input'));
-
-    if (profileLevel) profileLevel.value = normalized.profile_level;
-    if (modality) modality.value = normalized.modality;
-    if (purpose) purpose.value = normalized.purpose;
-    if (variationType) variationType.value = normalized.variation_type;
-    if (variantCount) {
-        variantCount.value = String(normalized.variant_count);
-        variantCount.disabled = normalized.variation_type === 'none';
-    }
-
-    barrierInputs.forEach((input) => {
-        input.checked = normalized.barriers.includes(String(input.value || '').trim());
-    });
-
-    return normalized;
-}
-
-function loadDuaConfigFromStorage() {
-    try {
-        const raw = localStorage.getItem(DUA_CONFIG_STORAGE_KEY);
-        if (!raw) {
-            return getDefaultDuaConfig();
-        }
-        return normalizeDuaConfig(JSON.parse(raw));
-    } catch {
-        return getDefaultDuaConfig();
-    }
-}
-
-function persistDuaConfigFromDom() {
-    const config = readDuaConfigFromDom();
-    try {
-        localStorage.setItem(DUA_CONFIG_STORAGE_KEY, JSON.stringify(config));
-    } catch {
-        // ignore storage failures
-    }
-    return config;
-}
-
 function getDefaultTeacherConfig() {
     return {
         learning_objective: '',
@@ -768,14 +541,14 @@ function normalizeTeacherConfig(input) {
     const exerciseLanguageRaw = String(source.exercise_language || 'en').trim().toLowerCase();
     const bloomLevel = bloomAliases[bloomRaw] || bloomRaw;
     const difficultyLevel = difficultyAliases[difficultyRaw] || difficultyRaw;
-    const typePolicy = String(source.type_policy || 'locked').trim().toLowerCase();
     const exerciseLanguage = /^[a-z]{2}(-[a-z]{2})?$/.test(exerciseLanguageRaw) ? exerciseLanguageRaw : 'en';
     return {
         learning_objective: String(source.learning_objective || '').trim(),
         exercise_language: exerciseLanguage,
         bloom_level: ['remember', 'understand', 'apply', 'analyze', 'evaluate', 'create'].includes(bloomLevel) ? bloomLevel : 'understand',
         difficulty_level: ['low', 'medium', 'high'].includes(difficultyLevel) ? difficultyLevel : 'medium',
-        type_policy: ['locked', 'equivalent'].includes(typePolicy) ? typePolicy : 'locked'
+        // Sin DUA no hay variantes: el tipo de ejercicio siempre lo fija el docente.
+        type_policy: 'locked'
     };
 }
 
@@ -784,9 +557,8 @@ function readTeacherConfigFromDom() {
     const exerciseLanguage = document.getElementById('teacher-exercise-language');
     const bloomLevel = document.getElementById('teacher-bloom-level');
     const difficultyLevel = document.getElementById('teacher-difficulty-level');
-    const typePolicy = document.getElementById('teacher-type-policy');
 
-    if (!learningObjective || !exerciseLanguage || !bloomLevel || !difficultyLevel || !typePolicy) {
+    if (!learningObjective || !exerciseLanguage || !bloomLevel || !difficultyLevel) {
         return getDefaultTeacherConfig();
     }
 
@@ -794,8 +566,7 @@ function readTeacherConfigFromDom() {
         learning_objective: learningObjective.value,
         exercise_language: exerciseLanguage.value,
         bloom_level: bloomLevel.value,
-        difficulty_level: difficultyLevel.value,
-        type_policy: typePolicy.value
+        difficulty_level: difficultyLevel.value
     });
 }
 
@@ -825,13 +596,11 @@ function setTeacherConfigToDom(config) {
     const exerciseLanguage = document.getElementById('teacher-exercise-language');
     const bloomLevel = document.getElementById('teacher-bloom-level');
     const difficultyLevel = document.getElementById('teacher-difficulty-level');
-    const typePolicy = document.getElementById('teacher-type-policy');
 
     if (learningObjective) learningObjective.value = normalized.learning_objective;
     if (exerciseLanguage) exerciseLanguage.value = normalized.exercise_language;
     if (bloomLevel) bloomLevel.value = normalized.bloom_level;
     if (difficultyLevel) difficultyLevel.value = normalized.difficulty_level;
-    if (typePolicy) typePolicy.value = normalized.type_policy;
 
     return normalized;
 }
@@ -960,9 +729,6 @@ function restoreAutosaveDraftIntoApp(elements, draft, fallbackLocale = 'en') {
     if (draft.teacher_config) {
         setTeacherConfigToDom(normalizeTeacherConfig(draft.teacher_config));
     }
-    if (draft.dua_config) {
-        setDuaConfigToDom(normalizeDuaConfig(draft.dua_config));
-    }
     if (draft.data && typeof draft.data === 'object') {
         const normalizedBundle = normalizeXaiBundle(draft.data);
         const validation = validateXaiBundle(normalizedBundle, t);
@@ -1021,16 +787,6 @@ function applyWorkspaceMode(elements, mode) {
         promptTraceDetails.style.display = showPromptTrace ? '' : 'none';
     }
 
-    const navDua = document.querySelector('.left-nav-link[data-target="sec-dua"]');
-    const secDua = document.getElementById('sec-dua');
-    const showDuaConfig = true;
-    if (navDua) {
-        navDua.style.display = showDuaConfig ? '' : 'none';
-    }
-    if (secDua) {
-        secDua.style.display = showDuaConfig ? '' : 'none';
-    }
-
     const navProject = document.querySelector('.left-nav-link[data-target="sec-project"]');
     const secProject = document.getElementById('sec-project');
     if (navProject) {
@@ -1059,7 +815,8 @@ function applyWorkspaceMode(elements, mode) {
 
     const technicalButton = document.querySelector('.exercise-tab-btn[data-target="tab-technical"]');
     const technicalPanel = document.getElementById('tab-technical');
-    const showTechnical = normalized !== 'basic';
+    // El porqué y los límites (XAI) se muestran también en el perfil Docente.
+    const showTechnical = true;
     if (technicalButton) {
         technicalButton.style.display = showTechnical ? '' : 'none';
     }
@@ -1088,7 +845,6 @@ function scheduleAutosave(elements) {
             provider_mode: normalizeProviderMode(elements?.providerMode?.value || loadProviderModeFromStorage()),
             single_exercise_type: String(elements?.singleExerciseType?.value || '').trim(),
             teacher_config: teacherConfig,
-            dua_config: readDuaConfigFromDom(),
             data: appState.data || null,
             prompt_trace: String(appState.promptTrace || '').trim()
         };
@@ -1153,7 +909,6 @@ function applyLocalXaiAutoRepair(bundle, { teacherConfig, modelName, promptId = 
             exercise.xai = {};
         }
         const xai = exercise.xai;
-        const promptText = String(exercise?.content?.prompt_text || '').trim();
         const fallbackCompetency = locale === 'es' ? 'Competencia disciplinar aplicada' : 'Applied disciplinary competency';
 
         xai.why_this_exercise = ensureStringMin(
@@ -1299,15 +1054,6 @@ function applyLocalXaiAutoRepair(bundle, { teacherConfig, modelName, promptId = 
         xai.trace.prompt_id = ensureStringMin(xai.trace.prompt_id, 2, promptId);
         // Refresh timestamp to avoid stale/example trace dates.
         xai.trace.timestamp_utc = nowIso;
-
-        if (!exercise.dua || typeof exercise.dua !== 'object' || Array.isArray(exercise.dua)) {
-            exercise.dua = {};
-        }
-        exercise.dua.core_statement = ensureStringMin(
-            exercise.dua.core_statement,
-            12,
-            objective || promptText || `core_statement_${index + 1}`
-        );
     });
     return bundle;
 }
@@ -1318,20 +1064,12 @@ function buildRepairPrompt({
     teacherConfig,
     selectedExerciseType,
     exerciseCount,
-    exerciseLanguage = 'en',
-    duaConfig
+    exerciseLanguage = 'en'
 }) {
     const issues = Array.isArray(validation?.errors) ? validation.errors.slice(0, 24) : [];
     const issueLines = issues.length > 0
         ? issues.map((item, index) => `${index + 1}. ${String(item || '').trim()}`).join('\n')
         : 'No explicit issues listed. Ensure full schema compliance and minimum XAI criteria.';
-    const compactDua = duaConfig && typeof duaConfig === 'object'
-        ? {
-            enabled: Boolean(duaConfig.enabled),
-            variation_type: String(duaConfig.variation_type || 'none').trim() || 'none',
-            variant_count: Math.max(1, Math.min(3, Number(duaConfig.variant_count) || 1))
-        }
-        : { enabled: false, variation_type: 'none', variant_count: 1 };
 
     return `You are an instructional designer and XAI specialist.
 Return ONLY valid JSON, no markdown, no comments.
@@ -1360,9 +1098,6 @@ MANDATORY REPAIR RULES:
 - Preserve IDs if possible.
 - Do not add text outside JSON.
 
-DUA CONTEXT:
-${JSON.stringify(compactDua, null, 2)}
-
 ERRORS TO FIX:
 ${issueLines}
 
@@ -1386,23 +1121,6 @@ function buildGenerationBatchSpecs({ useTypePlan, typePlan, exerciseCount, chunk
         typePlan: null,
         strictTypeCounts: false
     }));
-}
-
-function evaluateGenerationAdvisory(elements) {
-    const duaConfig = readDuaConfigFromDom();
-    const duaEnabled = Boolean(duaConfig?.enabled);
-    const effectiveCount = duaEnabled
-        ? Math.max(1, Math.min(3, Number(duaConfig.variant_count) || 1))
-        : 1;
-
-    if (effectiveCount >= HIGH_COMPLEXITY_COUNT) {
-        setStatus(elements, t('status.highComplexityCount', { count: effectiveCount }), 'warning');
-        return;
-    }
-
-    if (duaEnabled && (effectiveCount < DUA_RECOMMENDED_MIN || effectiveCount > DUA_RECOMMENDED_MAX)) {
-        setStatus(elements, t('status.duaRecommendedCoreRange', { min: DUA_RECOMMENDED_MIN, max: DUA_RECOMMENDED_MAX }), 'warning');
-    }
 }
 
 function expandTypePlan(plan) {
@@ -1520,32 +1238,6 @@ function setupMainTabs() {
     });
 }
 
-function applyDuaVariantFallback(bundle, duaConfig) {
-    if (!bundle || typeof bundle !== 'object' || !duaConfig?.enabled) {
-        return bundle;
-    }
-    const exercises = Array.isArray(bundle.exercises) ? bundle.exercises : [];
-    const groupSize = Math.max(1, Math.min(3, Number(duaConfig.variant_count) || 1));
-    exercises.forEach((exercise, index) => {
-        if (!exercise || typeof exercise !== 'object') {
-            return;
-        }
-        const dua = exercise.dua && typeof exercise.dua === 'object' ? exercise.dua : {};
-        const variantIndex = Number(dua.variant_index) || ((index % groupSize) + 1);
-        const coreOrdinal = Math.floor(index / groupSize) + 1;
-        exercise.dua = {
-            ...dua,
-            label: String(dua.label || DUA_LABEL_SEQUENCE[(variantIndex - 1) % DUA_LABEL_SEQUENCE.length]),
-            adaptation_focus: String(dua.adaptation_focus || duaConfig.variation_type || 'dua_adaptation'),
-            xai_summary: String(dua.xai_summary || ''),
-            core_id: String(dua.core_id || `core_${coreOrdinal}`),
-            variant_index: Math.max(1, Math.min(3, variantIndex)),
-            variant_total: Math.max(1, Math.min(3, Number(dua.variant_total) || groupSize))
-        };
-    });
-    return bundle;
-}
-
 function appendGeneratedBundle(activeBundle, generatedBundle) {
     const current = activeBundle && typeof activeBundle === 'object' ? activeBundle : null;
     const incoming = generatedBundle && typeof generatedBundle === 'object' ? generatedBundle : null;
@@ -1557,33 +1249,7 @@ function appendGeneratedBundle(activeBundle, generatedBundle) {
     }
 
     const currentExercises = Array.isArray(current.exercises) ? current.exercises : [];
-    const incomingExercisesRaw = Array.isArray(incoming.exercises) ? incoming.exercises : [];
-    const maxCurrentCore = currentExercises.reduce((max, exercise) => {
-        const coreId = String(exercise?.dua?.core_id || '').trim();
-        const match = /^core_(\d+)$/i.exec(coreId);
-        if (!match) {
-            return max;
-        }
-        return Math.max(max, Number(match[1]) || 0);
-    }, 0);
-
-    const coreMap = new Map();
-    let nextCore = maxCurrentCore + 1;
-    const incomingExercises = incomingExercisesRaw.map((exercise) => {
-        if (!exercise || typeof exercise !== 'object') {
-            return exercise;
-        }
-        const cloned = { ...exercise };
-        const dua = cloned.dua && typeof cloned.dua === 'object' ? { ...cloned.dua } : {};
-        const rawCore = String(dua.core_id || '').trim() || `core_tmp_${nextCore}`;
-        if (!coreMap.has(rawCore)) {
-            coreMap.set(rawCore, `core_${nextCore}`);
-            nextCore += 1;
-        }
-        dua.core_id = coreMap.get(rawCore);
-        cloned.dua = dua;
-        return cloned;
-    });
+    const incomingExercises = Array.isArray(incoming.exercises) ? incoming.exercises : [];
     const merged = {
         ...current,
         project_meta: incoming.project_meta && typeof incoming.project_meta === 'object'
@@ -1614,57 +1280,6 @@ async function generateWithModelRetries({ apiKey, model, prompt, isPreviewModel,
     throw lastError || new Error('generation_failed');
 }
 
-function buildVariantFocus(index) {
-    const focusByIndex = [
-        'Representation support: add clearer examples and comprehension scaffolds.',
-        'Action and expression support: adjust response format and guided interaction.',
-        'Engagement support: contextualized scenario to increase motivation.'
-    ];
-    return focusByIndex[index % focusByIndex.length];
-}
-
-function formatDuaLabelForUi(label, fallbackIndex = 1) {
-    const key = String(label || '').trim();
-    const map = {
-        'DUA-Representacion': t('editor.variantRepresentation'),
-        'DUA-Accion/Expresion': t('editor.variantActionExpression'),
-        'DUA-Implicacion': t('editor.variantEngagement')
-    };
-    if (map[key]) {
-        return map[key];
-    }
-    return key || `V${Math.max(1, Number(fallbackIndex) || 1)}`;
-}
-
-function enforceDuaVariantMetadata(bundle, duaConfig, selectedExerciseType, teacherCoreStatement = '') {
-    if (!bundle || typeof bundle !== 'object') {
-        return bundle;
-    }
-    const exercises = Array.isArray(bundle.exercises) ? bundle.exercises : [];
-    const total = Math.max(1, Math.min(3, Number(duaConfig?.variant_count) || exercises.length || 1));
-    const coreId = `core_${Date.now()}`;
-    const coreStatementFallback = String(teacherCoreStatement || exercises[0]?.xai?.pedagogical_alignment?.learning_objective || '').trim();
-    exercises.forEach((exercise, index) => {
-        if (!exercise || typeof exercise !== 'object') {
-            return;
-        }
-        exercise.type = selectedExerciseType;
-        const currentDua = exercise.dua && typeof exercise.dua === 'object' ? exercise.dua : {};
-        const variantIndex = index + 1;
-        exercise.dua = {
-            ...currentDua,
-            label: DUA_LABEL_SEQUENCE[(variantIndex - 1) % DUA_LABEL_SEQUENCE.length],
-            adaptation_focus: String(currentDua.adaptation_focus || buildVariantFocus(index)),
-            xai_summary: String(currentDua.xai_summary || firstSentence(exercise?.xai?.why_this_exercise, 'UDL variant generated with same conceptual core.')),
-            core_statement: String(currentDua.core_statement || coreStatementFallback),
-            core_id: coreId,
-            variant_index: variantIndex,
-            variant_total: total
-        };
-    });
-    return bundle;
-}
-
 function buildExerciseMemoryEntries(bundle, limit = 8) {
     const exercises = Array.isArray(bundle?.exercises) ? bundle.exercises : [];
     const recent = exercises.slice(-Math.max(1, limit));
@@ -1672,8 +1287,7 @@ function buildExerciseMemoryEntries(bundle, limit = 8) {
         const type = String(exercise?.type || '').trim() || 'unknown';
         const prompt = firstSentence(exercise?.content?.prompt_text, 'no prompt');
         const objective = firstSentence(exercise?.xai?.pedagogical_alignment?.learning_objective, 'no objective');
-        const focus = String(exercise?.dua?.adaptation_focus || '').trim();
-        return `${type} | objective: ${objective} | prompt: ${prompt}${focus ? ` | udl: ${focus}` : ''}`;
+        return `${type} | objective: ${objective} | prompt: ${prompt}`;
     });
 }
 
@@ -1687,60 +1301,6 @@ function getPromptMemoryEntries(currentBundle, teacherConfig, content, limit = 8
     return mergeExerciseMemory(persisted, current, limit);
 }
 
-function getAllowedEquivalentTypes(baseType) {
-    const key = String(baseType || '').trim();
-    const allowed = Array.isArray(EQUIVALENT_TYPE_MAP[key]) ? EQUIVALENT_TYPE_MAP[key] : [key];
-    return allowed.filter((type) => EXERCISE_TYPES.includes(type));
-}
-
-function validateEquivalentTypePolicy(bundle, teacherConfig, selectedExerciseType) {
-    const exercises = Array.isArray(bundle?.exercises) ? bundle.exercises : [];
-    if (String(teacherConfig?.type_policy || 'locked') !== 'equivalent' || !selectedExerciseType || exercises.length === 0) {
-        return { valid: true, errors: [] };
-    }
-    const errors = [];
-    const actionAllowed = getAllowedEquivalentTypes(selectedExerciseType);
-    exercises.forEach((exercise, index) => {
-        const type = String(exercise?.type || '').trim();
-        const label = String(exercise?.dua?.label || '').trim();
-        const isActionExpression = label === 'DUA-Accion/Expresion';
-        const allowed = isActionExpression ? actionAllowed : [selectedExerciseType];
-        if (!allowed.includes(type)) {
-            errors.push(t('status.equivalentTypeMismatch', {
-                index: index + 1,
-                label: label || 'none',
-                type: type || 'unknown',
-                allowed: allowed.join(', ')
-            }));
-        }
-    });
-    return { valid: errors.length === 0, errors };
-}
-
-function harmonizeEquivalentTypes(bundle, teacherConfig, selectedExerciseType) {
-    const exercises = Array.isArray(bundle?.exercises) ? bundle.exercises : [];
-    if (String(teacherConfig?.type_policy || 'locked') !== 'equivalent' || !selectedExerciseType || exercises.length === 0) {
-        return bundle;
-    }
-    const actionAllowed = getAllowedEquivalentTypes(selectedExerciseType);
-    exercises.forEach((exercise) => {
-        if (!exercise || typeof exercise !== 'object') {
-            return;
-        }
-        const label = String(exercise?.dua?.label || '').trim();
-        const isActionExpression = label === 'DUA-Accion/Expresion';
-        const type = String(exercise?.type || '').trim();
-        if (!isActionExpression) {
-            exercise.type = selectedExerciseType;
-            return;
-        }
-        if (!actionAllowed.includes(type)) {
-            exercise.type = selectedExerciseType;
-        }
-    });
-    return bundle;
-}
-
 function enforceTeacherInvariants(bundle, teacherConfig, selectedExerciseType) {
     if (!bundle || typeof bundle !== 'object') {
         return bundle;
@@ -1750,7 +1310,7 @@ function enforceTeacherInvariants(bundle, teacherConfig, selectedExerciseType) {
         if (!exercise || typeof exercise !== 'object') {
             return;
         }
-        if (teacherConfig.type_policy === 'locked') {
+        if (selectedExerciseType) {
             exercise.type = selectedExerciseType;
         }
         if (!exercise.xai || typeof exercise.xai !== 'object' || Array.isArray(exercise.xai)) {
@@ -1762,14 +1322,12 @@ function enforceTeacherInvariants(bundle, teacherConfig, selectedExerciseType) {
         exercise.xai.pedagogical_alignment.learning_objective = teacherConfig.learning_objective;
         exercise.xai.pedagogical_alignment.bloom_level = teacherConfig.bloom_level;
         exercise.xai.pedagogical_alignment.difficulty_level = teacherConfig.difficulty_level;
-        if (!exercise.dua || typeof exercise.dua !== 'object' || Array.isArray(exercise.dua)) {
-            exercise.dua = {};
-        }
-        exercise.dua.core_statement = String(teacherConfig.learning_objective || exercise.dua.core_statement || '').trim();
     });
     return bundle;
 }
 
+// Invariante del objetivo: todos los ejercicios conservan el objetivo de aprendizaje
+// fijado por el docente (antes se guardaba también en dua.core_statement).
 function enforceCoreStatementInvariantByCore(bundle, teacherConfig) {
     if (!bundle || typeof bundle !== 'object') {
         return bundle;
@@ -1778,33 +1336,25 @@ function enforceCoreStatementInvariantByCore(bundle, teacherConfig) {
     if (exercises.length === 0) {
         return bundle;
     }
-    const groups = new Map();
+    const canonical = String(
+        teacherConfig?.learning_objective
+        || exercises[0]?.xai?.pedagogical_alignment?.learning_objective
+        || ''
+    ).trim();
+    if (!canonical) {
+        return bundle;
+    }
     exercises.forEach((exercise) => {
-        const coreId = String(exercise?.dua?.core_id || '').trim() || 'core_default';
-        if (!groups.has(coreId)) {
-            groups.set(coreId, []);
-        }
-        groups.get(coreId).push(exercise);
-    });
-    groups.forEach((items) => {
-        if (!Array.isArray(items) || items.length === 0) {
+        if (!exercise || typeof exercise !== 'object') {
             return;
         }
-        const canonical = String(
-            teacherConfig?.learning_objective
-            || items[0]?.dua?.core_statement
-            || items[0]?.xai?.pedagogical_alignment?.learning_objective
-            || ''
-        ).trim();
-        if (!canonical) {
-            return;
+        if (!exercise.xai || typeof exercise.xai !== 'object' || Array.isArray(exercise.xai)) {
+            exercise.xai = {};
         }
-        items.forEach((exercise) => {
-            if (!exercise.dua || typeof exercise.dua !== 'object' || Array.isArray(exercise.dua)) {
-                exercise.dua = {};
-            }
-            exercise.dua.core_statement = canonical;
-        });
+        if (!exercise.xai.pedagogical_alignment || typeof exercise.xai.pedagogical_alignment !== 'object' || Array.isArray(exercise.xai.pedagogical_alignment)) {
+            exercise.xai.pedagogical_alignment = {};
+        }
+        exercise.xai.pedagogical_alignment.learning_objective = canonical;
     });
     return bundle;
 }
@@ -1813,12 +1363,11 @@ function prepareGenerationRequest(elements) {
     const apiKey = elements.apiKeyInput.value.trim();
     const model = elements.modelSelect.value;
     const content = elements.contentInput.value.trim();
-    const duaConfig = readDuaConfigFromDom();
     const teacherConfig = readTeacherConfigFromDom();
     const selectedExerciseType = String(elements.singleExerciseType?.value || '').trim();
-    const duaVariantCount = duaConfig.enabled ? Math.max(1, Math.min(3, Number(duaConfig.variant_count) || 1)) : 1;
-    const exerciseCount = duaVariantCount;
-    const expectedTypePlan = teacherConfig.type_policy === 'locked' && selectedExerciseType
+    // Un ejercicio por solicitud (sin variantes DUA).
+    const exerciseCount = 1;
+    const expectedTypePlan = selectedExerciseType
         ? { [selectedExerciseType]: exerciseCount }
         : null;
     const useStrictTypePlan = Boolean(expectedTypePlan && Object.keys(expectedTypePlan).length > 0);
@@ -1828,10 +1377,8 @@ function prepareGenerationRequest(elements) {
         apiKey,
         model,
         content,
-        duaConfig,
         teacherConfig,
         selectedExerciseType,
-        duaVariantCount,
         exerciseCount,
         expectedTypePlan,
         useStrictTypePlan,
@@ -1850,11 +1397,9 @@ function setupLeftPanelSections(elements) {
     const labelModel = panel.querySelector('label[for="model-select"]');
     const labelProviderMode = panel.querySelector('label[for="provider-mode"]');
     const labelContent = panel.querySelector('label[for="content-input"]');
-    const labelTypePolicy = panel.querySelector('label[for="teacher-type-policy"]');
-    const teacherLockedHelp = panel.querySelector('[data-i18n="ui.teacherLockedHelp"]');
     const typePlanBox = panel.querySelector('.type-plan-box');
     const manualAiPanel = panel.querySelector('#manual-ai-panel');
-    const hint = panel.querySelector('.hint');
+    const hint = panel.querySelector('.hint:not(.api-key-hint)');
     const status = elements.statusMsg;
 
     const createGroup = (id, step, title) => {
@@ -1889,18 +1434,16 @@ function setupLeftPanelSections(elements) {
     sectionNav.className = 'left-section-nav';
     sectionNav.setAttribute('aria-label', t('ui.panelSectionsLabel'));
     sectionNav.innerHTML = `
-        <button type="button" class="left-nav-link" data-target="sec-request">${t('dua.navRequest')}</button>
-        <button type="button" class="left-nav-link" data-target="sec-dua">${t('dua.navDua')}</button>
-        <button type="button" class="left-nav-link" data-target="sec-ai">${t('dua.navAi')}</button>
-        <button type="button" class="left-nav-link" data-target="sec-project">${t('dua.navProject')}</button>
-        <button type="button" class="left-nav-link" data-target="sec-student-export">${t('dua.navStudentExport')}</button>
+        <button type="button" class="left-nav-link" data-target="sec-request">${t('sections.navRequest')}</button>
+        <button type="button" class="left-nav-link" data-target="sec-ai">${t('sections.navAi')}</button>
+        <button type="button" class="left-nav-link" data-target="sec-project">${t('sections.navProject')}</button>
+        <button type="button" class="left-nav-link" data-target="sec-student-export">${t('sections.navStudentExport')}</button>
     `;
 
-    const secRequest = createGroup('sec-request', 1, t('dua.sectionRequest'));
-    const secDua = createGroup('sec-dua', 2, t('dua.sectionDua'));
-    const secAi = createGroup('sec-ai', 3, t('dua.sectionAi'));
-    const secProject = createGroup('sec-project', 4, t('dua.sectionProject'));
-    const secStudentExport = createGroup('sec-student-export', 5, t('dua.sectionStudentExport'));
+    const secRequest = createGroup('sec-request', 1, t('sections.sectionRequest'));
+    const secAi = createGroup('sec-ai', 2, t('sections.sectionAi'));
+    const secProject = createGroup('sec-project', 3, t('sections.sectionProject'));
+    const secStudentExport = createGroup('sec-student-export', 4, t('sections.sectionStudentExport'));
 
     const sourceActions = document.createElement('div');
     sourceActions.className = 'panel-actions';
@@ -1908,38 +1451,14 @@ function setupLeftPanelSections(elements) {
     projectActionsTop.className = 'panel-actions';
     const projectActionsBottom = document.createElement('div');
     projectActionsBottom.className = 'panel-actions';
-    const exportPolicyWrap = document.createElement('div');
-    exportPolicyWrap.className = 'compact-card';
-    exportPolicyWrap.innerHTML = `
-        <label class="field-label" for="export-variant-policy">${t('ui.exportVariantPolicyLabel')}</label>
-        <select id="export-variant-policy" class="control-select">
-            <option value="first_per_core">${t('ui.exportVariantPolicyFirst')}</option>
-            <option value="manual_select">${t('ui.exportVariantPolicyManual')}</option>
-            <option value="random_per_core">${t('ui.exportVariantPolicyRandom')}</option>
-        </select>
-        <div id="manual-export-config" style="display:none; margin-top:10px;">
-            <label class="field-label" for="manual-selection-mode">Manual strategy</label>
-            <select id="manual-selection-mode" class="control-select">
-                <option value="label_all">Same UDL level for all cores</option>
-                <option value="core_map">Advanced per-core selection</option>
-            </select>
-            <label class="field-label" for="manual-udl-label" style="margin-top:8px;">UDL level (all cores)</label>
-            <select id="manual-udl-label" class="control-select">
-                <option value="DUA-Representacion">${t('editor.variantRepresentation')}</option>
-                <option value="DUA-Accion/Expresion">${t('editor.variantActionExpression')}</option>
-                <option value="DUA-Implicacion">${t('editor.variantEngagement')}</option>
-            </select>
-            <div id="manual-core-map-config" style="display:none; margin-top:10px;"></div>
-        </div>
-    `;
-
     const actionBar = document.createElement('div');
     actionBar.className = 'left-action-bar';
 
     if (labelApiKey) secAi.body.appendChild(labelApiKey);
     if (elements.apiKeyInput) secAi.body.appendChild(elements.apiKeyInput);
+    panel.querySelectorAll('.api-key-hint').forEach((node) => node.remove());
     const apiKeyHelp = document.createElement('p');
-    apiKeyHelp.className = 'hint';
+    apiKeyHelp.className = 'hint api-key-hint';
     apiKeyHelp.style.margin = '8px 0 0';
     apiKeyHelp.innerHTML = `
         <a href="https://ai.google.dev/gemini-api/docs/api-key" target="_blank" rel="noopener noreferrer" class="api-key-help-link">${t('ui.apiKeyHelpText')}</a>
@@ -1957,70 +1476,6 @@ function setupLeftPanelSections(elements) {
     if (elements.btnUploadSummary) sourceActions.appendChild(elements.btnUploadSummary);
     if (sourceActions.childElementCount > 0) secRequest.body.appendChild(sourceActions);
 
-    const duaWrap = document.createElement('div');
-    duaWrap.className = 'dua-config-grid';
-    duaWrap.innerHTML = `
-        <label class="field-label" for="dua-profile-level">${t('dua.profileLabel')}</label>
-        <select id="dua-profile-level" class="control-select">
-            <option value="initial">${t('dua.profileInicial')}</option>
-            <option value="intermediate">${t('dua.profileIntermedio')}</option>
-            <option value="advanced">${t('dua.profileAvanzado')}</option>
-            <option value="heterogeneous">${t('dua.profileHeterogeneo')}</option>
-        </select>
-
-        <label class="field-label">${t('dua.barriersLabel')}</label>
-        <div class="dua-barriers">
-            <label><input class="dua-barrier-input" type="checkbox" value="reading_difficulty"> ${t('dua.barrierDificultadLectora')}</label>
-            <label><input class="dua-barrier-input" type="checkbox" value="syntactic_overload"> ${t('dua.barrierSobrecargaSintactica')}</label>
-            <label><input class="dua-barrier-input" type="checkbox" value="limited_sustained_attention"> ${t('dua.barrierAtencionLimitada')}</label>
-            <label><input class="dua-barrier-input" type="checkbox" value="assessment_anxiety"> ${t('dua.barrierAnsiedadEvaluativa')}</label>
-            <label><input class="dua-barrier-input" type="checkbox" value="none_relevant"> ${t('dua.barrierNingunaRelevante')}</label>
-        </div>
-
-        <label class="field-label" for="dua-modality">${t('dua.modalityLabel')}</label>
-        <select id="dua-modality" class="control-select">
-            <option value="individual">${t('dua.modalityIndividual')}</option>
-            <option value="pair">${t('dua.modalityPareja')}</option>
-            <option value="group">${t('dua.modalityGrupo')}</option>
-            <option value="autonomous_online">${t('dua.modalityAutonomoOnline')}</option>
-        </select>
-
-        <label class="field-label" for="dua-purpose">${t('dua.purposeLabel')}</label>
-        <select id="dua-purpose" class="control-select">
-            <option value="diagnostic">${t('dua.purposeDiagnostica')}</option>
-            <option value="formative">${t('dua.purposeFormativa')}</option>
-            <option value="summative">${t('dua.purposeSumativa')}</option>
-            <option value="autonomous_practice">${t('dua.purposePracticaAutonoma')}</option>
-        </select>
-
-        <label class="field-label" for="dua-variation-type">${t('dua.variationLabel')}</label>
-        <select id="dua-variation-type" class="control-select">
-            <option value="none">${t('dua.variationNone')}</option>
-            <option value="representation">${t('dua.variationRepresentacion')}</option>
-            <option value="action_expression">${t('dua.variationAccionExpresion')}</option>
-            <option value="engagement">${t('dua.variationImplicacion')}</option>
-            <option value="balanced">${t('dua.variationEquilibradas')}</option>
-        </select>
-
-        <label class="field-label" for="dua-variant-count">${t('dua.variantCountLabel')}</label>
-        <select id="dua-variant-count" class="control-select">
-            <option value="1">1</option>
-            <option value="2">2</option>
-            <option value="3" selected>3</option>
-        </select>
-    `;
-    secDua.body.appendChild(duaWrap);
-    if (labelTypePolicy && elements.teacherTypePolicy) {
-        const duaPolicyCard = document.createElement('div');
-        duaPolicyCard.className = 'compact-card';
-        duaPolicyCard.appendChild(labelTypePolicy);
-        duaPolicyCard.appendChild(elements.teacherTypePolicy);
-        if (teacherLockedHelp) {
-            duaPolicyCard.appendChild(teacherLockedHelp);
-        }
-        secDua.body.appendChild(duaPolicyCard);
-    }
-
     if (elements.btnNewProject) projectActionsTop.appendChild(elements.btnNewProject);
     if (elements.btnRecoverDraft) projectActionsTop.appendChild(elements.btnRecoverDraft);
     if (elements.btnImportProject) projectActionsTop.appendChild(elements.btnImportProject);
@@ -2030,7 +1485,6 @@ function setupLeftPanelSections(elements) {
     if (elements.btnExportProject) projectActionsBottom.appendChild(elements.btnExportProject);
     if (projectActionsBottom.childElementCount > 0) secProject.body.appendChild(projectActionsBottom);
 
-    secStudentExport.body.appendChild(exportPolicyWrap);
     if (elements.btnExportVisor || elements.btnExportScorm) {
         const studentActions = document.createElement('div');
         studentActions.className = 'panel-actions';
@@ -2061,7 +1515,6 @@ function setupLeftPanelSections(elements) {
     if (elements.projectFile) panel.appendChild(elements.projectFile);
     if (elements.studentResultsFile) panel.appendChild(elements.studentResultsFile);
     panel.appendChild(secRequest.section);
-    panel.appendChild(secDua.section);
     panel.appendChild(secAi.section);
     panel.appendChild(secProject.section);
     panel.appendChild(secStudentExport.section);
@@ -2124,28 +1577,6 @@ function setupLeftPanelSections(elements) {
         activateSection(targetId);
     });
     activateSection('sec-request');
-
-    const variationType = panel.querySelector('#dua-variation-type');
-    const variantCount = panel.querySelector('#dua-variant-count');
-    if (variationType && variantCount) {
-        const syncVariantCountState = (persist = true) => {
-            variantCount.disabled = variationType.value === 'none';
-            if (persist) {
-                persistDuaConfigFromDom();
-            }
-        };
-        variationType.addEventListener('change', syncVariantCountState);
-        variantCount.addEventListener('change', () => {
-            persistDuaConfigFromDom();
-        });
-        panel.querySelectorAll('.dua-barrier-input, #dua-profile-level, #dua-modality, #dua-purpose').forEach((input) => {
-            input.addEventListener('change', () => {
-                persistDuaConfigFromDom();
-            });
-        });
-        setDuaConfigToDom(loadDuaConfigFromStorage());
-        syncVariantCountState(false);
-    }
 }
 
 function enforceLeftPanelScroll(panel) {
@@ -2158,37 +1589,6 @@ function enforceLeftPanelScroll(panel) {
     panel.style.minHeight = '0';
     panel.style.height = mobile ? '72vh' : 'calc(100vh - 96px)';
     panel.style.maxHeight = mobile ? '72vh' : 'calc(100vh - 96px)';
-}
-
-function ensureDuaInsightsBlock() {
-    const tabInsights = document.getElementById('tab-insights');
-    if (!tabInsights) {
-        return null;
-    }
-
-    let block = document.getElementById('insight-dua-block');
-    if (block) {
-        return block;
-    }
-
-    block = document.createElement('article');
-    block.id = 'insight-dua-block';
-    block.className = 'insight-block insight-block-dua';
-    block.innerHTML = `
-        <h3><i class="ph ph-rows-plus-bottom"></i> <span>${t('dua.insightTitle')}</span></h3>
-        <p id="insight-dua-inputs"></p>
-        <p id="insight-dua-variation"></p>
-        <p id="insight-dua-justification"></p>
-        <p id="insight-dua-impact"></p>
-    `;
-
-    const grid = tabInsights.querySelector('.insight-grid');
-    if (grid) {
-        grid.appendChild(block);
-    } else {
-        tabInsights.appendChild(block);
-    }
-    return block;
 }
 
 function ensureStudentResultsInsightsBlock() {
@@ -2208,7 +1608,7 @@ function ensureStudentResultsInsightsBlock() {
     block.innerHTML = `
         <h3><i class="ph ph-chart-line-up"></i> <span>${t('insights.results_title')}</span></h3>
         <p id="insight-results-summary">${t('insights.results_default')}</p>
-        <p id="insight-results-udl"></p>
+        <p id="insight-results-type"></p>
         <p id="insight-results-core"></p>
         <p id="insight-results-reco"></p>
     `;
@@ -2239,8 +1639,9 @@ function analyzeStudentResultsPayload(payload, bundle) {
     rows.forEach((row) => {
         const id = String(row?.exercise_id || '').trim();
         const linked = exerciseMap.get(id);
-        const label = String(row?.dua_label || linked?.dua?.label || 'unknown').trim() || 'unknown';
-        const coreId = String(row?.core_id || linked?.dua?.core_id || 'unknown').trim() || 'unknown';
+        // Sin DUA: se agrupa por tipo de ejercicio y por ejercicio.
+        const label = String(row?.type || linked?.type || 'unknown').trim() || 'unknown';
+        const coreId = id || 'unknown';
         const attempts = Number(row?.attempts || 0);
         const isCorrect = Boolean(row?.correct);
         if (!byLabel[label]) {
@@ -2378,69 +1779,6 @@ function aggregateStudentResultsReports(reports) {
     };
 }
 
-function getDuaLabeledValue(group, value) {
-    const key = String(value || '').trim();
-    if (!key) {
-        return '-';
-    }
-    const map = {
-        profile: {
-            inicial: 'dua.profileInicial',
-            intermedio: 'dua.profileIntermedio',
-            avanzado: 'dua.profileAvanzado',
-            heterogeneo: 'dua.profileHeterogeneo',
-            initial: 'dua.profileInicial',
-            intermediate: 'dua.profileIntermedio',
-            advanced: 'dua.profileAvanzado',
-            heterogeneous: 'dua.profileHeterogeneo'
-        },
-        modality: {
-            individual: 'dua.modalityIndividual',
-            pareja: 'dua.modalityPareja',
-            grupo: 'dua.modalityGrupo',
-            autonomo_online: 'dua.modalityAutonomoOnline',
-            pair: 'dua.modalityPareja',
-            group: 'dua.modalityGrupo',
-            autonomous_online: 'dua.modalityAutonomoOnline'
-        },
-        purpose: {
-            diagnostica: 'dua.purposeDiagnostica',
-            formativa: 'dua.purposeFormativa',
-            sumativa: 'dua.purposeSumativa',
-            practica_autonoma: 'dua.purposePracticaAutonoma',
-            diagnostic: 'dua.purposeDiagnostica',
-            formative: 'dua.purposeFormativa',
-            summative: 'dua.purposeSumativa',
-            autonomous_practice: 'dua.purposePracticaAutonoma'
-        },
-        variation: {
-            none: 'dua.variationNone',
-            representacion: 'dua.variationRepresentacion',
-            accion_expresion: 'dua.variationAccionExpresion',
-            implicacion: 'dua.variationImplicacion',
-            equilibradas: 'dua.variationEquilibradas',
-            representation: 'dua.variationRepresentacion',
-            action_expression: 'dua.variationAccionExpresion',
-            engagement: 'dua.variationImplicacion',
-            balanced: 'dua.variationEquilibradas'
-        },
-        barrier: {
-            dificultad_lectora: 'dua.barrierDificultadLectora',
-            sobrecarga_sintactica: 'dua.barrierSobrecargaSintactica',
-            atencion_limitada: 'dua.barrierAtencionLimitada',
-            ansiedad_evaluativa: 'dua.barrierAnsiedadEvaluativa',
-            ninguna_relevante: 'dua.barrierNingunaRelevante',
-            reading_difficulty: 'dua.barrierDificultadLectora',
-            syntactic_overload: 'dua.barrierSobrecargaSintactica',
-            limited_sustained_attention: 'dua.barrierAtencionLimitada',
-            assessment_anxiety: 'dua.barrierAnsiedadEvaluativa',
-            none_relevant: 'dua.barrierNingunaRelevante'
-        }
-    };
-    const i18nKey = map[group]?.[key];
-    return i18nKey ? t(i18nKey) : key;
-}
-
 function updateInsightsAndBadges(data, validation) {
     const errors = Array.isArray(validation?.errors) ? validation.errors.length : 0;
     const warnings = Array.isArray(validation?.warnings) ? validation.warnings.length : 0;
@@ -2457,14 +1795,9 @@ function updateInsightsAndBadges(data, validation) {
     const bias = document.getElementById('insight-bias');
     const pedagogy = document.getElementById('insight-pedagogy');
     const compliance = document.getElementById('insight-compliance');
-    ensureDuaInsightsBlock();
-    const duaInputs = document.getElementById('insight-dua-inputs');
-    const duaVariation = document.getElementById('insight-dua-variation');
-    const duaJustification = document.getElementById('insight-dua-justification');
-    const duaImpact = document.getElementById('insight-dua-impact');
     ensureStudentResultsInsightsBlock();
     const resultsSummary = document.getElementById('insight-results-summary');
-    const resultsUdl = document.getElementById('insight-results-udl');
+    const resultsByType = document.getElementById('insight-results-type');
     const resultsCore = document.getElementById('insight-results-core');
     const resultsReco = document.getElementById('insight-results-reco');
     const studentResults = appState.studentResultsSummary;
@@ -2498,18 +1831,6 @@ function updateInsightsAndBadges(data, validation) {
         if (compliance) {
             compliance.textContent = t('insights.compliance_default');
         }
-        if (duaInputs) {
-            duaInputs.textContent = t('dua.insightNoData');
-        }
-        if (duaVariation) {
-            duaVariation.textContent = '';
-        }
-        if (duaJustification) {
-            duaJustification.textContent = '';
-        }
-        if (duaImpact) {
-            duaImpact.textContent = '';
-        }
         if (resultsSummary) {
             resultsSummary.textContent = studentResults
                 ? t('insights.results_summary', {
@@ -2521,11 +1842,11 @@ function updateInsightsAndBadges(data, validation) {
                 })
                 : t('insights.results_default');
         }
-        if (resultsUdl) {
+        if (resultsByType) {
             const parts = studentResults
                 ? Object.entries(studentResults.byLabel || {}).map(([label, stats]) => `${label}: ${stats.correct}/${stats.total}`)
                 : [];
-            resultsUdl.textContent = parts.length > 0 ? t('insights.results_udl', { breakdown: parts.join(' | ') }) : '';
+            resultsByType.textContent = parts.length > 0 ? t('insights.results_by_type', { breakdown: parts.join(' | ') }) : '';
         }
         if (resultsCore) {
             const coreParts = studentResults
@@ -2538,7 +1859,7 @@ function updateInsightsAndBadges(data, validation) {
                     return `${coreId}: ${labelParts}`;
                 })
                 : [];
-            resultsCore.textContent = coreParts.length > 0 ? t('insights.results_core', { breakdown: coreParts.join(' | ') }) : '';
+            resultsCore.textContent = coreParts.length > 0 ? t('insights.results_by_exercise', { breakdown: coreParts.join(' | ') }) : '';
         }
         if (resultsReco) {
             if (studentResults?.weakest) {
@@ -2590,46 +1911,6 @@ function updateInsightsAndBadges(data, validation) {
         }
     }
 
-    const duaEnabled = Boolean(data?.generation_context?.dua_enabled);
-    const duaProfile = data?.generation_context?.dua_profile && typeof data.generation_context.dua_profile === 'object'
-        ? data.generation_context.dua_profile
-        : null;
-    const exerciseWithDua = (Array.isArray(data?.exercises) ? data.exercises : []).find((exercise) => exercise?.dua?.label);
-    if (duaInputs) {
-        if (!duaEnabled) {
-            duaInputs.textContent = t('dua.insightDisabled');
-        } else {
-            const barriers = Array.isArray(duaProfile?.barriers)
-                ? duaProfile.barriers.map((item) => getDuaLabeledValue('barrier', item)).join(', ')
-                : '';
-            duaInputs.textContent = t('dua.insightInputs', {
-                profile: getDuaLabeledValue('profile', duaProfile?.profile_level),
-                barriers: barriers || t('dua.none'),
-                modality: getDuaLabeledValue('modality', duaProfile?.modality),
-                purpose: getDuaLabeledValue('purpose', duaProfile?.purpose)
-            });
-        }
-    }
-    if (duaVariation) {
-        duaVariation.textContent = duaEnabled
-            ? t('dua.insightVariation', {
-                variation: getDuaLabeledValue('variation', duaProfile?.variation_type),
-                count: duaProfile?.variant_count || 1
-            })
-            : '';
-    }
-    if (duaJustification) {
-        duaJustification.textContent = duaEnabled
-            ? t('dua.insightJustification', {
-                text: String(exerciseWithDua?.dua?.xai_summary || t('dua.notReportedByModel'))
-            })
-            : '';
-    }
-    if (duaImpact) {
-        duaImpact.textContent = duaEnabled
-            ? t('dua.insightImpact')
-            : '';
-    }
     if (resultsSummary) {
         resultsSummary.textContent = studentResults
             ? t('insights.results_summary', {
@@ -2641,11 +1922,11 @@ function updateInsightsAndBadges(data, validation) {
             })
             : t('insights.results_default');
     }
-    if (resultsUdl) {
+    if (resultsByType) {
         const parts = studentResults
             ? Object.entries(studentResults.byLabel || {}).map(([label, stats]) => `${label}: ${stats.correct}/${stats.total}`)
             : [];
-        resultsUdl.textContent = parts.length > 0 ? t('insights.results_udl', { breakdown: parts.join(' | ') }) : '';
+        resultsByType.textContent = parts.length > 0 ? t('insights.results_by_type', { breakdown: parts.join(' | ') }) : '';
     }
     if (resultsCore) {
         const coreParts = studentResults
@@ -2658,7 +1939,7 @@ function updateInsightsAndBadges(data, validation) {
                 return `${coreId}: ${labelParts}`;
             })
             : [];
-        resultsCore.textContent = coreParts.length > 0 ? t('insights.results_core', { breakdown: coreParts.join(' | ') }) : '';
+        resultsCore.textContent = coreParts.length > 0 ? t('insights.results_by_exercise', { breakdown: coreParts.join(' | ') }) : '';
     }
     if (resultsReco) {
         if (studentResults?.weakest) {
@@ -2708,14 +1989,13 @@ function buildCurrentGenerationPrompt(elements, memorySourceBundle = appState.da
     const request = prepareGenerationRequest(elements);
     const {
         content,
-        duaConfig,
         teacherConfig,
         selectedExerciseType,
         exerciseCount,
         expectedTypePlan
     } = request;
     const promptLocale = 'en';
-    const typePlan = expectedTypePlan || (teacherConfig.type_policy === 'locked' ? { [selectedExerciseType]: exerciseCount } : null);
+    const typePlan = expectedTypePlan || (selectedExerciseType ? { [selectedExerciseType]: exerciseCount } : null);
     return buildXaiPrompt({
         locale: promptLocale,
         exerciseLanguage: teacherConfig.exercise_language || 'en',
@@ -2723,7 +2003,6 @@ function buildCurrentGenerationPrompt(elements, memorySourceBundle = appState.da
         exerciseCount,
         typePlan,
         strictTypeCounts: Boolean(typePlan),
-        duaConfig,
         teacherConfig,
         memoryEntries: getPromptMemoryEntries(memorySourceBundle, teacherConfig, content, 8),
         selectedExerciseType
@@ -2783,7 +2062,6 @@ function handleImportManualJson(elements) {
         const request = prepareGenerationRequest(elements);
         const {
             content,
-            duaConfig,
             teacherConfig,
             selectedExerciseType,
             exerciseCount,
@@ -2797,16 +2075,13 @@ function handleImportManualJson(elements) {
         const currentCount = Array.isArray(appState?.data?.exercises) ? appState.data.exercises.length : 0;
         const effectiveResultingCount = contextTransition === 'replace' ? exerciseCount : (currentCount + exerciseCount);
         if (effectiveResultingCount > MAX_EXERCISES) {
-            setStatus(elements, t('status.duaTotalExceeded', { max: MAX_EXERCISES }), 'error');
+            setStatus(elements, t('status.totalExceeded', { max: MAX_EXERCISES }), 'error');
             return;
         }
         let mergedBundle = enforceRequestedExerciseCount(mergeGeneratedBundles([parsed]), exerciseCount);
         if (mergedBundle && typeof mergedBundle === 'object') {
-            enforceCanonicalDuaProfile(mergedBundle, duaConfig);
-            applyDuaVariantFallback(mergedBundle, duaConfig);
             ensureRequiredRootFields(mergedBundle, { locale: outputLanguage, content, exerciseCount });
             enforceTeacherInvariants(mergedBundle, teacherConfig, selectedExerciseType);
-            harmonizeEquivalentTypes(mergedBundle, teacherConfig, selectedExerciseType);
             enforceCoreStatementInvariantByCore(mergedBundle, teacherConfig);
             applyLocalXaiAutoRepair(mergedBundle, {
                 teacherConfig,
@@ -2831,11 +2106,6 @@ function handleImportManualJson(elements) {
                 setStatus(elements, t('status.typePlanMismatch'), 'warning');
                 return;
             }
-        }
-        const equivalentPolicyCheck = validateEquivalentTypePolicy(mergedBundle, teacherConfig, selectedExerciseType);
-        if (!equivalentPolicyCheck.valid) {
-            setStatus(elements, equivalentPolicyCheck.errors[0], 'warning');
-            return;
         }
 
         const baseBundle = contextTransition === 'replace' ? null : appState.data;
@@ -2869,10 +2139,8 @@ async function handleGenerate(elements) {
         apiKey,
         model,
         content,
-        duaConfig,
         teacherConfig,
         selectedExerciseType,
-        duaVariantCount,
         exerciseCount,
         expectedTypePlan,
         useStrictTypePlan,
@@ -2916,7 +2184,7 @@ async function handleGenerate(elements) {
     }
     const effectiveResultingCount = contextTransition === 'replace' ? exerciseCount : resultingCount;
     if (effectiveResultingCount > MAX_EXERCISES) {
-        setStatus(elements, t('status.duaTotalExceeded', { max: MAX_EXERCISES }), 'error');
+        setStatus(elements, t('status.totalExceeded', { max: MAX_EXERCISES }), 'error');
         return;
     }
 
@@ -2930,7 +2198,6 @@ async function handleGenerate(elements) {
     localStorage.setItem('exe_builder_xai_model', model);
     localStorage.setItem('exe_builder_xai_count', '1');
     localStorage.setItem(SINGLE_EXERCISE_TYPE_STORAGE_KEY, selectedExerciseType);
-    localStorage.setItem(DUA_CONFIG_STORAGE_KEY, JSON.stringify(duaConfig));
     localStorage.setItem(TEACHER_CONFIG_STORAGE_KEY, JSON.stringify(teacherConfig));
 
     const originalText = t('actions.generate');
@@ -2957,7 +2224,6 @@ async function handleGenerate(elements) {
                     exerciseCount: spec.count,
                     typePlan: spec.typePlan,
                     strictTypeCounts: spec.strictTypeCounts,
-                    duaConfig,
                     teacherConfig,
                     memoryEntries: getPromptMemoryEntries(memorySourceBundle, teacherConfig, content, 8),
                     selectedExerciseType
@@ -2982,12 +2248,9 @@ async function handleGenerate(elements) {
 
             mergedBundle = enforceRequestedExerciseCount(mergeGeneratedBundles(parsedBundles), exerciseCount);
             if (mergedBundle && typeof mergedBundle === 'object') {
-                enforceCanonicalDuaProfile(mergedBundle, duaConfig);
-                applyDuaVariantFallback(mergedBundle, duaConfig);
                 ensureRequiredRootFields(mergedBundle, { locale: outputLanguage, content, exerciseCount });
                 enforceTeacherInvariants(mergedBundle, teacherConfig, selectedExerciseType);
-                harmonizeEquivalentTypes(mergedBundle, teacherConfig, selectedExerciseType);
-                enforceCoreStatementInvariantByCore(mergedBundle, teacherConfig);
+                    enforceCoreStatementInvariantByCore(mergedBundle, teacherConfig);
                 applyLocalXaiAutoRepair(mergedBundle, {
                     teacherConfig,
                     modelName: model,
@@ -2999,79 +2262,20 @@ async function handleGenerate(elements) {
             const countOk = generatedCount === exerciseCount;
             const generatedTypeCount = countTypesFromExercises(mergedBundle?.exercises);
             const typePlanOk = !useStrictTypePlan || sameTypeDistribution(expectedTypePlan, generatedTypeCount);
-            const equivalentPolicyCheck = validateEquivalentTypePolicy(mergedBundle, teacherConfig, selectedExerciseType);
-            const equivalentOk = equivalentPolicyCheck.valid;
-            if (typePlanOk && countOk && equivalentOk) {
+            if (typePlanOk && countOk) {
                 typePlanSatisfied = true;
                 break;
             }
             if (attempt < maxAttempts) {
                 const base = !countOk
                     ? t('status.incompleteGeneration', { current: generatedCount, expected: exerciseCount })
-                    : (!equivalentOk ? equivalentPolicyCheck.errors[0] : t('status.retryingTypePlan'));
+                    : t('status.retryingTypePlan');
                 setStatus(elements, base, 'warning');
                 mergedBundle = null;
             }
         }
 
-        if ((!mergedBundle || !typePlanSatisfied) && duaConfig.enabled && duaVariantCount > 1) {
-            const sequentialBundles = [];
-            for (let variantIndex = 0; variantIndex < duaVariantCount; variantIndex += 1) {
-                const variantPrompt = buildXaiPrompt({
-                    locale: promptLocale,
-                    exerciseLanguage: outputLanguage,
-                    content: `${content}\n\nUDL focus for this variant: ${buildVariantFocus(variantIndex)}\nKeep the same conceptual core as the other variants.`,
-                    exerciseCount: 1,
-                    typePlan: { [selectedExerciseType]: 1 },
-                    strictTypeCounts: true,
-                    duaConfig: { ...duaConfig, enabled: false, variation_type: 'none', variant_count: 1 },
-                    teacherConfig,
-                    memoryEntries: getPromptMemoryEntries(memorySourceBundle, teacherConfig, content, 8),
-                    selectedExerciseType
-                });
-                const existingTrace = readPromptTraceFromSession();
-                savePromptTraceToSession(`${existingTrace}\n\n=== Fallback UDL variant ${variantIndex + 1}/${duaVariantCount} ===\n${variantPrompt}`);
-                setStatus(elements, `${t('status.generating')} (${variantIndex + 1}/${duaVariantCount})`, 'info');
-                const result = await generateWithModelRetries({
-                    apiKey,
-                    model,
-                    prompt: variantPrompt,
-                    isPreviewModel,
-                    maxAttempts: 3
-                });
-                sequentialBundles.push(result.parsed);
-            }
-
-            mergedBundle = enforceRequestedExerciseCount(mergeGeneratedBundles(sequentialBundles), duaVariantCount);
-            if (mergedBundle && typeof mergedBundle === 'object') {
-                enforceCanonicalDuaProfile(mergedBundle, duaConfig);
-                enforceDuaVariantMetadata(mergedBundle, duaConfig, selectedExerciseType, teacherConfig.learning_objective);
-                ensureRequiredRootFields(mergedBundle, { locale: outputLanguage, content, exerciseCount });
-                enforceTeacherInvariants(mergedBundle, teacherConfig, selectedExerciseType);
-                harmonizeEquivalentTypes(mergedBundle, teacherConfig, selectedExerciseType);
-                enforceCoreStatementInvariantByCore(mergedBundle, teacherConfig);
-                applyLocalXaiAutoRepair(mergedBundle, {
-                    teacherConfig,
-                    modelName: model,
-                    locale: outputLanguage
-                });
-            }
-            const generatedTypeCount = countTypesFromExercises(mergedBundle?.exercises);
-            const generatedCount = Array.isArray(mergedBundle?.exercises) ? mergedBundle.exercises.length : 0;
-            const countOk = generatedCount === exerciseCount;
-            const equivalentPolicyCheck = validateEquivalentTypePolicy(mergedBundle, teacherConfig, selectedExerciseType);
-            typePlanSatisfied = countOk && (!useStrictTypePlan || sameTypeDistribution(expectedTypePlan, generatedTypeCount)) && equivalentPolicyCheck.valid;
-            if (!equivalentPolicyCheck.valid) {
-                setStatus(elements, equivalentPolicyCheck.errors[0], 'warning');
-            }
-        }
-
         if (!mergedBundle || !typePlanSatisfied) {
-            const equivalentPolicyCheck = validateEquivalentTypePolicy(mergedBundle, teacherConfig, selectedExerciseType);
-            if (!equivalentPolicyCheck.valid) {
-                setStatus(elements, equivalentPolicyCheck.errors[0], 'warning');
-                return;
-            }
             setStatus(elements, t('status.typePlanMismatch'), 'warning');
             return;
         }
@@ -3088,8 +2292,7 @@ async function handleGenerate(elements) {
                 teacherConfig,
                 selectedExerciseType,
                 exerciseCount,
-                exerciseLanguage: outputLanguage,
-                duaConfig
+                exerciseLanguage: outputLanguage
             });
             const previousTrace = readPromptTraceFromSession();
             savePromptTraceToSession(`${previousTrace}\n\n=== Repair pass (auto) ===\n${repairPrompt}`);
@@ -3104,11 +2307,8 @@ async function handleGenerate(elements) {
                 });
                 let repairedBundle = enforceRequestedExerciseCount(mergeGeneratedBundles([repairResult.parsed]), exerciseCount);
                 if (repairedBundle && typeof repairedBundle === 'object') {
-                    enforceCanonicalDuaProfile(repairedBundle, duaConfig);
-                    applyDuaVariantFallback(repairedBundle, duaConfig);
                     ensureRequiredRootFields(repairedBundle, { locale: outputLanguage, content, exerciseCount });
                     enforceTeacherInvariants(repairedBundle, teacherConfig, selectedExerciseType);
-                    harmonizeEquivalentTypes(repairedBundle, teacherConfig, selectedExerciseType);
                     enforceCoreStatementInvariantByCore(repairedBundle, teacherConfig);
                     applyLocalXaiAutoRepair(repairedBundle, {
                         teacherConfig,
@@ -3167,98 +2367,12 @@ async function handleGenerate(elements) {
     }
 }
 
-function getVariantGroupsForExport(bundle) {
-    const exercises = Array.isArray(bundle?.exercises) ? bundle.exercises : [];
-    const groups = new Map();
-    exercises.forEach((exercise, index) => {
-        const coreId = String(exercise?.dua?.core_id || `core_${index + 1}`).trim();
-        if (!groups.has(coreId)) {
-            groups.set(coreId, []);
-        }
-        groups.get(coreId).push(exercise);
-    });
-    return Array.from(groups.entries()).map(([coreId, variants]) => ({
-        coreId,
-        variants: variants
-            .slice()
-            .sort((left, right) => (Number(left?.dua?.variant_index) || 999) - (Number(right?.dua?.variant_index) || 999))
-    }));
-}
-
-function renderManualCoreSelectionUi(bundle) {
-    const container = document.getElementById('manual-core-map-config');
-    if (!container) {
-        return;
-    }
-    const previous = {};
-    container.querySelectorAll('.manual-core-select').forEach((select) => {
-        const coreId = String(select.getAttribute('data-core-id') || '').trim();
-        if (coreId) {
-            previous[coreId] = String(select.value || '').trim();
-        }
-    });
-
-    const groups = getVariantGroupsForExport(bundle)
-        .filter((group) => Array.isArray(group.variants) && group.variants.length > 1);
-
-    if (groups.length === 0) {
-        container.innerHTML = '<p class="hint">No multi-variant cores detected in current package.</p>';
-        return;
-    }
-
-    const rows = groups.map((group, index) => {
-        const options = group.variants.map((variant, index) => {
-            const id = String(variant?.id || '').trim();
-            const label = formatDuaLabelForUi(String(variant?.dua?.label || '').trim(), index + 1);
-            const selected = previous[group.coreId] && previous[group.coreId] === id ? ' selected' : '';
-            return `<option value="${id}"${selected}>${label}${id ? ` (${id})` : ''}</option>`;
-        }).join('');
-        const rowId = `manual-core-${index + 1}`;
-        return `
-            <div class="compact-card" style="margin-top:8px;">
-                <label class="field-label" for="${rowId}">Core: ${group.coreId}</label>
-                <select id="${rowId}" class="control-select manual-core-select" data-core-id="${group.coreId}">
-                    ${options}
-                </select>
-            </div>
-        `;
-    }).join('');
-
-    container.innerHTML = `<p class="hint">Select one variant per core:</p>${rows}`;
-}
-
-function buildManualSelectionForExport(variantGroups) {
-    const multiGroups = variantGroups.filter((group) => Array.isArray(group.variants) && group.variants.length > 1);
-    if (multiGroups.length === 0) {
-        return null;
-    }
-    const mode = String(document.getElementById('manual-selection-mode')?.value || 'label_all').trim();
-    if (mode === 'label_all') {
-        return {
-            mode: 'label_all',
-            label: String(document.getElementById('manual-udl-label')?.value || 'DUA-Representacion').trim() || 'DUA-Representacion'
-        };
-    }
-
-    const byCore = {};
-    const selectedInputs = Array.from(document.querySelectorAll('.manual-core-select'));
-    selectedInputs.forEach((select) => {
-        const coreId = String(select.getAttribute('data-core-id') || '').trim();
-        const exerciseId = String(select.value || '').trim();
-        if (coreId && exerciseId) {
-            byCore[coreId] = exerciseId;
-        }
-    });
-    if (Object.keys(byCore).length === 0) {
-        return null;
-    }
-    return {
-        mode: 'core_map',
-        byCore
-    };
-}
-
 function initializeApp() {
+    try {
+        LEGACY_STORAGE_KEYS.forEach((key) => localStorage.removeItem(key));
+    } catch {
+        // ignore storage failures
+    }
     const elements = getDomElements();
     const initialLocale = setLocale('en');
     const initialWorkspaceMode = loadWorkspaceModeFromStorage();
@@ -3331,41 +2445,6 @@ function initializeApp() {
         elements.singleExerciseType.value = EXERCISE_TYPES.includes(savedSingleType) ? savedSingleType : '';
     }
     setTeacherConfigToDom(loadTeacherConfigFromStorage());
-    const exportPolicySelect = document.getElementById('export-variant-policy');
-    if (exportPolicySelect) {
-        const savedPolicy = String(localStorage.getItem(EXPORT_VARIANT_POLICY_STORAGE_KEY) || '').trim();
-        const allowedPolicies = new Set(['first_per_core', 'manual_select', 'random_per_core']);
-        exportPolicySelect.value = allowedPolicies.has(savedPolicy) ? savedPolicy : 'first_per_core';
-        const manualConfig = document.getElementById('manual-export-config');
-        const manualModeSelect = document.getElementById('manual-selection-mode');
-        const manualLabelSelect = document.getElementById('manual-udl-label');
-        const manualCoreMapConfig = document.getElementById('manual-core-map-config');
-        const refreshManualExportUi = () => {
-            const isManual = String(exportPolicySelect.value || '') === 'manual_select';
-            if (manualConfig) {
-                manualConfig.style.display = isManual ? 'block' : 'none';
-            }
-            const mode = String(manualModeSelect?.value || 'label_all');
-            const byLabel = mode === 'label_all';
-            const byCore = mode === 'core_map';
-            if (manualLabelSelect) {
-                manualLabelSelect.disabled = !isManual || !byLabel;
-            }
-            if (manualCoreMapConfig) {
-                manualCoreMapConfig.style.display = isManual && byCore ? 'block' : 'none';
-            }
-            renderManualCoreSelectionUi(appState.data);
-        };
-        refreshManualExportUi();
-        manualModeSelect?.addEventListener('change', refreshManualExportUi);
-        exportPolicySelect.addEventListener('change', () => {
-            localStorage.setItem(EXPORT_VARIANT_POLICY_STORAGE_KEY, String(exportPolicySelect.value || 'first_per_core'));
-            refreshManualExportUi();
-        });
-    }
-
-    evaluateGenerationAdvisory(elements);
-
     if (elements.singleExerciseType) {
         elements.singleExerciseType.addEventListener('change', () => {
             const selectedType = String(elements.singleExerciseType.value || '').trim();
@@ -3422,21 +2501,6 @@ function initializeApp() {
             persistTeacherConfigFromDom();
         });
     }
-    if (elements.teacherTypePolicy) {
-        elements.teacherTypePolicy.addEventListener('change', () => {
-            persistTeacherConfigFromDom();
-        });
-    }
-
-    document.addEventListener('change', (event) => {
-        const target = event.target;
-        if (!(target instanceof Element)) {
-            return;
-        }
-        if (target.matches('.dua-barrier-input, #dua-profile-level, #dua-modality, #dua-purpose, #dua-variation-type, #dua-variant-count')) {
-            evaluateGenerationAdvisory(elements);
-        }
-    });
 
     elements.languageSelect.addEventListener('change', () => {
         const locale = setLocale(elements.languageSelect.value);
@@ -3633,8 +2697,10 @@ function initializeApp() {
         const validation = appState.validation || validateXaiBundle(data, t);
         const warningMessages = [];
 
+        // Revisión humana obligatoria: no se exporta para estudiantes sin revisar.
         if (unreviewedCount > 0) {
-            warningMessages.push(t('status.exportWarningUnreviewed', { count: unreviewedCount }));
+            setStatus(elements, t('status.exportBlockedUnreviewed', { count: unreviewedCount }), 'error');
+            return false;
         }
         if (!validation?.valid) {
             const criticalCount = Number(validation?.summary?.criticalCount) || 0;
@@ -3671,20 +2737,7 @@ function initializeApp() {
             return;
         }
 
-        const exportPolicySelect = document.getElementById('export-variant-policy');
-        const variantPolicy = String(exportPolicySelect?.value || 'first_per_core').trim() || 'first_per_core';
-        const variantGroups = getVariantGroupsForExport(appState.data);
-        const hasRealVariants = variantGroups.some((group) => Array.isArray(group.variants) && group.variants.length > 1);
-        let manualSelection = null;
-        if (variantPolicy === 'manual_select' && hasRealVariants) {
-            manualSelection = buildManualSelectionForExport(variantGroups);
-            if (!manualSelection) {
-                setStatus(elements, t('status.exportCancelled'), 'warning');
-                return;
-            }
-        }
-
-        exportVisorPackage(appState.data, { variantPolicy, manualSelection });
+        exportVisorPackage(appState.data);
         setStatus(elements, t('status.studentsExported'), 'success');
     });
 
@@ -3697,21 +2750,8 @@ function initializeApp() {
             return;
         }
 
-        const exportPolicySelect = document.getElementById('export-variant-policy');
-        const variantPolicy = String(exportPolicySelect?.value || 'first_per_core').trim() || 'first_per_core';
-        const variantGroups = getVariantGroupsForExport(appState.data);
-        const hasRealVariants = variantGroups.some((group) => Array.isArray(group.variants) && group.variants.length > 1);
-        let manualSelection = null;
-        if (variantPolicy === 'manual_select' && hasRealVariants) {
-            manualSelection = buildManualSelectionForExport(variantGroups);
-            if (!manualSelection) {
-                setStatus(elements, t('status.exportCancelled'), 'warning');
-                return;
-            }
-        }
-
         try {
-            await exportScorm12Package(appState.data, { variantPolicy, manualSelection });
+            await exportScorm12Package(appState.data);
             setStatus(elements, t('status.scormExported'), 'success');
         } catch {
             setStatus(elements, t('status.scormExportError'), 'error');
@@ -3728,12 +2768,20 @@ function initializeApp() {
             return;
         }
 
-        applyBundle(elements, parsed);
+        const validation = applyBundle(elements, parsed);
+        const count = Number(validation?.summary?.exerciseCount) || 0;
+        const pending = Number(validation?.summary?.unreviewedCount) || 0;
+        if (!validation?.valid) {
+            setStatus(elements, t('status.validatedErrors', { critical: Number(validation?.summary?.criticalCount) || 0 }), 'error');
+        } else if (pending > 0) {
+            setStatus(elements, t('status.validatedPendingReview', { count, pending }), 'warning');
+        } else {
+            setStatus(elements, t('status.validatedOk', { count }), 'success');
+        }
     });
 
     subscribe((state) => {
         updateDerivedViews(elements, state.data, state.validation, state.promptTrace);
-        renderManualCoreSelectionUi(state.data);
         applyWorkspaceMode(elements, state.workspaceMode || loadWorkspaceModeFromStorage());
         scheduleAutosave(elements);
     });
@@ -3752,7 +2800,6 @@ function initializeApp() {
             provider_mode: normalizeProviderMode(elements?.providerMode?.value || loadProviderModeFromStorage()),
             single_exercise_type: String(elements?.singleExerciseType?.value || '').trim(),
             teacher_config: teacherConfig,
-            dua_config: readDuaConfigFromDom(),
             data: appState.data || null,
             prompt_trace: String(appState.promptTrace || '').trim()
         });

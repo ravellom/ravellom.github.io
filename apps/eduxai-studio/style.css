@@ -351,21 +351,6 @@ body {
     padding: 10px;
 }
 
-.dua-config-grid {
-    display: grid;
-    gap: 8px;
-}
-
-.dua-barriers {
-    display: grid;
-    gap: 6px;
-    padding: 8px;
-    border: 1px solid var(--xai-border);
-    border-radius: 8px;
-    background: #fafcff;
-    font-size: 0.82rem;
-}
-
 .left-action-bar {
     position: sticky;
     bottom: 0;
@@ -780,54 +765,6 @@ body {
     overflow-wrap: anywhere;
 }
 
-.exercise-core-header {
-    list-style: none;
-    font-size: 0.72rem;
-    font-weight: 800;
-    color: #64748b;
-    margin: 8px 2px 4px;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-}
-
-.core-insights-link {
-    appearance: none;
-    border: 1px solid #bfdbfe;
-    border-radius: 999px;
-    background: #eff6ff;
-    color: #1d4ed8;
-    font-size: 0.72rem;
-    font-weight: 700;
-    padding: 3px 8px;
-    cursor: pointer;
-    text-transform: none;
-    letter-spacing: 0;
-}
-
-.core-insights-link:hover {
-    background: #dbeafe;
-    border-color: #93c5fd;
-}
-
-html[data-workspace-mode="basic"] .core-insights-link {
-    display: none;
-}
-
-.variant-pill {
-    margin-left: auto;
-    border: 1px solid #bfdbfe;
-    background: #eff6ff;
-    color: #1d4ed8;
-    border-radius: 999px;
-    font-size: 0.68rem;
-    font-weight: 700;
-    padding: 2px 7px;
-}
-
 .review-badge {
     margin-top: 2px;
     font-size: 0.72rem;
@@ -979,6 +916,16 @@ html[data-workspace-mode="basic"] .core-insights-link {
     gap: 8px;
 }
 
+.exercise-validation-panel.is-ok {
+    border-color: #bbf7d0;
+    background: #f0fdf4;
+}
+
+/* La traza técnica (modelo, prompt_id, fecha) solo en el perfil investigador. */
+html[data-workspace-mode="basic"] .technical-trace {
+    display: none;
+}
+
 .exercise-validation-ok {
     margin: 0;
     color: #166534;
@@ -998,31 +945,6 @@ html[data-workspace-mode="basic"] .core-insights-link {
     gap: 3px;
     color: #7f1d1d;
     font-size: 0.8rem;
-}
-
-.variant-switcher {
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 6px;
-}
-
-.variant-chip {
-    border: 1px solid var(--xai-border);
-    border-radius: 999px;
-    background: #fff;
-    color: #334155;
-    font-size: 0.72rem;
-    font-weight: 700;
-    padding: 4px 8px;
-    cursor: pointer;
-}
-
-.variant-chip.active {
-    border-color: #93c5fd;
-    background: #dbeafe;
-    color: #1d4ed8;
 }
 
 .invariants-table-wrap {
@@ -1058,6 +980,7 @@ html[data-workspace-mode="basic"] .core-insights-link {
     border: 1px solid transparent;
     font-size: 0.72rem;
     font-weight: 700;
+    white-space: nowrap;
 }
 
 .matrix-status.ok {
@@ -1597,6 +1520,12 @@ html[data-workspace-mode="basic"] .core-insights-link {
     border-color: #bbf7d0;
     background: #f0fdf4;
     color: var(--xai-success);
+}
+
+.summary-warn {
+    border-color: #fde68a;
+    background: #fffbeb;
+    color: #92400e;
 }
 
 .summary-fail {
