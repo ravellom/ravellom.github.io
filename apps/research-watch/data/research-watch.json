@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T08:01:53.525786+00:00",
+    "generated_at": "2026-12-14T09:48:30.007143+00:00",
     "version": "3",
-    "total_calls": 38
+    "total_calls": 40
   },
   "journals": [
     {
@@ -2105,6 +2105,22 @@
       }
     },
     {
+      "id": "b14f558b-b501-41ea-9106-de6ca52136ea",
+      "type": "cfp",
+      "title": "2027 11th International Conference on Education and Distance Learning (ICEDL 2027)",
+      "deadline": "2027-01-25",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202557&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
       "id": "fc6fa672-0f1a-4f9e-b237-0b94d0ff2070",
       "type": "cfp",
       "title": "LACCEI 2027 — full papers y WIP",
@@ -2122,6 +2138,22 @@
           "Latin America",
           "technology"
         ]
+      }
+    },
+    {
+      "id": "b43d3f68-03b3-4693-9114-8579d4568040",
+      "type": "cfp",
+      "title": "Springer--2027 13th International Conference on e-Society, e-Learning and e-Technologies (ICSLT 2027)",
+      "deadline": "2027-01-30",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203173&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T08:03:55.660392+00:00",
+    "generated_at": "2026-12-14T09:49:25.306872+00:00",
     "version": "2",
     "total_journals": 48,
     "total_conferences": 37,
@@ -536,6 +536,12 @@
           "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Valerie Jones Taylor, Sandra Manfreda, Juan V. Valladares, Jared Cutler"
         },
         {
+          "title": "Heterogeneous cyberbullying roles and their multiple predictors: Integrating person-centered, regression, and network approaches",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003961?dgcid=rss_sd_all",
+          "published": null,
+          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Yue Ding, Lin-Xin Wang, Yu Kou"
+        },
+        {
           "title": "RoleQuorum VR: A role-based system for collaborative decision-making in simulated lunar rover missions",
           "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003948?dgcid=rss_sd_all",
           "published": null,
@@ -558,12 +564,6 @@
           "url": "https://www.sciencedirect.com/science/article/pii/S0747563226003742?dgcid=rss_sd_all",
           "published": null,
           "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Zoe A. Purcell, Steven A. Sloman, Jean-François Bonnefon"
-        },
-        {
-          "title": "XR-assisted exposure as a controlled medium to study therapeutic learning and human behavior",
-          "url": "https://www.sciencedirect.com/science/article/pii/S074756322600378X?dgcid=rss_sd_all",
-          "published": null,
-          "summary": "Publication date: April 2027 Source: Computers in Human Behavior, Volume 189 Author(s): Franziska Miegel, Andre Pittig, Anna Brähler, Steffen Moritz, Luzie Lohse, Amir H. Yassari, Lara Rolvien, Lena Jelinek"
         }
       ],
       "openalex": {
