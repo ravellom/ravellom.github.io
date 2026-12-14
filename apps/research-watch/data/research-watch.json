@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T08:15:42.073692+00:00",
+    "generated_at": "2026-12-14T08:01:53.525786+00:00",
     "version": "3",
-    "total_calls": 39
+    "total_calls": 38
   },
   "journals": [
     {
@@ -1774,42 +1774,6 @@
   ],
   "calls": [
     {
-      "id": "464e0593-afe4-42e0-9d59-4046a5bb311e",
-      "type": "cfp",
-      "title": "IEEE EDUCON 2027 — preliminary papers y workshops/panels",
-      "deadline": "2026-12-07",
-      "url": "https://educon-conference.org/2027/authors/call-for-papers",
-      "status": "active",
-      "source_url": "https://educon-conference.org/2027/authors/call-for-papers",
-      "notes": "Evento: 5-9/04/2027, Timisoara (Rumanía). Preliminary papers y propuestas de workshops/panels hasta 07/12/2026; resúmenes cerraron 30/10/2026; decisiones 11/01/2027. Verificado 29/11/2026.",
-      "source": {
-        "type": "conference",
-        "id": "719f25e9-a658-4156-9936-01931c98a11b",
-        "name": "IEEE Global Engineering Education Conference",
-        "areas": [
-          "engineering education",
-          "digital education",
-          "STEAM"
-        ]
-      }
-    },
-    {
-      "id": "410b2917-639b-4266-88fb-bbaddaaf8b19",
-      "type": "cfp",
-      "title": "IEEE--2027 15th International Conference on Information and Education Technology (ICIET 2027)",
-      "deadline": "2026-12-10",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200170&copyownerid=13881",
-      "status": "active",
-      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
-      "notes": null,
-      "source": {
-        "type": "external",
-        "id": null,
-        "name": "WikiCFP",
-        "areas": []
-      }
-    },
-    {
       "id": "3f8832d5-ace7-48aa-b6fd-6198ea39fa7d",
       "type": "cfp",
       "title": "12th International Conference on Educational Technologies 2027",
@@ -2001,6 +1965,22 @@
       "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204585&copyownerid=58262",
       "status": "active",
       "source_url": "http://www.wikicfp.com/cfp/call?conference=educational+technology",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "410b2917-639b-4266-88fb-bbaddaaf8b19",
+      "type": "cfp",
+      "title": "IEEE--2027 15th International Conference on Information and Education Technology (ICIET 2027)",
+      "deadline": "2027-01-10",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200170&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
       "notes": null,
       "source": {
         "type": "external",
