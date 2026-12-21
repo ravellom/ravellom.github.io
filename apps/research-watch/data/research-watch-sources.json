@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T08:02:29.810874+00:00",
+    "generated_at": "2026-12-21T09:03:22.844471+00:00",
     "version": "2",
     "total_journals": 48,
     "total_conferences": 37,
@@ -1348,10 +1348,10 @@
           "summary": "La competencia digital es una temática recurrente en la investigación educativa, especialmente en los últimos años, debido a los avances científicos y sociales, así como a los cambios en la normativa educativa y en los procesos de capacitación docente en este ámbito. No obstante, la cantidad de estu"
         },
         {
-          "title": "Una aproximación empírica a la competencia digital docente en la Educación Secundaria Obligatoria en España",
-          "url": "https://revistas.usal.es/tres/index.php/eks/es/article/view/30200",
-          "published": "2026-06-11",
-          "summary": "En un contexto en el que las competencias digitales han cobrado una importancia creciente, este estudio realiza un análisis diagnóstico de España sobre las acciones vinculadas a la competencia digital docente en educación secundaria obligatoria y reconocidas por los propios profesores. La metodologí"
+          "title": "Mejora de la retención académica a través de la autorregulación del aprendizaje y la tutoría: Estudio longitudinal en primer curso de Arquitectura",
+          "url": "https://revistas.usal.es/tres/index.php/eks/es/article/view/32666",
+          "published": "2026-08-27",
+          "summary": "Este estudio longitudinal tiene como objetivo evaluar la evolución de la autorregulación del aprendizaje (ARA) y su relación con el riesgo de abandono temprano en estudiantes de primer curso del grado en Arquitectura. El estudio se desarrolla en tres fases (2020-2024) e integra datos cuantitativos y"
         }
       ],
       "openalex": {
@@ -2317,6 +2317,12 @@
       "notes": "Open Access (Unpaywall). Formerly RUSC.",
       "recent_entries": [
         {
+          "title": "The adoption of open educational resources in Spanish universities: faculty practices and institutional alignment with the UNESCO Recommendation on OER",
+          "url": "https://doi.org/10.1186/s41239-026-00648-z",
+          "published": "2026-12-21",
+          "summary": "Abstract This study examines the approach taken to the adoption of Open Educational Resources (OER) in Spanish higher education within the normative framework of the 2019 UNESCO Recommendation on OER . Employing an exploratory and interpretive qualitative research design, the study investigates facu"
+        },
+        {
           "title": "Effects of AI-supported reflection on metacognitive bias and learning performance across cognitive levels in a narrative educational game",
           "url": "https://doi.org/10.1186/s41239-026-00649-y",
           "published": "2026-12-17",
@@ -2345,12 +2351,6 @@
           "url": "https://doi.org/10.1186/s41239-026-00635-4",
           "published": "2026-11-30",
           "summary": "Abstract This article presents an exploratory design-based action-research case study of a generative AI-powered simulated client in a university constitutional law course. A legal academic without prior programming experience used AI coding tools to develop a web interface through which students co"
-        },
-        {
-          "title": "Evolving role of educators in higher education: an interview study on three perspectives",
-          "url": "https://doi.org/10.1186/s41239-026-00642-5",
-          "published": "2026-11-26",
-          "summary": "Abstract Existing research on AI in higher education has emphasized digital competencies and technology integration, however, less attention has been paid to how changing educator roles are understood across stakeholder groups and shaped by institutional conditions. This qualitative study examines h"
         }
       ],
       "openalex": {

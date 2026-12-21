@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T08:01:06.202452+00:00",
+    "generated_at": "2026-12-21T09:01:31.001783+00:00",
     "version": "3",
-    "total_calls": 36
+    "total_calls": 40
   },
   "journals": [
     {
@@ -2125,6 +2125,38 @@
       }
     },
     {
+      "id": "2a5c5172-9895-48b6-9f45-2e55ea7bd0ab",
+      "type": "cfp",
+      "title": "2027 11th International Conference on Information and Education Innovations (ICIEI 2027)",
+      "deadline": "2027-02-05",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204375&copyownerid=13881",
+      "status": "active",
+      "source_url": "http://www.wikicfp.com/cfp/call?conference=e-learning",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "WikiCFP",
+        "areas": []
+      }
+    },
+    {
+      "id": "d97c36b4-b367-4e1d-b15d-6e0a9d97b15f",
+      "type": "cfp",
+      "title": "Horizons2027 — Horizons in STEM 2027 (Bath, UK, Jun 23, 2027)",
+      "deadline": "2027-02-05",
+      "url": "https://easychair.org/cfp/horizons2027",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
       "id": "a2798bed-58d2-4e51-8257-d8767f86b908",
       "type": "cfp",
       "title": "ICITL 2027 — International Conference of Innovative Technologies and Learning 2027 (Gijón, Spain, Jul 13, 2027)",
@@ -2392,6 +2424,42 @@
       "title": "Helmeto2026 — 8th International Conference on Higher Education Learning Methodologies and Technologies Online (Cagliari, Italy, Sep 28, 2026)",
       "deadline": null,
       "url": "https://easychair.org/cfp/HELMeTO26",
+      "status": "active",
+      "source_url": "https://easychair.org/cfp/",
+      "notes": null,
+      "source": {
+        "type": "external",
+        "id": null,
+        "name": "EasyChair",
+        "areas": []
+      }
+    },
+    {
+      "id": "ffccc259-290b-466d-8d38-d63c91d423cd",
+      "type": "cfp",
+      "title": "Apertura del período de recepción de artículos",
+      "deadline": null,
+      "url": "https://educar.uab.cat/announcement/view/66",
+      "status": "active",
+      "source_url": "https://educar.uab.cat/index.php/educar/announcement",
+      "notes": null,
+      "source": {
+        "type": "journal",
+        "id": "01234efb-2929-4c02-84d4-a32441995caf",
+        "name": "Educar",
+        "areas": [
+          "educación",
+          "pedagogía",
+          "formación"
+        ]
+      }
+    },
+    {
+      "id": "67491688-f380-4b37-a746-2b67a50fe7ce",
+      "type": "cfp",
+      "title": "IWILDS 2027 — 7th International Workshop on Investigating Learning during Web Search and AI-Mediated Information Access (Berlin, Germany, Mar 7, 2027)",
+      "deadline": null,
+      "url": "https://easychair.org/cfp/IWILDS2027",
       "status": "active",
       "source_url": "https://easychair.org/cfp/",
       "notes": null,
